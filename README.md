@@ -1,0 +1,5 @@
+# Turf Hockey 3D — version en ligne
+
+Jeu de hockey en 3D (salle 5 c. 5, gazon 11 c. 11) qui se joue dans le navigateur, au clavier ou à la manette.
+
+Ce dépôt ne contient que la page construite du jeu, pour GitHub Pages. Le code source et les ressources du jeu sont dans un dépôt privé. Les modèles 3D sont fournis sous licence, regroupés dans un paquet (`paquet/`) pour le seul usage du jeu : ne pas les extraire ni les redistribuer.
