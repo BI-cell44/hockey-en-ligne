@@ -667,6 +667,45 @@
     #menu .equipes .jeton { padding:3px 6px; }
     #langues .listeValeurs { grid-template-columns:repeat(2,minmax(0,1fr)); min-width:min(450px,80vw); }
   }
+  /* D350. Garder les options au-dessus des appareils non utilisés sur téléphone. */
+  @media (pointer:coarse) and (max-width:950px) {
+    #menu:has(.equipes) h1 { order:-4; }
+    #menu .equipes ~ .pied { order:-3; }
+    #menu .optionsMatch { order:-2; }
+    #menu li { min-height:44px; }
+    .selectionClub button { min-width:44px; min-height:44px; }
+    #menu:has(.resultat) { margin-block:auto; }
+  }
+  @media (max-width:460px) {
+    #menu .resultat { display:grid; grid-template-columns:minmax(0,1fr) 40px 40px minmax(0,1fr); gap:5px; font-size:30px; margin:9px 0 16px; }
+    #menu .resultat .but { min-width:0; }
+    #menu .resultat .equipe { font-size:clamp(15px,4.7vw,21px); overflow-wrap:anywhere; text-align:center; }
+    .selectionClub { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; }
+    #menu .equipes .selectionClub h2 { grid-column:1/-1; grid-row:1; margin:0; font-size:14px; letter-spacing:0; }
+    .selectionClub button { width:100%; min-width:0; }
+  }
+  @media (pointer:coarse) and (min-width:461px) and (max-height:490px) {
+    #menu .equipes { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    #menu .equipes .milieu { grid-column:1/-1; order:3; min-height:0; }
+    #menu .equipes .milieu .clavierPartage { flex:1; }
+    #menu .optionsMatch { margin-block:2px; }
+    #menu .resultat { margin:6px 0 10px; }
+    #menu .resultat .equipe { font-size:20px; }
+  }
+  @media (pointer:coarse) and (max-width:950px) {
+    #voile.visible:has([data-id="reprendre"]) { background:#091b2cec; }
+    body:has(#voile.visible [data-id="reprendre"]) :is(#remise,#defilant,#score) { visibility:hidden; }
+  }
+  @media (pointer:coarse) and (min-width:461px) and (max-width:950px) and (max-height:490px) {
+    #voile.visible:has([data-id="reprendre"]) { padding-bottom:10px; }
+    #menu:has([data-id="reprendre"]) { width:calc(100vw - 94px); max-width:none; }
+    #menu:has([data-id="reprendre"]) h1 { font-size:22px; }
+    #menu:has([data-id="reprendre"]) .resultat { margin:4px 0 6px; font-size:28px; gap:8px; }
+    #menu:has([data-id="reprendre"]) .resultat .but { min-width:42px; }
+    #menu ul:has([data-id="reprendre"]) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px 6px; }
+    #menu ul:has([data-id="reprendre"]) li { margin:0; padding:2px 10px; gap:6px; font-size:16px; }
+    #menu ul:has([data-id="reprendre"]) li:not(.focus) { background:#ffffff0e; }
+  }
   body:has(#voile.visible #menu .equipes) #pleinEcran { display:none; }
 
   #score .nom { white-space:nowrap; }
