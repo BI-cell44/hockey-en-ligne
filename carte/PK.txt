@@ -1,0 +1,437 @@
+Karachi	67.01	24.86
+Lahore	74.35	31.56
+Faisalabad	73.09	31.42
+Rawalpindi	73.05	33.60
+Multan	71.48	30.20
+Hyderabad	68.37	25.39
+Gujranwala	74.19	32.16
+Peshawar	71.58	34.01
+Rahim Yar Khan	70.30	28.42
+Quetta	67.00	30.18
+Muzaffarābād	73.47	34.37
+Battagram	73.02	34.68
+Kotli	73.90	33.52
+Islamabad	73.04	33.72
+Bahawalpur	71.68	29.40
+Sargodha	72.67	32.09
+Sialkot	74.53	32.49
+Sukkur	68.86	27.70
+Larkana	68.21	27.56
+Shekhupura	73.99	31.71
+Bhimbar	74.08	32.97
+Jhang Sadr	72.32	31.27
+Gujrat	74.08	32.57
+Mardan	72.05	34.20
+Kasur	74.45	31.12
+Mingora	72.36	34.78
+Dera Ghazi Khan	70.64	30.05
+Sahiwal	73.10	30.67
+Nawabshah	68.40	26.24
+Okara	73.45	30.81
+Mirpur Khas	69.01	25.53
+Chiniot	72.98	31.72
+Shahkot	73.49	31.57
+Kamoke	74.22	31.98
+Saddiqabad	70.13	28.31
+Būrewāla	72.65	30.17
+Jacobabad	68.44	28.28
+Muzaffargarh	71.19	30.07
+Muridke	74.26	31.80
+Shikarpur	68.64	27.96
+Hafizabad	73.69	32.07
+Kohat	71.45	33.58
+Tordher	72.29	33.99
+Jhelum	73.73	32.93
+Khanpur	70.66	28.65
+Khuzdar	66.61	27.81
+Dadu	67.78	26.73
+Gojra	72.68	31.15
+Mandi Bahauddin	73.49	32.59
+Tando Allahyar	68.72	25.46
+Pakpattan	73.39	30.34
+Bahawalnagar	73.39	30.55
+Bahawalnagar	73.25	30.00
+Tando Adam	68.66	25.77
+Khairpur Mir’s	68.76	27.53
+New Mirpur	73.75	33.15
+Chishtian	72.86	29.80
+Abbottabad	73.21	34.15
+Jaranwala	73.42	31.33
+Ahmadpur East	71.26	29.14
+Vihari	72.36	30.04
+Kamalia	72.65	30.73
+Kot Addu	70.97	30.47
+Khushāb	72.35	32.30
+Wazirabad	74.12	32.44
+Dera Ismail Khan	70.90	31.83
+Chakwal	72.85	32.93
+Swabi	72.47	34.12
+Lodhran	71.63	29.53
+Nowshera Cantonment	72.00	34.00
+Charsadda	71.74	34.15
+Jalalpur Jattan	74.21	32.64
+Mianwali	71.53	32.58
+Chaman	66.45	30.92
+Kandhkot	69.18	28.25
+Hasilpur	72.55	29.69
+Arifwala	73.07	30.29
+Mianke Mor	73.95	31.20
+Attock City	72.36	33.77
+Chichawatni	72.69	30.53
+Bhakkar	71.06	31.63
+Kharian	73.89	32.82
+Layyah	70.94	30.96
+Kambar	68.00	27.59
+Moro	68.00	26.66
+Mian Channun	72.36	30.44
+Turbat	63.05	26.00
+Shahdad Kot	67.91	27.85
+Bhalwal	72.90	32.27
+Dipalpur	73.65	30.67
+Badin	68.84	24.66
+Pano Aqil	69.11	27.86
+Kotri	68.31	25.37
+Tando Muhammad Khan	68.54	25.12
+Harunabad	73.14	29.61
+Pattoki	73.85	31.02
+Chenab Nagar	72.91	31.76
+Kahror Pakka	71.91	29.62
+Gujar Khan	73.30	33.25
+Chuchar-kana Mandi	73.80	31.75
+Toba Tek Singh	72.48	30.97
+Narowal	74.87	32.10
+Shorkot	70.88	31.91
+Shahdadpur	68.62	25.93
+Shabqadar	71.55	34.22
+Mansehra	73.20	34.33
+Shujaabad	71.29	29.88
+Haveli Lakha	73.69	30.45
+Lala Musa	73.96	32.70
+Mailsi	72.17	29.80
+Shakargarh	75.16	32.26
+Ghotki	69.32	28.00
+Sibi	67.88	29.54
+Jampur	70.60	29.64
+Sambrial	74.35	32.48
+Sanghar	68.95	26.05
+Hujra Shah Muqim	73.82	30.74
+Kabirwala	71.86	30.40
+Chunian	73.98	30.97
+Sangla Hill	73.38	31.72
+Haripur	72.93	34.00
+Nankana Sahib	73.71	31.45
+Pasrur	74.66	32.26
+Gwadar	62.33	25.12
+Rajanpur	70.33	29.10
+Rohri	68.90	27.69
+Zhob	69.45	31.34
+Matli	68.66	25.04
+Rawala Kot	73.76	33.86
+Hadali	74.57	32.64
+Mirpur Mathelo	69.55	28.02
+Bannu	70.60	32.99
+Dullewala	71.44	31.83
+Hala	68.42	25.81
+Ratodero	68.29	27.80
+Jatoi Shimali	70.84	29.52
+Jauharabad	72.28	32.29
+Bat Khela	71.97	34.62
+Kot Radha Kishan	74.10	31.17
+Kahna Nau	74.37	31.37
+Mustafābād	73.50	30.89
+Chak Thirty-one -Eleven Left	72.70	30.42
+Talagang	72.42	32.93
+Taunsa	70.65	30.70
+Thatta	67.92	24.75
+Sarai Alamgir	73.76	32.90
+Usta Muhammad	68.04	28.18
+Kamra	73.51	33.75
+Umarkot	69.74	25.36
+Basirpur	73.84	30.58
+Sehwan	67.86	26.42
+Naushahra Virkan	73.97	31.96
+Fort Abbas	72.86	29.19
+Havelian	73.16	34.05
+Khairpur	69.70	28.06
+Dinga	73.72	32.64
+New Bādāh	68.03	27.34
+Tank	70.38	32.22
+Kot Mumin	73.03	32.19
+Tandlianwala	73.13	31.03
+Chak Azam Sahu	73.03	30.75
+Loralai	68.60	30.37
+Jalalpur Pirwala	71.22	29.51
+Pabbi	71.79	34.01
+Chak Jhumra	73.18	31.57
+Sahiwal	72.33	31.97
+Renala Khurd	73.60	30.88
+Risalpur Cantonment	71.99	34.06
+Lakki	70.91	32.61
+Topi	72.62	34.07
+Hangu	71.06	33.53
+Pir Jo Goth	68.62	27.59
+Kundian	71.48	32.46
+Pir Mahal	72.43	30.77
+Khurrianwala	73.27	31.50
+Mehrabpur	68.03	28.11
+Pindi Bhattian	73.27	31.90
+Malakwal City	73.21	32.55
+Narang Mandi	74.52	31.90
+Malakwal	73.21	32.55
+Thul	68.78	28.24
+Pindi Gheb	72.26	33.24
+Zahir Pir	70.52	28.81
+Dunyapur	71.74	29.80
+Gambat	68.52	27.35
+Kashmor	69.58	28.43
+Alipur	70.91	29.38
+Naudero	68.36	27.67
+Pasni	63.47	25.26
+Sukheke Mandi	73.51	31.87
+Setharja Old	68.47	27.21
+Khewra	73.01	32.65
+Mamu Kanjan	72.80	30.83
+Sharqpur Sharif	74.10	31.46
+Digri	69.11	25.16
+Bhera	72.91	32.48
+Sakrand	68.27	26.14
+Tando Jam	68.53	25.43
+Raiwind	74.22	31.25
+Lalian	72.80	31.82
+Khairpur Tamewah	72.24	29.58
+Kharan	65.42	28.58
+Mehar	67.82	27.18
+Khangah Dogran	73.62	31.83
+Khairpur Nathan Shah	67.73	27.09
+Upper Dir	71.88	35.21
+Ghauspur	69.08	28.14
+Tangi	71.65	34.30
+Utmanzai	71.76	34.19
+Thal	72.24	35.48
+Minchianabad	73.57	30.16
+Garh Maharaja	71.90	30.83
+Jahanian Shah	72.28	31.81
+Mastung	66.85	29.80
+Mananwala	73.69	31.59
+Fazilpur	75.07	32.18
+Talamba	72.24	30.53
+Kunjah	73.97	32.53
+Jhawarian	72.62	32.36
+Nasirabad	67.92	27.38
+Nushki	66.02	29.55
+Sīta Road	67.85	27.03
+Dijkot	73.00	31.22
+Sillanwali	72.54	31.83
+Kandiaro	68.21	27.06
+Zaida	72.47	34.06
+Kunri	69.57	25.18
+Kalat	66.59	29.03
+Daud Khel	71.57	32.88
+Mitha Tiwana	72.11	32.25
+Hazro City	72.49	33.91
+Dunga Bunga	73.24	29.75
+Aman Garh	71.93	34.01
+Karor	70.95	31.22
+Kot Diji	68.71	27.34
+Kalur Kot	71.27	32.16
+Murree	73.39	33.91
+Faqirwali	73.03	29.47
+Ahmadpur Sial	71.74	30.68
+Phalia	73.58	32.43
+Yazman	71.74	29.12
+Raja Jang	74.25	31.22
+Chak Five Hundred Seventy-five	73.83	31.55
+Pishin	66.99	30.58
+Chak One Hundred Twenty Nine Left	73.05	30.43
+Chawinda	74.71	32.34
+Ubauro	69.73	28.16
+Mithi	69.80	24.74
+Akora	72.13	34.00
+Zafarwal	74.90	32.34
+Kot Samaba	70.47	28.55
+Eminabad	74.26	32.04
+Kahuta	73.39	33.59
+Ranipur	68.51	27.29
+Kulachi	70.46	31.93
+Khanpur Mahar	69.41	27.84
+Hingorja	68.42	27.21
+Naukot	69.40	24.86
+Pind Dadan Khan	73.04	32.59
+Kanganpur	74.12	30.76
+Faruka	72.41	31.89
+Kotli Loharan	74.49	32.59
+Shahpur Chakar	68.65	26.15
+Talhar	68.81	24.88
+Pad Idan	68.30	26.77
+Kot Ghulam Muhammad	74.55	32.33
+Qadirpur Ran	71.67	30.29
+Bela	66.31	26.23
+Surkhpur	74.45	32.72
+Dhoro Naro	69.57	25.50
+Khangarh	71.16	29.91
+Sarai Naurang	70.78	32.83
+Gharo	67.59	24.74
+Bhit Shah	68.49	25.81
+Matiari	68.45	25.60
+Dhanot	71.75	29.58
+Warah	67.80	27.45
+Lachi	71.34	33.38
+Baddomalhi	74.66	31.99
+Jand	72.02	33.43
+Chak Two Hundred Forty-nine Thal Development Authority	71.20	31.18
+Dera Bugti	69.16	29.04
+Tharu Shah	68.12	26.94
+Naushahro Firoz	68.12	26.84
+Dajal	70.38	29.56
+Daur	68.32	26.46
+Bhopalwala	74.36	32.43
+Paharpur	70.97	32.11
+Bhan	67.72	26.56
+Mach	67.33	29.86
+Goth Radhan	67.95	27.20
+Uthal	66.62	25.81
+Kaleke Mandi	73.60	31.98
+Jiwani	61.75	25.05
+Johi	67.61	26.69
+Chhor	69.78	25.51
+Mangla	72.38	31.89
+Bhawana	72.65	31.57
+Shahr Sultan	71.02	29.58
+Jhol	68.89	25.96
+Sodhri	74.18	32.46
+Kalabagh	71.55	32.96
+Sinjhoro	68.81	26.03
+Kamar Mushani	71.36	32.84
+Kallar Kahar	72.70	32.78
+Chuhar Jamali	67.99	24.39
+Harnoli	71.55	32.28
+Sarai Sidhu	71.97	30.59
+Choa Saidan Shah	72.99	32.72
+Dadhar	67.65	29.47
+Darya Khan	71.10	31.78
+Daira Din Panah	70.94	30.57
+Garhiyasin	68.51	27.91
+Madeji	68.45	27.75
+Dokri	68.10	27.37
+Sobhodero	68.40	27.30
+Dalbandin	64.41	28.89
+Daulatpur	67.97	26.50
+Bhag	67.82	29.04
+Rasulnagar	73.78	32.33
+Chak	68.83	27.86
+Shahpur	72.47	32.27
+Tando Bago	68.97	24.79
+Baffa	73.22	34.44
+Karak	71.09	33.12
+Garhi Khairo	67.98	28.06
+Lakhi	68.70	27.85
+Gadani	66.73	25.12
+Surab	66.26	28.49
+Rojhan	69.95	28.69
+Ormara	64.64	25.21
+Chamber	68.81	25.29
+Kalaswala	74.65	32.20
+Islamkot	70.18	24.70
+Liliani	72.95	32.20
+Bhiria	68.19	26.91
+Mirwah Gorchani	69.05	25.31
+Dhaunkal	74.14	32.41
+Daultala	73.14	33.19
+Diplo	69.58	24.47
+Kohlu	69.25	29.90
+Harnai	67.94	30.10
+Jandiala Sher Khan	73.92	31.82
+Daromehar	68.18	24.79
+Mankera	71.44	31.39
+Sanjwal	72.43	33.76
+Miro Khan	68.09	27.76
+Gilgit	74.31	35.92
+Kot Sultan	70.93	30.77
+Khadro	68.72	26.15
+Berani	68.81	25.78
+Begowala	74.27	32.44
+Tangwani	69.00	28.28
+Bozdar Wada	68.64	27.18
+Jati	68.27	24.35
+Rustam	68.80	27.97
+Darya Khan Marri	68.29	26.68
+Sohbatpur	68.54	28.52
+Doaba	70.74	33.42
+Mirpur Bhtoro	68.26	24.73
+Sann	68.14	26.04
+Samaro	69.40	25.28
+Barkhan	69.53	29.90
+Bandhi	68.30	26.59
+Karaundi	68.41	26.90
+Mirpur Sakro	67.63	24.55
+Adilpur	69.32	27.94
+Bagarji	68.76	27.75
+Goth Phulji	67.68	26.88
+Rajo Khanani	68.85	24.98
+Alik Ghund	67.52	30.49
+Dinan Bashnoian Wala	73.27	29.77
+Jām Sāhib	68.63	26.30
+Kandiari	68.52	26.92
+Kadhan	68.99	24.48
+Goth Garelo	68.08	27.44
+Nazir Town	73.48	33.31
+Khadan Khak	67.71	30.75
+Pithoro	69.38	25.51
+Duki	68.57	30.15
+Nabisar	69.64	25.07
+Kario Ghanwar	68.60	24.81
+Mehmand Chak	73.82	32.79
+Bulri	68.33	24.87
+Shingli Bala	72.98	34.68
+Alizai	70.35	33.54
+Miran Shah	70.07	33.00
+Amirabad	73.09	34.19
+Kakad Wari Dir Upper	72.07	35.00
+Cherat Cantonement	71.89	33.82
+Keti Bandar	67.45	24.14
+Tando Mitha Khan	69.20	26.00
+Landi Kotal	71.14	34.10
+Wana	69.57	32.30
+Skardu	75.63	35.30
+Barishal	74.70	36.32
+Bakhri Ahmad Khan	70.84	30.74
+Basti Dosa	70.87	30.79
+Chowki Jamali	67.92	28.02
+Dandot RS	72.97	32.64
+Kot Rajkour	74.63	32.41
+Keshupur	72.50	32.26
+Ashanagro Koto	72.25	34.11
+Khandowa	72.73	32.74
+Moza Shahwala	70.85	30.81
+Shinpokh	71.18	34.33
+Noorabad	71.97	34.25
+Ziarat	67.73	30.38
+Aliabad	74.62	36.31
+Alpurai	72.63	34.92
+Athmuqam	73.90	34.57
+Awaran	65.23	26.46
+Bagh	73.78	33.98
+Chilas	74.10	35.41
+Chitral	71.79	35.85
+Daggar	72.48	34.51
+Dasu	73.29	35.29
+Dasu	73.22	35.27
+Dera Allahyar	68.35	28.37
+Dera Murad Jamali	68.22	28.55
+Eidgah	74.86	35.35
+Gakuch	73.76	36.18
+Gandava	67.49	28.61
+Hattian Bala	73.74	34.17
+Jamshoro	68.28	25.44
+Jhang City	72.33	31.31
+Khanewal	71.93	30.30
+Malakand	71.93	34.57
+Musa Khel Bazar	69.82	30.86
+Nowshera	71.98	34.02
+Panjgur	64.09	26.97
+Parachinar	70.10	33.90
+Patan	73.01	35.11
+Qila Abdullah	66.66	30.73
+Qila Saifullah	68.36	30.70
+Saidu Sharif	72.36	34.75
+Timargara	71.84	34.83

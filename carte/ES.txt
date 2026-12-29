@@ -1,0 +1,6858 @@
+Madrid	-3.70	40.42
+Barcelona	2.16	41.39	Barcelone
+Valencia	-0.38	39.47	Valence
+Sevilla	-5.97	37.38	Séville
+Zaragoza	-0.88	41.66	Saragosse
+Málaga	-4.42	36.72
+Murcia	-1.13	37.99
+Palma	2.65	39.57
+Las Palmas de Gran Canaria	-15.41	28.10
+Bilbao	-2.93	43.26
+Alicante	-0.48	38.35
+Córdoba	-4.77	37.89	Cordoue
+Valladolid	-4.72	41.66
+Vigo	-8.72	42.23
+Gijón	-5.66	43.54
+L'Hospitalet de Llobregat	2.10	41.36
+A Coruña	-8.40	43.37	La Corogne Coruna
+Gasteiz / Vitoria	-2.67	42.85
+Granada	-3.61	37.19	Grenade
+Elche	-0.70	38.26
+Ciudad Lineal	-3.65	40.45
+Oviedo	-5.84	43.36
+Santa Cruz de Tenerife	-16.25	28.47
+Badalona	2.25	41.45
+Cartagena	-0.99	37.61
+Terrassa	2.02	41.57
+Jerez de la Frontera	-6.14	36.69
+Sabadell	2.11	41.54
+Móstoles	-3.86	40.32
+Alcalá de Henares	-3.36	40.48
+Pamplona	-1.64	42.82
+Fuenlabrada	-3.79	40.28
+Almería	-2.46	36.84
+Leganés	-3.76	40.33
+Donostia / San Sebastián	-1.97	43.31
+Santander	-3.80	43.46
+Castelló de la Plana	-0.05	39.99
+Burgos	-3.70	42.34
+Albacete	-1.86	38.99
+Alcorcón	-3.82	40.35
+Getafe	-3.73	40.31
+Salamanca	-5.66	40.97
+Logroño	-2.45	42.47
+La Laguna	-16.32	28.49
+Huelva	-6.94	37.27
+Badajoz	-6.97	38.88
+Tarragona	1.25	41.12
+Chamartín	-3.68	40.46
+Lleida	0.62	41.62
+Marbella	-4.89	36.52
+León	-5.57	42.60
+Cadiz	-6.29	36.53	Cadix
+Dos Hermanas	-5.92	37.28
+Mataró	2.44	41.54
+Santa Coloma de Gramenet	2.21	41.45
+Torrejón de Ardoz	-3.47	40.46
+Jaén	-3.79	37.77
+Algeciras	-5.45	36.13
+Parla	-3.77	40.24
+Ourense	-7.86	42.34
+Alcobendas	-3.64	40.55
+Reus	1.11	41.16
+Torrevieja	-0.68	37.98
+Telde	-15.42	27.99
+Barakaldo	-2.99	43.30
+Lugo	-7.56	43.01
+San Fernando	-6.20	36.48
+Girona	2.82	41.98
+Santiago de Compostela	-8.55	42.88
+Cáceres	-6.37	39.48
+Lorca	-1.70	37.67
+Coslada	-3.56	40.42
+Talavera de la Reina	-4.83	39.96
+El Puerto de Santa María	-6.23	36.59
+Cornellà de Llobregat	2.08	41.35
+Las Rozas de Madrid	-3.87	40.49
+Orihuela	-0.94	38.08
+Avilés	-5.92	43.55
+El Ejido	-2.81	36.78
+Guadalajara	-3.16	40.63
+Roquetas de Mar	-2.61	36.76
+Palencia	-4.52	42.01
+Pozuelo de Alarcón	-3.81	40.43
+Sant Boi de Llobregat	2.04	41.34
+Toledo	-4.02	39.86
+Pontevedra	-8.64	42.43
+Getxo	-3.01	43.36
+Gandia	-0.18	38.97
+Sant Cugat del Vallès	2.09	41.47
+Ceuta	-5.32	35.89
+Arona	-16.68	28.10
+Torrent	-0.47	39.44
+Chiclana de la Frontera	-6.14	36.42
+Manresa	1.82	41.73
+San Sebastián de los Reyes	-3.63	40.56
+Ferrol	-8.23	43.48
+Vélez-Málaga	-4.10	36.78
+Ciudad Real	-3.93	38.99
+Mijas	-4.64	36.60
+Melilla	-2.94	35.29
+Rubí	2.03	41.49
+Fuengirola	-4.62	36.54
+Benidorm	-0.13	38.54
+Alcalá de Guadaira	-5.84	37.34
+Ponferrada	-6.60	42.55
+Rivas-Vaciamadrid	-3.51	40.33
+Majadahonda	-3.87	40.47
+Campiña	-2.98	38.22
+Zamora	-5.74	41.51
+Sagunto	-0.27	39.68
+Vilanova i la Geltrú	1.73	41.22
+Sanlúcar de Barrameda	-6.35	36.78
+Estepona	-5.15	36.43
+Torremolinos	-4.50	36.62
+La Línea de la Concepción	-5.35	36.17
+Molina de Segura	-1.21	38.05
+Paterna	-0.44	39.50
+Santa Lucía	-15.54	27.91
+Viladecans	2.01	41.31
+El Prat de Llobregat	2.09	41.33
+Valdemoro	-3.68	40.19
+Grao de Murviedro	-0.24	39.64
+Castelldefels	1.97	41.28
+Alcoy	-0.47	38.71
+Linares	-3.64	38.10
+Irun	-1.79	43.34
+Granollers	2.29	41.61
+Motril	-3.52	36.75
+Santutxu	-2.92	43.25
+Arrecife	-13.55	28.96
+Benalmádena	-4.57	36.60
+Cerdanyola del Vallès	2.14	41.49
+Ávila	-4.70	40.66
+Segovia	-4.12	40.95
+Mérida	-6.34	38.92
+Cuenca	-2.13	40.07
+Torrelavega	-4.05	43.35
+Elda	-0.79	38.48
+Collado-Villalba	-4.00	40.64
+Aranjuez	-3.60	40.03
+San Vicent del Raspeig	-0.53	38.40
+Mollet del Vallès	2.21	41.54
+San Bartolomé de Tirajana	-15.57	27.92
+Huesca	-0.41	42.14
+Puertollano	-4.11	38.69
+Calvià	2.51	39.57
+Arganda	-3.44	40.30
+Vila-real	-0.10	39.94
+Utrera	-5.78	37.19
+Ibiza	1.43	38.91
+Portugalete	-3.02	43.32
+Santurtzi	-3.03	43.33
+Esplugues de Llobregat	2.09	41.38
+Gavà	2.00	41.31
+Sama	-5.68	43.30
+Antequera	-4.56	37.02
+Alzira	-0.43	39.15
+Denia	0.11	38.84
+Mieres	-5.77	43.25
+Llefià	2.22	41.44
+Mislata	-0.42	39.48
+Colmenar Viejo	-3.77	40.66
+Pinto	-3.70	40.24
+Boadilla del Monte	-3.88	40.41
+Figueres	2.96	42.27
+Adeje	-16.73	28.12
+Sant Feliu de Llobregat	2.05	41.38
+Basauri	-2.89	43.24
+Lucena	-4.49	37.41
+Tres Cantos	-3.71	40.60
+La Orotava	-16.52	28.39
+Plasencia	-6.09	40.03
+Alcantarilla	-1.22	37.97
+San Fernando de Henares	-3.53	40.42
+Mairena del Aljarafe	-6.06	37.34
+Manacor	3.21	39.57
+Écija	-5.08	37.54
+Puerto Real	-6.19	36.53
+Blanes	2.79	41.67
+Granadilla de Abona	-16.58	28.12
+Vic	2.25	41.93
+Soria	-2.47	41.76
+Lloret de Mar	2.85	41.70
+Miranda de Ebro	-2.95	42.69
+Andújar	-4.05	38.04
+Igualada	1.62	41.58
+Errenteria	-1.90	43.31
+Rincón de la Victoria	-4.28	36.72
+Burjassot	-0.41	39.51
+Vilafranca del Penedès	1.70	41.35
+Tomelloso	-3.02	39.16
+Ontinyent	-0.61	38.82
+Narón	-8.19	43.50
+Vilagarcía de Arousa	-8.76	42.60
+Los Realejos	-16.58	28.38
+Ripollet	2.16	41.50
+Ronda	-5.17	36.74
+Los Palacios y Villafranca	-5.92	37.16
+Arucas	-15.52	28.12
+Llucmajor	2.89	39.49
+Realejo Alto	-16.59	28.38
+La Rinconada	-5.98	37.49
+El Vendrell	1.53	41.22
+Don Benito	-5.86	38.96
+Puerto del Rosario	-13.86	28.50
+Úbeda	-3.37	38.01
+Teruel	-1.11	40.35
+Villena	-0.87	38.64
+Mazarrón	-1.31	37.60
+Cieza	-1.42	38.24
+Tortosa	0.52	40.81
+Alhaurín de la Torre	-4.56	36.66
+Yecla	-1.11	38.61
+San Pedro de Alcántara	-4.99	36.49
+Tudela	-1.60	42.06
+Burriana	-0.08	39.89
+Águilas	-1.58	37.41
+Villajoyosa	-0.23	38.51
+Sant Adrià de Besòs	2.22	41.43
+Almendralejo	-6.41	38.68
+Olot	2.49	42.18
+Montcada i Reixac	2.18	41.48
+Oleiros	-8.32	43.33
+Marratxí	2.73	39.62
+Maspalomas	-15.59	27.76
+Aranda de Duero	-3.69	41.67
+Azuqueca de Henares	-3.27	40.57
+Cambrils	1.06	41.07
+Puerto de la Cruz	-16.55	28.41
+Sant Joan Despí	2.06	41.37
+Galapagar	-4.00	40.58
+Santa Pola	-0.57	38.19
+Castro-Urdiales	-3.22	43.38
+Javea	0.17	38.78
+Torre-Pacheco	-0.95	37.74
+San Javier	-0.84	37.81
+Camargo	-3.88	43.41
+Santa Eulària des Riu	1.53	38.98
+Arcos de la Frontera	-5.81	36.75
+Leioa	-2.99	43.33
+Valdepeñas	-3.38	38.76
+Barberà del Vallès	2.12	41.52
+Carballo	-8.69	43.21
+Hellín	-1.70	38.51
+San Andrés del Rabanedo	-5.62	42.61
+Xirivella	-0.43	39.47
+Alcázar de San Juan	-3.21	39.39
+Manises	-0.46	39.49
+Alaquàs	-0.46	39.46
+Puente-Genil	-4.77	37.39
+Redondela	-8.61	42.28
+Atamaría	-0.81	37.60
+Puerto del Carmen	-13.67	28.92
+Salt	2.79	41.97
+Aldaia	-0.46	39.47
+Arteixo	-8.51	43.30
+Calp	0.04	38.64
+Sestao	-3.01	43.31
+Xàtiva	-0.52	38.99
+Ingenio	-15.43	27.92
+Inca	2.91	39.72
+San Roque	-5.38	36.21
+Galdakao	-2.84	43.23
+Totana	-1.50	37.77
+Rota	-6.36	36.63
+Ciutadella	3.84	40.00
+Maó	4.27	39.89
+Agüimes	-15.45	27.91
+Sueca	-0.31	39.20
+Crevillente	-0.81	38.25
+Morón de la Frontera	-5.45	37.12
+Oliva	-0.12	38.92
+Sant Pere de Ribes	1.77	41.26
+Carmona	-5.65	37.47
+Algemesí	-0.44	39.19
+Vinaròs	0.48	40.47
+Durango	-2.63	43.17
+Culleredo	-8.39	43.29
+Coria del Río	-6.05	37.29
+Sant Vicenç dels Horts	2.01	41.39
+Almuñécar	-3.69	36.73
+Sitges	1.81	41.24
+Ribeira	-8.44	42.75
+Eibar	-2.47	43.18
+Premià de Mar	2.37	41.49
+Santa Uxía de Ribeira	-8.99	42.55
+Novelda	-0.77	38.38
+Catarroja	-0.40	39.40
+Amés	-8.66	42.90
+Martorell	1.93	41.47
+Benicarló	0.43	40.42
+Salou	1.14	41.08
+Villarrobledo	-2.60	39.27
+Níjar	-2.21	36.97
+El Campello	-0.40	38.43
+Villaviciosa de Odón	-3.90	40.36
+Lebrija	-6.08	36.92
+Caravaca	-1.86	38.11
+Sant Andreu de la Barca	1.97	41.45
+Pineda de Mar	2.69	41.63
+Camas	-6.03	37.40
+Marín	-8.70	42.39
+Lepe	-7.20	37.25
+Villanueva de la Serena	-5.80	38.98
+Cangas do Morrazo	-8.78	42.26
+Almansa	-1.10	38.87
+Onda	-0.26	39.96
+Jumilla	-1.32	38.48
+Quart de Poblet	-0.44	39.48
+Valls	1.25	41.29
+Santa Perpètua de Mogoda	2.18	41.53
+Almassora	-0.06	39.95
+Iturrama	-1.66	42.81
+Calahorra	-1.97	42.31
+Martos	-3.97	37.72
+Gáldar	-15.65	28.15
+Adra	-3.02	36.75
+Candelaria	-16.37	28.35
+Calafell	1.57	41.20
+Erandio	-2.97	43.30
+Cullera	-0.25	39.17
+Ibi	-0.57	38.63
+Molins de Rei	2.02	41.42
+Icod de los Vinos	-16.71	28.37
+Montilla	-4.64	37.59
+Altea	-0.05	38.60
+San Pedro del Pinatar	-0.79	37.84
+Tacoronte	-16.41	28.48
+Paiporta	-0.42	39.43
+Priego de Córdoba	-4.20	37.44
+Baza	-2.77	37.49
+Alhaurín el Grande	-4.69	36.64
+Olesa de Montserrat	1.89	41.54
+Cambre	-8.35	43.29
+Ponteareas	-8.50	42.17
+Castellar del Vallès	2.08	41.62
+Barbate	-5.92	36.19
+Vícar	-2.64	36.83
+Alcalá la Real	-3.92	37.46
+Tomares	-6.05	37.37
+Llíria	-0.60	39.63
+Zarautz	-2.17	43.28
+Primer Ensanche	-1.65	42.81
+Segundo Ensanche	-1.64	42.81
+Mutxamel	-0.45	38.42
+Mejorada del Campo	-3.48	40.39
+Alboraya	-0.35	39.50
+Palafrugell	3.16	41.92
+Los Barrios	-5.49	36.18
+El Masnou	2.32	41.48
+Ciempozuelos	-3.62	40.16
+Barañáin	-1.68	42.81
+Arrasate / Mondragón	-2.49	43.06
+Pilar de la Horadada	-0.79	37.87
+Carrizal	-15.41	27.91
+La Oliva	-13.93	28.61
+Torre del Mar	-4.09	36.74
+Sant Feliu de Guíxols	3.03	41.78
+San Juan de Alicante	-0.44	38.40
+Calatayud	-1.64	41.35
+Moncada	-0.40	39.55
+A Estrada	-8.49	42.69
+Coín	-4.76	36.66
+Esparreguera	1.87	41.54
+Sant Antoni de Portmany	1.30	38.98
+Nerja	-3.87	36.75
+Almonte	-6.52	37.26
+Torrelodones	-3.93	40.58
+Laguna de Duero	-4.72	41.58
+Carcaixent	-0.45	39.12
+Mogán	-15.73	27.88
+Palma del Río	-5.28	37.70
+Navalcarnero	-4.01	40.29
+Loja	-4.15	37.17
+Medina del Campo	-4.91	41.31
+Armilla	-3.63	37.14
+Cabra	-4.44	37.47
+Isla Cristina	-7.32	37.20
+Cártama	-4.63	36.71
+Requena	-1.10	39.49
+Illescas	-3.85	40.12
+Lalín	-8.11	42.66
+Amposta	0.58	40.71
+Las Torres de Cotillas	-1.24	38.03
+l'Alfàs del Pi	-0.10	38.58
+Conil de la Frontera	-6.09	36.28
+Baena	-4.32	37.62
+Vila-seca	1.15	41.11
+Alfafar	-0.38	39.42
+Pájara	-14.11	28.35
+Maracena	-3.63	37.21
+San Juan de Aznalfarache	-6.04	37.36
+Los Llanos de Aridane	-17.92	28.66
+Bétera	-0.46	39.59
+Manlleu	2.28	42.00
+Guía de Isora	-16.78	28.21
+Mairena del Alcor	-5.75	37.37
+Rojales	-0.73	38.09
+Ribarroja del Turia	-0.57	39.55
+La Pobla de Vallbona	-0.55	39.60
+Guadix	-3.14	37.30
+Ayamonte	-7.41	37.21
+Algete	-3.50	40.60
+Roses	3.18	42.26
+Aspe	-0.77	38.35
+Natahoyo	-5.68	43.54
+Alhama de Murcia	-1.43	37.85
+Tías	-13.65	28.96
+Picassent	-0.46	39.36
+Marchena	-5.42	37.33
+Moguer	-6.84	37.28
+Monforte de Lemos	-7.51	42.52
+San Isidro	-16.56	28.08
+Vilassar de Mar	2.39	41.51
+Teguise	-13.56	29.06
+Lora del Río	-5.53	37.66
+Hernani	-1.98	43.27
+El Arahal	-5.55	37.26
+Manzanares	-3.37	39.00
+Santa Brígida	-15.50	28.03
+Almoradí	-0.79	38.11
+Benavente	-5.68	42.00
+Alcúdia	3.12	39.85
+Puçol	-0.30	39.62
+Moaña	-8.74	42.28
+Silla	-0.41	39.36
+Boiro	-8.88	42.65
+Bailén	-3.78	38.10
+Calella	2.65	41.61
+Bormujos	-6.07	37.37
+Chipiona	-6.44	36.74
+Daimiel	-3.61	39.07
+San Bartolomé	-13.61	29.00
+Malgrat de Mar	2.74	41.65
+Sant Quirze del Vallès	2.08	41.53
+El Viso del Alcor	-5.72	37.39
+Banyoles	2.77	42.12
+Laudio / Llodio	-2.96	43.14
+Felanitx	3.15	39.47
+San Martín de la Vega	-3.57	40.21
+Archena	-1.30	38.12
+Tavernes de la Valldigna	-0.27	39.07
+Burlata	-1.62	42.83
+Palamós	3.13	41.85
+Benicàssim	0.07	40.05
+Humanes de Madrid	-3.83	40.25
+Tolosa	-2.08	43.13
+Nigrán	-8.81	42.14
+Aljaraque	-7.02	37.27
+Callosa de Segura	-0.88	38.12
+Cartaya	-7.15	37.28
+San Lorenzo de El Escorial	-4.15	40.59
+la Nucia	-0.13	38.61
+Osuna	-5.10	37.24
+Amorebieta	-2.73	43.22
+Oria	-2.02	43.26
+Teo	-8.50	42.75
+Zubia	-3.58	37.12
+Tarifa	-5.61	36.01
+Lasarte	-2.02	43.27
+La Unión	-0.88	37.62
+Utebo	-1.00	41.71
+Pozoblanco	-4.85	38.38
+Güimar	-16.41	28.31
+Huércal-Overa	-1.94	37.39
+Parets del Vallès	2.23	41.57
+Porriño	-8.62	42.16
+El Astillero	-3.82	43.40
+Ejea de los Caballeros	-1.14	42.13
+Sanxenxo	-8.81	42.40
+La Pineda	1.19	41.08
+Vilaseca	2.26	42.06
+Tui	-8.64	42.05
+Pollença	3.02	39.88
+Navalmoral de la Mata	-5.54	39.89
+Ermitagaña	-1.66	42.81
+Berga	1.85	42.10
+Playa del Ingles	-15.58	27.76
+Castilleja de la Cuesta	-6.05	37.39
+Albolote	-3.66	37.23
+Santa Cruz de la Palma	-17.76	28.68
+Monzón	0.19	41.91
+Villaquilambre	-5.56	42.65
+Ubrique	-5.45	36.68
+Mula	-1.49	38.04
+Bermeo	-2.72	43.42
+Barbastro	0.13	42.04
+Torrox	-3.95	36.76
+Caldes de Montbui	2.17	41.63
+Sant Celoni	2.49	41.69
+Villanueva de la Cañada	-4.00	40.45
+Balaguer	0.81	41.79
+Cardedeu	2.36	41.64
+L'Eliana	-0.53	39.57
+Tàrrega	1.14	41.65
+La Solana	-3.24	38.94
+Las Cabezas de San Juan	-5.94	36.98
+Hondarribia	-1.80	43.37
+Zafra	-6.42	38.43
+Alcañiz	-0.13	41.05
+Las Gabias	-3.67	37.14
+Guardamar del Segura	-0.66	38.09
+Baeza	-3.47	37.99
+Ermua	-2.50	43.19
+Gernika-Lumo	-2.68	43.32
+Viveiro	-7.59	43.66
+Montijo	-6.62	38.91
+Cehegín	-1.80	38.09
+Seseña	-3.70	40.10
+Mungia	-2.85	43.35
+San Miguel De Abona	-16.62	28.10
+La Roda	-2.16	39.21
+Poio	-8.69	42.45
+El Grao	0.01	39.97
+Canovelles	2.28	41.62
+Pasaia	-1.93	43.33
+Corvera de Asturias	-5.89	43.54
+La Carolina	-3.62	38.28
+Sant Just Desvern	2.07	41.38
+Tarancón	-3.01	40.01
+Los Alcázares	-0.85	37.74
+Carlet	-0.52	39.23
+Sant Carles de la Ràpita	0.60	40.62
+Montornès del Vallès	2.27	41.54
+Albal	-0.42	39.40
+Vilalba	-7.68	43.30
+Santafé	-3.72	37.19
+Atarfe	-3.69	37.22
+Tordera	2.72	41.70
+Santomera	-1.05	38.06
+Benetússer	-0.40	39.42
+Arenys de Mar	2.55	41.58
+Torredembarra	1.40	41.15
+Massamagrell	-0.33	39.57
+Villanueva del Pardillo	-3.96	40.49
+Berja	-2.95	36.85
+Béjar	-5.76	40.39
+Campo de Criptana	-3.12	39.40
+la Garriga	2.28	41.68
+El Escorial	-4.13	40.58
+La Algaba	-6.01	37.46
+Huércal de Almería	-2.44	36.89
+Vecindario	-15.44	27.85
+Guadarrama	-4.09	40.67
+Sarriguren	-1.60	42.81
+Villaviciosa	-5.44	43.48
+Punta Umbría	-6.97	37.18
+Bergara	-2.42	43.12
+Andoain	-2.03	43.22
+Mos	-7.55	43.16
+Santa Marta de Tormes	-5.63	40.95
+Torre del Campo	-3.90	37.77
+Teulada	0.10	38.73
+Cangas del Narcea	-6.55	43.18
+Sada	-8.26	43.36
+Arnedo	-2.10	42.23
+Verín	-7.44	41.94
+Azpeitia	-2.27	43.18
+Paracuellos de Jarama	-3.53	40.50
+Piera	1.75	41.52
+Mollerussa	0.90	41.63
+Fraga	0.35	41.52
+Estella-Lizarra	-2.03	42.67
+Las Matas	-3.89	40.56
+O Barco de Valdeorras	-6.99	42.42
+Pola de Laviana	-5.56	43.25
+Torredonjimeno	-3.96	37.77
+Chiva	-0.72	39.47
+Fene	-8.15	43.45
+Lliçà d'Amunt	2.23	41.62
+Canet de Mar	2.58	41.59
+O Carballiño	-8.08	42.43
+Ciudad Rodrigo	-6.53	40.60
+Vallirana	1.93	41.39
+Guia	-15.63	28.14
+Llanes	-4.75	43.42
+Santa Úrsula	-16.49	28.43
+Lugones	-5.81	43.40
+Miguelturra	-3.89	38.96
+Vera	-1.86	37.24
+Puerto Lumbreras	-1.81	37.56
+Sóller	2.72	39.77
+Canals	-0.58	38.96
+Bollullos par del Condado	-6.54	37.34
+Aguadulce	-2.57	36.81
+Corbera de Llobregat	1.92	41.42
+Gondomar	-8.75	42.11
+Arroyomolinos	-3.92	40.27
+La Llagosta	2.19	41.51
+Manilva	-5.25	36.38
+Torelló	2.27	42.05
+Llanera	-5.93	43.46
+Cubelles	1.67	41.21
+Cambados	-8.81	42.51
+Betanzos	-8.21	43.28
+Tuineje	-14.05	28.32
+Corralejo	-13.87	28.73
+Beasain	-2.20	43.05
+Valdés	-4.24	36.76
+Pinos Puente	-3.75	37.25
+Aguilar	-4.66	37.51
+Sarria	-7.41	42.78
+Nules	-0.16	39.85
+Jaca	-0.55	42.57
+Alora	-4.71	36.82
+Pilas	-6.30	37.30
+Villafranca de los Barros	-6.34	38.56
+Zizur Mayor	-1.69	42.79
+Tomiño	-8.76	41.99
+Godella	-0.42	39.53
+Alginet	-0.47	39.27
+Benissa	0.05	38.71
+La Carlota	-4.93	37.67
+Socuéllamos	-2.79	39.29
+Ogíjares	-3.61	37.12
+Torrijos	-4.28	39.98
+La Seu d'Urgell	1.46	42.36
+Monóvar	-0.84	38.44
+Cuevas del Almanzora	-1.88	37.30
+Abarán	-1.40	38.21
+Vejer de la Frontera	-5.97	36.25
+Gines	-6.08	37.39
+Teror	-15.55	28.06
+Mont-roig del Camp	0.96	41.09
+Coria	-6.54	39.98
+Alpedrete	-4.03	40.66
+Valverde del Camino	-6.75	37.58
+Pola de Lena	-5.83	43.16
+Ruayer	-5.55	43.05
+sa Pobla	3.02	39.77
+Ordes	-8.41	43.08
+Sanlúcar la Mayor	-6.20	37.39
+Salobreña	-3.59	36.74
+Quintanar de la Orden	-3.04	39.59
+Santanyí	3.13	39.35
+Vilanova del Camí	1.64	41.57
+Espartinas	-6.13	37.38
+Estepa	-4.88	37.29
+Pola de Siero	-5.66	43.39
+Laredo	-3.42	43.41
+Villamartín	-5.64	36.86
+Bullas	-1.67	38.05
+Bolaños de Calatrava	-3.66	38.91
+Brenes	-5.87	37.55
+Arrigorriaga	-2.89	43.21
+Utiel	-1.20	39.57
+Meco	-3.33	40.55
+Sopela	-2.98	43.38
+Bueu	-8.78	42.32
+Cunit	1.64	41.20
+Haro	-2.85	42.58
+Gibraleón	-6.97	37.38
+Sant Sadurní d'Anoia	1.79	41.43
+Son Servera	3.36	39.62
+Benifaió	-0.43	39.28
+Jódar	-3.35	37.84
+La Puebla del Río	-6.06	37.27
+Castelló d'Empúries	3.07	42.26
+Baiona	-8.85	42.12
+Astorga	-6.06	42.46
+Santiago del Teide	-16.82	28.29
+Churriana de la Vega	-3.65	37.14
+Castellbisbal	1.98	41.48
+Olivenza	-7.10	38.68
+Capdepera	3.44	39.70
+Peñarroya-Pueblonuevo	-5.27	38.30
+Rianxo	-8.82	42.65
+Deltebre	0.71	40.72
+Albatera	-0.87	38.18
+Santa Coloma de Farners	2.67	41.87
+Arroyo de la Encomienda	-4.80	41.61
+Andratx	2.42	39.58
+Medina Sidonia	-5.93	36.46
+Argentona	2.40	41.55
+Torroella de Montgrí	3.13	42.04
+Moralzarzal	-3.97	40.68
+Santoña	-3.46	43.44
+Velilla de San Antonio	-3.48	40.37
+Santa Margalida	3.10	39.70
+Abrera	1.90	41.52
+Los Corrales de Buelna	-4.07	43.26
+Cocentaina	-0.44	38.74
+As Pontes de García Rodríguez	-7.85	43.45
+Madridejos	-3.53	39.47
+Tafalla	-1.67	42.53
+L'Alcúdia	-0.51	39.20
+La Puebla de Cazalla	-5.31	37.22
+Huétor Vega	-3.57	37.15
+Villacarrillo	-3.08	38.12
+Santa Cruz de Bezana	-3.90	43.44
+Azkoitia	-2.31	43.18
+Sonseca	-3.97	39.68
+O Grove	-8.87	42.49
+Elgoibar	-2.41	43.22
+Tarazona	-1.73	41.90
+Villarrubia de los Ojos	-3.61	39.22
+Oropesa del Mar	0.14	40.09
+Albox	-2.15	37.39
+Alberic	-0.52	39.12
+Laracha	-8.59	43.25
+l'Alcora	-0.20	40.07
+Tineo	-6.41	43.34
+Alcaudete	-4.08	37.59
+Pallejà	2.00	41.42
+Pego	-0.12	38.84
+San Agustín del Guadalix	-3.62	40.68
+Guillena	-6.06	37.54
+La Bañeza	-5.90	42.30
+Ripoll	2.19	42.20
+Picanya	-0.43	39.43
+Valdemorillo	-4.07	40.50
+Grado	-6.07	43.39
+Benaguasil	-0.58	39.60
+Puerto Rico	-15.71	27.79
+Mancha Real	-3.61	37.79
+Fuensalida	-4.21	40.05
+Beniel	-1.00	38.05
+Consuegra	-3.61	39.46
+Peligros	-3.63	37.23
+Oñati	-2.41	43.03
+Alcalá del Río	-5.98	37.52
+Fuente Palmera	-5.10	37.70
+Sant Joan de Vilatorrada	1.80	41.75
+Calasparra	-1.70	38.23
+Santa Ponsa	2.48	39.51
+Alovera	-3.25	40.59
+Vilanova de Arousa	-8.83	42.56
+Luanco	-5.79	43.62
+Tegueste	-16.32	28.52
+Villablino	-6.32	42.94
+Villacañas	-3.34	39.62
+Calonge	3.08	41.86
+Cantillana	-5.82	37.61
+Alcanar	0.48	40.54
+Rute	-4.37	37.33
+Mora	-3.77	39.68
+Santa Comba	-8.81	43.03
+Illora	-3.88	37.29
+Jimena de la Frontera	-5.45	36.44
+La Palma del Condado	-6.55	37.39
+Meliana	-0.33	39.53
+la Bisbal d'Empordà	3.05	41.95
+Sabiñánigo	-0.37	42.52
+Castell-Platja d'Aro	3.07	41.82
+Antigua	-14.01	28.42
+Atarrabia	-1.61	42.83
+Miajadas	-5.91	39.15
+Caudete	-0.99	38.71
+Castalla	-0.67	38.60
+Reinosa	-4.14	43.00
+Montgat	2.28	41.47
+Jerez de los Caballeros	-6.77	38.32
+La Roca del Vallès	2.33	41.58
+s'Arenal	2.75	39.50
+Talayuela	-5.61	39.99
+Sant Andreu de Llavaneres	2.48	41.57
+Ceuti	-1.27	38.08
+Xinzo de Limia	-7.72	42.06
+l'Escala	3.13	42.13
+Zumarraga	-2.31	43.09
+Amurrio	-3.00	43.05
+Bembibre	-6.42	42.62
+Buñol	-0.78	39.42
+Villanueva de Córdoba	-4.63	38.32
+Sax	-0.82	38.54
+Caldas de Reis	-8.64	42.60
+El Casar	-5.93	38.53
+La Manga del Mar Menor	-0.72	37.64
+Nazaret	-13.56	29.04
+Playa Blanca	-13.83	28.86
+Muros	-9.06	42.78
+Montoro	-4.38	38.02
+La Gangosa Vistasol	-2.62	36.81
+Campos	3.02	39.43
+Sangonera la Verde	-1.21	37.93
+Foz	-7.25	43.57
+Porto do Son	-9.01	42.72
+Cuéllar	-4.31	41.40
+Alfaro	-1.75	42.18
+Salvatierra de Miño	-8.50	42.08
+Toro	-5.40	41.52
+Ondarroa	-2.42	43.32
+Piedras Blancas	-5.98	43.56
+Fuente-Álamo de Murcia	-1.17	37.72
+A Pobra do Caramiñal	-8.94	42.60
+Zierbena	-3.08	43.35
+Fernán-Núñez	-4.73	37.67
+Ribadeo	-7.04	43.54
+Chantada	-7.77	42.61
+Trujillo	-5.88	39.46
+Huétor-Tájar	-4.05	37.20
+Tocina	-5.73	37.61
+Padrón	-8.66	42.74
+Tavernes Blanques	-0.37	39.50
+Silleda	-8.25	42.70
+Navia	-6.72	43.54
+Mengibar	-3.81	37.97
+San Sebastián de la Gomera	-17.11	28.09
+Binéfar	0.29	41.85
+Alella	2.29	41.49
+Puigcerdà	1.93	42.43
+Sant Cristòfol de les Fonts	2.50	42.17
+Sedaví	-0.38	39.43
+Yaiza	-13.77	28.96
+Olivares	-6.16	37.42
+Zumaia	-2.25	43.29
+Cervera	1.27	41.67
+Montmeló	2.24	41.55
+Villanueva del Arzobispo	-3.01	38.17
+Alaior	4.14	39.93
+Valsequillo de Gran Canaria	-15.50	27.99
+Ortuella	-3.06	43.31
+Almagro	-3.71	38.89
+Moratalla	-1.89	38.19
+Olvera	-5.27	36.93
+Archidona	-4.39	37.10
+Cassà de la Selva	2.88	41.89
+La Victoria de Acentejo	-16.46	28.43
+Piloña	-5.37	43.35
+Segorbe	-0.48	39.85
+Solsona	1.52	41.99
+Burela de Cabo	-7.40	43.65
+Tordesillas	-5.00	41.50
+Azuaga	-5.68	38.27
+Berriozar	-1.67	42.83
+Huéscar	-2.54	37.81
+Alcàsser	-0.44	39.37
+Sauzal	-16.42	28.47
+Binissalem	2.84	39.69
+Bornos	-5.74	36.82
+Sant Vicenç de Castellet	1.87	41.67
+Castro del Río	-4.48	37.69
+Santiago de la Ribera	-0.81	37.80
+Cabezón de la Sal	-4.24	43.31
+Villalbilla	-3.30	40.43
+Caspe	-0.04	41.23
+Cazorla	-3.00	37.91
+Campillos	-4.86	37.05
+Empuriabrava	3.12	42.25
+Moraleja	-6.66	40.07
+Muro del Alcoy	-0.44	38.78
+Matadepera	2.03	41.60
+Palos de la Frontera	-6.89	37.23
+San Nicolás	-15.78	27.99
+Fortuna	-1.13	38.18
+Zalla	-3.13	43.23
+Los Santos de Maimona	-6.38	38.45
+Malagón	-3.85	39.17
+Guardo	-4.85	42.79
+Outes	-8.90	42.86
+Gelves	-6.03	37.33
+Andorra	-0.45	40.98
+Tobarra	-1.69	38.59
+Herencia	-3.36	39.37
+Puig	-0.30	39.59
+Bujalance	-4.38	37.90
+La Mojonera	-2.44	37.29
+Brunete	-4.00	40.41
+Nájera	-2.73	42.42
+Pedro Muñoz	-2.95	39.40
+El Cuervo	-6.04	36.85
+Santa Maria de Palautordera	2.45	41.69
+Bargas	-4.02	39.94
+Alguazas	-1.25	38.05
+Castellet	1.63	41.26
+La Matanza de Acentejo	-16.45	28.45
+La Puebla de Montalbán	-4.36	39.86
+Arévalo	-4.72	41.06
+Vega de San Mateo	-15.53	28.01
+Coristanco	-8.75	43.20
+Santa Marta de Ortigueira	-7.85	43.68
+L'Olleria	-0.55	38.92
+Marmolejo	-4.17	38.05
+Sentmenat	2.14	41.61
+Costa Teguise	-13.50	29.00
+Corella	-1.79	42.12
+Santiponce	-6.04	37.44
+Hinojosa del Duque	-5.15	38.50
+Quintanar del Rey	-1.93	39.33
+El Plan	-1.02	37.65
+Moya	-15.58	28.11
+Almodóvar del Río	-5.02	37.81
+Griñón	-3.85	40.21
+Onil	-0.67	38.63
+Almussafes	-0.42	39.28
+Cedeira	-8.06	43.66
+Es Castell	4.29	39.88
+Pulpí	-1.74	37.41
+Jijona	-0.50	38.54
+Altsasu	-2.17	42.90
+Villa del Río	-4.29	37.98
+El entrego	-5.64	43.29
+Arenys de Munt	2.54	41.61
+Cee	-9.19	42.95
+La Rambla	-4.74	37.61
+Posadas	-5.11	37.80
+Porto Cristo	3.33	39.54
+Aracena	-6.56	37.89
+Pizarra	-4.71	36.77
+Fuentes de Andalucía	-5.35	37.46
+Valencina de la Concepción	-6.07	37.42
+Tauste	-1.25	41.92
+Guareña	-6.10	38.86
+L'Ametlla del Vallès	2.27	41.67
+Aguilar de Campoo	-4.26	42.79
+Padul	-3.63	37.02
+Can Picafort	3.15	39.77
+Cheste	-0.68	39.48
+Lekeitio	-2.50	43.36
+Daganzo de Arriba	-3.45	40.54
+Villanueva de Castellón	-0.51	39.08
+Reocín	-4.09	43.34
+Trigueros	-6.83	37.39
+Carboneras	-1.90	37.00
+Cabanillas del Campo	-3.23	40.63
+Candás	-5.77	43.59
+Lomo de Arico	-16.48	28.17
+Colindres	-3.45	43.40
+Bigues i Riells	2.23	41.68
+Colmenarejo	-4.02	40.56
+Cervelló	1.96	41.40
+Masquefa	1.81	41.50
+Dolores	-0.77	38.14
+Sallent	1.90	41.83
+Firgas	-15.56	28.11
+Hoyo de Manzanares	-3.91	40.62
+Breña Alta	-17.78	28.65
+Pinoso	-1.04	38.40
+Santa Coloma de Cervelló	2.01	41.37
+Paradas	-5.50	37.29
+La Pobla de Farnals	-0.28	39.57
+Negreira	-8.74	42.90
+El Paso	-17.88	28.65
+Tiana	2.27	41.48
+Velez Rubio	-2.08	37.65
+Elorrio	-2.54	43.13
+Palmanova	2.54	39.52
+Playa de San Juan	-16.82	28.18
+Iznalloz	-3.53	37.39
+Las Pedroñeras	-2.67	39.45
+Suances	-4.04	43.43
+Colmenar de Oreja	-3.39	40.11
+San Martín de Valdeiglesias	-4.40	40.36
+Tona	2.23	41.85
+Porcuna	-4.19	37.87
+Garrucha	-1.82	37.18
+Dúrcal	-3.57	36.99
+Ocaña	-3.50	39.96
+Argamasilla de Alba	-3.09	39.13
+Almodóvar del Campo	-4.18	38.71
+Briviesca	-3.32	42.55
+Montellano	-5.57	37.00
+Valdoviño	-8.13	43.60
+San Juan del Puerto	-6.84	37.32
+Malpica	-8.81	43.32
+Castuera	-5.54	38.73
+Puerto Serrano	-5.54	36.92
+Trebujena	-6.18	36.87
+Torreperogil	-3.29	38.04
+San Clemente	-2.43	39.40
+Constantina	-5.62	37.87
+Benalup-Casas Viejas	-5.81	36.34
+El Álamo	-3.99	40.23
+Fuente del Maestre	-6.45	38.53
+Cercedilla	-4.06	40.74
+Vilamarxant	-0.62	39.57
+Llagostera	2.89	41.83
+Santa María de Cayón	-3.84	43.31
+Cintruénigo	-1.80	42.08
+Villaverde del Río	-5.87	37.59
+Jaraíz de la Vera	-5.75	40.06
+Arroyo de la Luz	-6.58	39.49
+Artà	3.35	39.69
+La Almunia de Doña Godina	-1.37	41.48
+Montblanc	1.16	41.38
+Montefrío	-4.01	37.32
+Cangas de Onís	-5.13	43.35
+Alcalà de Xivert	0.23	40.30
+Muro	3.06	39.74
+Arzúa	-8.15	42.93
+Iscar	-4.53	41.36
+Pedreguer	0.03	38.79
+Arenas de San Pedro	-5.09	40.21
+Tarazona de la Mancha	-1.92	39.25
+Redován	-0.91	38.12
+Bollullos de la Mitación	-6.14	37.34
+Centelles	2.22	41.80
+Membrilla	-3.34	38.97
+Bergondo	-8.23	43.32
+Sevilla La Nueva	-4.03	40.35
+Camariñas	-9.18	43.13
+Esparragal	-1.08	38.03
+Villarejo de Salvanés	-3.27	40.17
+Cox	-0.89	38.14
+Oroso	-8.43	42.98
+Salas	-6.26	43.41
+Aretxabaleta	-2.50	43.03
+Cabrils	2.37	41.53
+Tudela de Duero	-4.58	41.58
+Cenes de la Vega	-3.54	37.16
+Lorquí	-1.25	38.08
+San Miguel de Salinas	-0.79	37.98
+Ulldecona	0.45	40.60
+Peñaranda de Bracamonte	-5.20	40.90
+Albaida	-0.52	38.84
+Ribadesella	-5.06	43.46
+Olula del Río	-2.30	37.35
+Cala Rajada	3.46	39.71
+Manzanares el Real	-3.86	40.73
+Herrera	-4.85	37.36
+Súria	1.75	41.83
+Los Yébenes	-3.87	39.58
+Santo Domingo de la Calzada	-2.95	42.44
+Lardero	-2.46	42.43
+Polinyà	2.15	41.55
+Huelma	-3.46	37.65
+Morata de Tajuña	-3.43	40.23
+Albuñol	-3.21	36.79
+Catral	-0.80	38.16
+Güeñes	-3.09	43.21
+Valga	-8.64	42.70
+Alagón	-1.12	41.77
+Valencia de Alcántara	-7.24	39.41
+Calamonte	-6.39	38.89
+Zuera	-0.79	41.87
+Macael	-2.30	37.33
+Celanova	-7.96	42.15
+Alhama de Granada	-3.99	37.01
+Abanilla	-1.04	38.21
+San Adrián	-1.94	42.33
+Berango	-3.00	43.37
+Blanca	-1.37	38.18
+Rocafort	-0.40	39.53
+Foios	-0.35	39.53
+Guitiriz	-7.90	43.18
+O Rosal	-8.84	41.94
+Mota del Cuervo	-2.87	39.50
+Nerva	-6.55	37.70
+Sant Vicenç de Montalt	2.51	41.58
+Peníscola	0.41	40.36
+Monforte del Cid	-0.73	38.38
+Garachico	-17.76	28.78
+Garachico	-16.76	28.37
+Quesada	-3.07	37.84
+Cudillero	-6.15	43.56
+Cistérniga	-4.69	41.61
+Collado Mediano	-4.02	40.69
+Santaella	-4.84	37.56
+Venta de Baños	-4.49	41.92
+Betxí	-0.20	39.93
+Port de Pollença	3.08	39.91
+Lezo	-1.90	43.32
+Sant Lluís	4.26	39.85
+Prado del Rey	-5.56	36.79
+Monachil	-3.54	37.13
+Aznalcóllar	-6.27	37.52
+Infantes	-3.01	38.74
+Urnieta	-1.99	43.25
+Castro	-7.58	42.77
+Villabona	-2.05	43.19
+Santa Eulàlia de Ronçana	2.23	41.65
+Torres de la Alameda	-3.36	40.40
+La Canonja	1.18	41.12
+Teià	2.32	41.50
+Gerena	-6.15	37.53
+Ondara	0.02	38.83
+Almazán	-2.53	41.49
+Bigastro	-0.90	38.06
+Gelida	1.87	41.43
+Parres	-5.15	43.35
+Corral de Almaguer	-3.16	39.76
+Peralta	-1.80	42.34
+Benigànim	-0.43	38.95
+Llerena	-6.02	38.23
+Abegondo	-8.28	43.22
+Benacazón	-6.20	37.35
+Navàs	1.88	41.90
+Montehermoso	-6.35	40.09
+Castro de Rei	-7.40	43.21
+Oliva de la Frontera	-6.92	38.28
+Riudoms	1.05	41.13
+Algodonales	-5.41	36.88
+Costa Calma	-14.23	28.16
+Tazacorte	-17.93	28.64
+Son Ferrer	2.50	39.50
+Arjona	-4.05	37.93
+Alcalá de los Gazules	-5.72	36.46
+Tremp	0.89	42.17
+La Puebla de Almoradiel	-3.12	39.60
+Torreblanca	0.20	40.22
+Almacelles	0.44	41.73
+Alburquerque	-7.00	39.22
+Yuncos	-3.87	40.09
+Motilla del Palancar	-1.88	39.57
+Puebla de la Calzada	-6.63	38.89
+Constantí	1.21	41.15
+Cabeza del Buey	-5.22	38.72
+Los Silos	-16.82	28.37
+Los Gabatos	-1.00	37.63
+Taradell	2.29	41.87
+Guadassuar	-0.48	39.19
+Nueva-Carteya	-4.47	37.59
+Usurbil	-2.05	43.27
+Navarcles	1.90	41.75
+Begues	1.93	41.33
+Umbrete	-6.16	37.37
+Carral	-8.36	43.23
+Fuente el Saz	-3.51	40.63
+Medina de Pomar	-3.49	42.93
+Mazaricos	-8.97	42.94
+Campanario	-5.62	38.86
+Mugardos	-8.26	43.46
+Ayora	-1.06	39.06
+Meaño	-8.78	42.45
+Nuevo Baztán	-3.24	40.37
+Ribadavia	-8.14	42.29
+Cúllar-Vega	-3.67	37.15
+Enguera	-0.69	38.98
+Peal de Becerro	-3.12	37.91
+Bunyola	2.70	39.70
+Villanueva del Ariscal	-6.14	37.40
+Agaete	-15.70	28.10
+Peñafiel	-4.11	41.60
+Fuente Obejuna	-5.42	38.27
+Pereiro de Aguiar	-7.80	42.35
+Villamuriel de Cerrato	-4.52	41.95
+San Ildefonso	-4.01	40.90
+La Guancha	-16.65	28.37
+Mugia	-9.22	43.10
+Pozo Alcón	-2.93	37.70
+Aceuchal	-6.49	38.65
+Cuntis	-8.56	42.63
+Allariz	-7.80	42.19
+Can Pastilla	2.72	39.54
+Casariche	-4.76	37.29
+Vielha	0.80	42.70
+Villa del Prado	-4.31	40.28
+Arafo	-16.42	28.34
+Argamasilla de Calatrava	-4.08	38.73
+Otura	-3.63	37.09
+Agramunt	1.10	41.79
+Ares	-8.24	43.43
+Torrejón de la Calzada	-3.80	40.20
+Olías del Rey	-3.99	39.94
+Alcalá del Valle	-5.17	36.90
+El Altet	-0.54	38.27
+Paterna de Rivera	-5.87	36.52
+Turís	-0.70	39.38
+Benejúzar	-0.84	38.08
+Lloseta	2.87	39.72
+Los Villares	-3.82	37.69
+Gata de Gorgos	0.09	38.77
+Mondariz	-8.46	42.23
+Bonares	-6.68	37.32
+Deba	-2.35	43.30
+Beas de Segura	-2.89	38.25
+Quintana de la Serena	-5.67	38.75
+Alameda	-4.66	37.21
+Moral de Calatrava	-3.58	38.83
+Buenavista del Norte	-16.86	28.37
+Tinajo	-13.68	29.06
+Cardona	1.68	41.91
+Guijuelo	-5.67	40.56
+Órgiva	-3.42	36.90
+Villanueva del Río y Minas	-5.71	37.66
+Fregenal de la Sierra	-6.65	38.17
+Talavera La Real	-6.77	38.88
+La Campana	-5.43	37.57
+Capellades	1.69	41.53
+Villafranca de los Caballeros	-3.36	39.43
+Carnota	-9.09	42.82
+Miguel Esteban	-3.08	39.52
+Anglès	2.64	41.96
+Mojacar	-1.85	37.14
+Fabero	-6.63	42.77
+Alcarràs	0.52	41.57
+Cacabelos	-6.72	42.60
+Miraflores de la Sierra	-3.76	40.82
+Boalo	-3.92	40.72
+Miño	-8.20	43.35
+Santa Cristina d'Aro	3.00	41.82
+Moià	2.10	41.81
+Navas de San Juan	-3.32	38.18
+Sant Pol de Mar	2.62	41.60
+Añover de Tajo	-3.77	39.99
+Algarrobo	-4.04	36.77
+Vedra	-8.48	42.78
+Villanueva del Trabuco	-4.34	37.03
+Candeleda	-5.24	40.16
+Medina de Ríoseco	-5.04	41.88
+El Burgo de Osma	-3.07	41.59
+Castillo de Locubín	-3.94	37.53
+El Molar	-3.58	40.73
+Pedrera	-4.89	37.23
+Camarma de Esteruelas	-3.37	40.55
+Almenara	-0.22	39.75
+Sangüesa/Zangoza	-1.28	42.57
+Gójar	-3.61	37.10
+Alpicat	0.56	41.67
+Illa de Arousa	-8.87	42.56
+Doña Mencía	-4.36	37.55
+El Coronil	-5.63	37.08
+San Juan de la Rambla	-16.65	28.39
+Fisterra	-9.26	42.90
+Las Navas del Marqués	-4.33	40.60
+Outeiro de Rei	-7.61	43.10
+Tossa de Mar	2.93	41.72
+Alcocéber	0.28	40.25
+Estación de Cártama	-4.62	36.73
+La Cuesta	-3.96	41.08
+Llançà	3.15	42.36
+Valverde	-17.92	27.81
+Xeraco,Jaraco	-0.22	39.03
+Fonsagrada	-7.07	43.12
+Meis	-8.75	42.50
+A Rúa	-7.10	42.40
+Guadalix de la Sierra	-3.69	40.78
+Fuente de Cantos	-6.30	38.25
+Artés	1.95	41.80
+Alfacar	-3.57	37.24
+Barrio de la Concepción	-1.00	37.60
+Moncofa	-0.15	39.81
+Vilches	-3.51	38.21
+Benamejí	-4.54	37.27
+Iznájar	-4.31	37.26
+Cervo	-7.41	43.67
+Derio	-2.88	43.31
+Alhendín	-3.65	37.11
+Villanueva de la Torre	-3.30	40.58
+Chinchón	-3.42	40.14
+Mondoñedo	-7.40	43.40
+Almensilla	-6.11	37.31
+Alba de Tormes	-5.51	40.83
+Gironella	1.88	42.03
+Piedrabuena	-4.18	39.04
+Pulianas	-3.61	37.22
+Caniles	-2.72	37.44
+Elexalde	-2.94	43.41
+Sant Joan de Labritja	1.51	39.08
+Haría	-13.50	29.15
+Santa Cruz de Mudela	-3.47	38.64
+Sigüenza	-2.64	41.07
+Vilafant	2.94	42.25
+Loeches	-3.41	40.38
+Mazo	-17.78	28.61
+L'Alcúdia de Crespìns	-0.58	38.97
+Palomares del Río	-6.06	37.32
+Cariño	-7.87	43.74
+Santisteban del Puerto	-3.21	38.25
+Santa Cruz de la Zarza	-3.19	39.98
+Yepes	-3.63	39.90
+La Selva del Camp	1.14	41.21
+Mutriku	-2.39	43.31
+Valverde de la Virgen	-5.68	42.57
+Casar de Cáceres	-6.42	39.56
+Lodosa	-2.08	42.42
+Castilblanco de los Arroyos	-5.99	37.68
+Alaró	2.79	39.70
+Marchamalo	-3.20	40.67
+Navalvillar de Pela	-5.47	39.09
+Hornachuelos	-5.23	37.83
+Montalbán de Córdoba	-4.75	37.58
+La Robla	-5.63	42.80
+Noreña	-5.71	43.39
+Esquivias	-3.77	40.10
+La Calzada de Calatrava	-3.78	38.70
+Simancas	-4.83	41.59
+Becerril de la Sierra	-3.99	40.72
+Madrigueras	-1.80	39.23
+Outeiro	-7.29	43.14
+Porreres	3.02	39.51
+Agost	-0.64	38.44
+Orio	-2.13	43.28
+Portocolom	3.26	39.42
+Touro	-8.31	42.87
+Museros	-0.35	39.57
+Villamayor	-5.70	41.00
+Torrelles de Llobregat	1.98	41.35
+Friol	-7.80	43.03
+Sollana	-0.38	39.28
+Mogente	-0.75	38.88
+Calañas	-6.88	37.66
+Berriz	-2.57	43.17
+Bocairent	-0.62	38.77
+Retamar	-2.32	36.83
+El Carpio	-4.50	37.94
+San Vicente de la Barquera	-4.40	43.39
+La Pobla Llarga	-0.47	39.08
+Roda de Barà	1.46	41.19
+Esporles	2.58	39.67
+Los Molinos	-4.07	40.72
+Mocejón	-3.92	39.94
+La Luisiana	-5.25	37.53
+Alcover	1.17	41.26
+Vegadeo	-7.05	43.47
+Villanueva de Algaidas	-4.45	37.18
+Ferreries	4.01	39.98
+Adamuz	-4.52	38.03
+Monesterio	-6.27	38.08
+Borja	-1.53	41.83
+Casas Ibáñez	-1.47	39.28
+Vergel	0.01	38.85
+Malpartida de Cáceres	-6.51	39.45
+Santa Amalia	-6.01	39.01
+Chauchina	-3.77	37.20
+Iniesta	-1.75	39.43
+Magaluf	2.54	39.51
+Alosno	-7.11	37.55
+Valdepeñas de Jaén	-3.81	37.59
+Elorz	-1.56	42.73
+Borriol	-0.07	40.04
+El Saucejo	-5.10	37.07
+Aielo de Malferit	-0.58	38.88
+Tapia de Casariego	-6.94	43.57
+Calamocha	-1.30	40.92
+Corgo	-7.43	42.94
+Teba	-4.92	36.98
+Ribadumia	-8.75	42.52
+La Roda de Andalucía	-4.78	37.20
+Ses Salines	3.05	39.34
+Malpartida de Plasencia	-6.05	39.98
+Zalamea de la Serena	-5.66	38.65
+Moraña	-8.58	42.55
+Bellpuig	1.01	41.63
+Algaida	2.90	39.56
+Astigarraga	-1.95	43.28
+La Herradura	-3.74	36.73
+Breña Baja	-17.79	28.63
+Algarinejo	-4.16	37.33
+La Pola de Gordón	-5.67	42.86
+Monterroso	-7.83	42.79
+Almogía	-4.54	36.83
+Beas	-6.79	37.43
+Villa de Don Fadrique	-3.22	39.62
+Sotillo de la Adrada	-4.58	40.29
+Port d'Alcúdia	3.13	39.84
+Valencia de Don Juan	-5.52	42.29
+Santa Marta	-6.63	38.61
+Moclín	-3.79	37.34
+Fuentes de Ebro	-0.63	41.51
+Navahermosa	-4.47	39.64
+Librilla	-1.36	37.89
+Agurain / Salvatierra	-2.39	42.85
+Sabiote	-3.31	38.07
+Calera y Chozas	-4.98	39.88
+Quiroga	-7.27	42.48
+Burguillos	-5.97	37.58
+Valleseco	-15.58	28.04
+Épila	-1.28	41.60
+Moraleja de Enmedio	-3.86	40.26
+Soto del Barco	-6.07	43.53
+Casarrubios del Monte	-4.04	40.19
+Monserrat	-0.60	39.37
+Mollina	-4.66	37.13
+Villares de la Reina	-5.65	41.01
+Los Corrales	-4.98	37.10
+Coma-ruga	1.53	41.18
+Urduña / Orduña	-3.01	42.99
+El Franco	-6.87	43.56
+Mercadal	4.09	39.99
+Dumbría	-9.11	43.01
+Sariñena	-0.16	41.79
+Arroyo de San Serván	-6.45	38.85
+Cabrera de Mar	2.40	41.52
+Santillana	-4.11	43.39
+Casares	-5.29	36.45
+Dosrius	2.42	41.58
+Torrelaguna	-3.54	40.83
+Frontera	-18.00	27.75
+Autol	-2.01	42.22
+Cájar	-3.57	37.13
+Sarrià de Ter	2.83	42.02
+Eskoriatza	-2.53	43.02
+Mazagón	-6.83	37.14
+Villalonga	-0.21	38.89
+els Pallaresos	1.27	41.17
+Peguera	2.45	39.54
+Lopera	-4.21	37.95
+Munera	-2.48	39.04
+Begur	3.22	41.95
+Porzuna	-4.15	39.15
+Altafulla	1.37	41.14
+Flix	0.55	41.23
+Arbo	-8.32	42.12
+Niebla	-6.68	37.36
+Cuevas de San Marcos	-4.41	37.27
+Fuente Vaqueros	-3.78	37.22
+Villamalea	-1.58	39.37
+Montemayor	-4.70	37.65
+Viator	-2.43	36.89
+Cobeña	-3.50	40.57
+Miengo	-4.00	43.43
+Arjonilla	-4.11	37.97
+Finestrat	-0.21	38.57
+Cistierna	-5.13	42.80
+Elche de la Sierra	-2.05	38.45
+Bellreguard	-0.17	38.95
+Huarte-Uharte	-1.59	42.83
+Valverde de Leganés	-6.98	38.67
+Sils	2.75	41.81
+Colunga	-5.27	43.49
+Alquerías del Niño Perdido	-0.13	39.89
+Lousame	-8.85	42.76
+El Tiemblo	-4.50	40.42
+Cómpeta	-3.97	36.83
+Cala d'Or	3.23	39.38
+Hervás	-5.87	40.27
+Arriate	-5.14	36.80
+Taboada	-7.82	42.70
+Salteras	-6.11	37.42
+Gilena	-4.91	37.25
+Espera	-5.81	36.87
+Villanueva de Gállego	-0.82	41.77
+Villamediana de Iregua	-2.42	42.43
+Hornachos	-6.07	38.55
+Villafranca de Córdoba	-4.55	37.96
+Espejo	-4.55	37.68
+La Lantejuela	-5.22	37.35
+Cartes	-4.07	43.33
+Villamanrique de la Condesa	-6.31	37.24
+Lanjarón	-3.48	36.92
+Campo Real	-3.38	40.33
+Náquera	-0.42	39.65
+Bescanó	2.74	41.97
+Horcajo de Santiago	-3.00	39.84
+Azagra	-1.90	42.30
+Hinojos	-6.38	37.29
+Villafranca del Bierzo	-6.81	42.61
+Rus	-3.46	38.05
+Llosa de Ranes	-0.54	39.02
+Mendavia	-2.20	42.44
+Tíjola	-2.43	37.35
+Ampuero	-3.42	43.34
+Covelo	-8.35	42.23
+els Poblets	0.02	38.85
+Numancia de la Sagra	-3.85	40.07
+Cantalejo	-3.93	41.26
+Santa Bárbara	0.49	40.72
+Dalías	-2.87	36.82
+Peñaflor	-5.35	37.71
+Bera	-1.69	43.28
+Begonte	-7.69	43.15
+Canet d'En Berenguer	-0.22	39.68
+Toreno	-6.51	42.70
+Rafal	-0.85	38.10
+Villanueva de Alcardete	-3.01	39.67
+Artesa de Segre	1.05	41.89
+El Pardo	-3.77	40.51
+Tamarit de Llitera / Tamarite de Litera	0.42	41.87
+Aznalcázar	-6.25	37.30
+Villaviciosa de Córdoba	-5.02	38.08
+Barcarrota	-6.85	38.51
+Benitachell	0.14	38.73
+Calanda	-0.23	40.94
+Villar del Arzobispo	-0.82	39.73
+Paterna del Campo	-6.40	37.42
+Herrera del Duque	-5.05	39.17
+Castejón	-1.69	42.17
+Breda	2.56	41.75
+Talarrubias	-5.23	39.04
+Sant Joan de les Abadesses	2.29	42.23
+Biar	-0.76	38.63
+Trazo	-8.53	43.02
+Cariñena	-1.22	41.34
+Sariegos	-5.63	42.65
+Villanueva del Fresno	-7.17	38.38
+Yeste	-2.32	38.37
+Zarza de Alange	-6.22	38.82
+Cortes de la Frontera	-5.34	36.62
+Olmedo	-4.69	41.29
+Alcorisa	-0.38	40.89
+Belalcázar	-5.17	38.58
+El Rubio	-4.99	37.36
+Puebla de Alfindén	-0.75	41.63
+Pradejón	-2.07	42.33
+Rincón de Soto	-1.85	42.23
+Pliego	-1.50	37.99
+Almenar	0.57	41.80
+Molina de Aragón	-1.89	40.84
+Polán	-4.17	39.79
+Catoira	-8.72	42.67
+Zalamea la Real	-6.66	37.68
+A Baña	-8.76	42.96
+Cantoria	-2.19	37.35
+Camponaraya	-6.67	42.58
+La Antilla	-7.21	37.21
+Cartelle	-8.07	42.25
+Albalat dels Sorells	-0.35	39.53
+Cigales	-4.70	41.76
+Carracedelo	-6.73	42.56
+Benijofar	-0.74	38.08
+Bélmez	-5.20	38.27
+Carbajosa de la Sagrada	-5.65	40.93
+Fuente el Fresno	-3.77	39.23
+Pastoriza	-8.47	43.33
+Albalat de la Ribera	-0.38	39.20
+Albuixech	-0.32	39.55
+Hostalric	2.63	41.75
+Coaña	-6.76	43.51
+Graus	0.34	42.19
+Villaescusa	-4.17	42.96
+Olite	-1.65	42.48
+Villasana de Mena	-3.28	43.10
+Ribaforada	-1.51	42.00
+Villalba del Alcor	-6.47	37.40
+Periana	-4.19	36.93
+Becerreá	-7.16	42.86
+Castellar de Santisteban	-3.13	38.25
+Jamilena	-3.91	37.75
+Rodeiro	-7.96	42.65
+Illueca	-1.63	41.54
+Alhama de Almería	-2.57	36.96
+Villanueva de la Reina	-3.92	38.00
+Celrà	2.88	42.03
+Gálvez	-4.27	39.70
+Mallén	-1.42	41.90
+Villanueva del Rosario	-4.37	37.00
+Chinchilla de Monte Aragón	-1.72	38.92
+Polop	-0.13	38.62
+Villavieja	-0.18	39.85
+Campdevànol	2.17	42.22
+Pedrajas de San Esteban	-4.58	41.34
+Olvega	-1.98	41.78
+Alcolea del Río	-5.67	37.62
+Vallada	-0.69	38.90
+Alfarràs	0.58	41.82
+Torrejoncillo	-6.47	39.90
+Noblejas	-3.44	39.98
+Murchante	-1.66	42.03
+Sierra de Yeguas	-4.87	37.12
+Calaf	1.51	41.73
+Vallehermosa	-17.27	28.18
+La Puebla de los Infantes	-5.39	37.78
+Yunquera	-4.92	36.73
+Coles	-7.83	42.40
+Ribera del Fresno	-6.24	38.55
+Simat de la Valldigna	-0.32	39.03
+Collbató	1.83	41.57
+Villarejo de Órbigo	-5.90	42.45
+Casabermeja	-4.43	36.89
+Cebolla	-4.57	39.95
+San Esteban de Gormaz	-3.20	41.57
+Luque	-4.28	37.56
+Altura	-0.52	39.85
+Tabernas	-2.39	37.05
+Robledo de Chavela	-4.24	40.50
+Balsareny	1.87	41.86
+Maceda	-7.65	42.27
+Terradillos	-5.54	40.84
+Fuensanta de Martos	-3.91	37.65
+Colmenar	-4.34	36.91
+Cebreros	-4.46	40.46
+Utrillas	-0.85	40.81
+Castroverde	-7.32	43.03
+Ágreda	-1.92	41.86
+Benalúa de Guadix	-3.16	37.35
+Torrejón de Velasco	-3.78	40.19
+Selva	2.90	39.76
+Puente Nuevo	-7.19	43.35
+Los Montesinos	-0.75	38.03
+Abadín	-7.48	43.37
+Orellana la Vieja	-5.53	39.01
+Cañete de las Torres	-4.32	37.87
+Zamudio	-2.87	43.29
+Landa	-2.95	43.38
+Mesia	-8.27	43.10
+Badolatosa	-4.67	37.31
+Portas	-8.66	42.59
+Burguillos del Cerro	-6.59	38.38
+Antas	-1.92	37.25
+Pantón	-7.60	42.52
+El Bonillo	-2.54	38.95
+Beriáin	-1.64	42.73
+Boborás	-8.14	42.43
+Baralla	-7.25	42.89
+Losar de la Vera	-5.60	40.12
+Sant Salvador de Guardiola	1.77	41.68
+Méntrida	-4.19	40.24
+Sant Martí Sarroca	1.61	41.39
+Valdetorres de Jarama	-3.51	40.69
+Benahadux	-2.46	36.92
+Urda	-3.71	39.41
+Láncara	-7.34	42.86
+Santa María del Páramo	-5.75	42.36
+Jarandilla de la Vera	-5.66	40.13
+Cervera del Río Alhama	-1.96	42.01
+Begíjar	-3.53	37.98
+Ajalvir	-3.48	40.53
+Pegalajar	-3.65	37.74
+Puebla de Guzmán	-7.25	37.61
+Maside	-8.03	42.41
+La Alameda de la Sagra	-3.79	40.01
+Torrenueva	-3.36	38.64
+Villarta de San Juan	-3.42	39.24
+Castandiello	-5.89	43.28
+Cañada Rosal	-5.21	37.60
+Pantoja	-3.83	40.04
+Tanque	-16.83	28.37
+Dueñas	-4.55	41.88
+Cambil	-3.57	37.68
+Alcuéscar	-6.23	39.18
+Corbera	-0.35	39.15
+Mojados	-4.66	41.43
+Sineu	3.01	39.64
+Casasimarro	-2.03	39.37
+Juneda	0.82	41.55
+Calatorao	-1.35	41.52
+Pruna	-5.22	36.97
+Monistrol de Montserrat	1.85	41.62
+Santa Olalla	-4.43	40.02
+Santa Susanna	2.72	41.63
+Milagro	-1.77	42.24
+Setenil de las Bodegas	-5.18	36.86
+Villaconejos	-3.48	40.10
+Güéjar-Sierra	-3.44	37.16
+Ibros	-3.50	38.02
+Bárcena de Cicero	-3.51	43.42
+Gádor	-2.49	36.95
+Navalquejigo	-4.05	40.61
+Playa de las Américas	-16.73	28.06
+Valdezorras	-5.93	37.43
+Torralba de Calatrava	-3.75	39.02
+Saldaña	-4.74	42.52
+Lo Pagán	-0.79	37.82
+Alguaire	0.58	41.74
+Sober	-7.59	42.46
+San Bartolomé de la Torre	-7.11	37.45
+Menasalbas	-4.28	39.64
+Yeles	-3.80	40.12
+Castell de Ferro	-3.35	36.73
+l'Estartit	3.20	42.05
+Vitigudino	-6.43	41.01
+Cea	-7.99	42.47
+Gandesa	0.44	41.05
+Guarromán	-3.69	38.18
+Ríogordo	-4.29	36.92
+Ugena	-3.88	40.16
+Seva	2.28	41.84
+Viso del Marqués	-3.56	38.52
+Pedrola	-1.21	41.79
+Zahinos	-6.96	38.33
+Castellar de la Frontera	-5.45	36.32
+Madroñera	-5.76	39.43
+Navarrés	-0.69	39.10
+Gallur	-1.32	41.87
+Pedro Abad	-4.46	37.97
+Nambroca	-3.94	39.80
+Cabrerizos	-5.61	40.98
+Cuarte de Huerva	-0.93	41.59
+Òdena	1.65	41.60
+Port de Sóller	2.70	39.80
+Benamocarra	-4.16	36.79
+El Perelló	-0.28	39.28
+Colònia de Sant Jordi	2.99	39.32
+El Perelló	0.71	40.87
+Cadaqués	3.28	42.29
+Villarrubia	-4.90	37.85
+Valmojado	-4.09	40.20
+Benavides	-5.89	42.50
+Consell	2.81	39.67
+Recas	-3.99	40.05
+Torrejón del Rey	-3.33	40.64
+Cobisa	-4.03	39.80
+Cubas	-3.84	40.19
+Lama	-8.43	42.40
+Puebla de Sancho Pérez	-6.40	38.40
+Carcabuey	-4.27	37.44
+Villarrubia de Santiago	-3.37	39.99
+El Viso	-4.95	38.48
+Sahagún	-5.03	42.37
+Humilladero	-4.70	37.11
+Los Molares	-5.72	37.16
+Oropesa	-5.17	39.92
+Andosilla	-1.67	42.38
+Fuenmayor	-2.56	42.47
+Ossa de Montiel	-2.75	38.96
+Cella	-1.29	40.45
+Subirats	1.83	41.40
+Villamayor de Gállego	-0.77	41.69
+Morella	-0.10	40.62
+Martín de la Jara	-4.96	37.11
+Villafranca	-1.75	42.28
+Alfara del Patriarca	-0.38	39.55
+Oion / Oyón	-2.44	42.51
+Fasnia	-16.44	28.24
+Brihuega	-2.87	40.76
+Anna	-0.65	39.02
+Salar	-4.07	37.15
+Villamayor de Santiago	-2.92	39.73
+Formentera de Segura	-0.75	38.09
+Láchar	-3.83	37.20
+Pozuelo de Calatrava	-3.83	38.58
+Santa Oliva	1.55	41.25
+Los Navalmorales	-4.64	39.73
+Orgaz	-3.88	39.65
+Avión	-8.25	42.38
+Monterrubio de la Serena	-5.45	38.59
+Palazuelos de Eresma	-4.06	40.93
+Baños de la Encina	-3.77	38.17
+Los Navalucillos	-4.64	39.67
+Fuente-Álamo	-1.43	38.69
+Turre	-1.89	37.15
+Faura	-0.25	39.72
+Huesa	-3.08	37.76
+Moraleda de Zafayona	-3.97	37.17
+Los Gigantes	-16.84	28.24
+Llombai	-0.57	39.28
+Torreblascopedro	-3.64	38.00
+Serranillos del Valle	-3.88	40.20
+Petra	3.11	39.61
+Camarena	-4.12	40.09
+Molvízar	-3.61	36.79
+Cruce de Arinaga	-15.43	27.88
+Escalona	-4.40	40.17
+Valdelacalzada	-6.70	38.89
+Cervera de Pisuerga	-4.50	42.87
+Zújar	-2.84	37.54
+Marinaleda	-4.96	37.37
+Santovenia de Pisuerga	-4.69	41.69
+Pozo-Cañada	-1.74	38.80
+Sorbas	-2.12	37.10
+Torre de la Horadada	-0.76	37.87
+Carrión de Calatrava	-3.82	39.02
+El Provencio	-2.57	39.38
+Falset	0.82	41.15
+Nava de la Asunción	-4.49	41.16
+La Puerta de Segura	-2.74	38.35
+Carcastillo	-1.44	42.38
+Arroyo del Ojanco	-2.89	38.32
+Balazote	-2.15	38.88
+Sant Francesc de Formentera	1.43	38.71
+Sencelles	2.90	39.65
+Fuentes de León	-6.54	38.07
+Quart d’Onyar	2.84	41.94
+Tijarafe	-17.95	28.70
+Lerma	-3.76	42.03
+Montejicar	-3.51	37.57
+Vega de Espinareda	-6.65	42.73
+Albelda de Iregua	-2.47	42.36
+El Cerro de Andévalo	-6.94	37.74
+Marcilla	-1.74	42.33
+Ardales	-4.85	36.88
+Dos Torres	-4.90	38.45
+Berlanga	-5.82	38.28
+Ricla	-1.40	41.51
+Mondéjar	-3.11	40.32
+Portillo	-4.59	41.48
+Chella	-0.66	39.04
+Vélez de Benaudalla	-3.52	36.83
+Chilches	-0.19	39.78
+Lillo	-3.31	39.72
+Sant Joan les Fonts	2.51	42.21
+Arboleas	-2.07	37.35
+Torre del Bierzo	-6.37	42.61
+Lobón	-6.62	38.85
+Toén	-7.95	42.32
+Cabanes	0.04	40.16
+Solana de los Barros	-6.54	38.73
+Falces	-1.79	42.39
+Villanueva de la Fuente	-2.70	38.69
+Godelleta	-0.68	39.42
+Borox	-3.74	40.07
+Montuïri	2.98	39.57
+Linyola	0.92	41.70
+Carrizo de la Ribera	-5.83	42.58
+Puente la Reina	-1.81	42.67
+Vinalesa	-0.37	39.53
+Boecillo	-4.70	41.54
+Pedrezuela	-3.60	40.74
+Genovés	-0.47	38.99
+Valverde del Fresno	-6.88	40.22
+María de Huerva	-1.00	41.54
+Villafranca del Cid	-0.26	40.43
+Almedinilla	-4.09	37.44
+Frigiliana	-3.89	36.79
+Gualchos	-3.39	36.74
+Nogueira de Ramuín	-7.75	42.42
+Puente Viesgo	-3.97	43.30
+Aldeanueva de Ebro	-1.89	42.23
+Fustiñana	-1.49	42.02
+Castril	-2.78	37.80
+Ugíjar	-3.06	36.96
+Las Mesas	-2.77	39.39
+Lucena del Puerto	-6.73	37.30
+Cabezón	-4.65	41.73
+Villasequilla de Yepes	-3.73	39.88
+Getaria	-2.20	43.30
+Quatretonda	-0.40	38.95
+Caparroso	-1.65	42.34
+La Garrovilla	-6.48	38.92
+Vilafranca de Bonany	3.09	39.57
+Campanet	2.97	39.77
+Torrenueva	-3.49	36.70
+Llutxent	-0.35	38.93
+Lobios	-7.53	42.41
+Creixell	1.44	41.17
+Manuel	-0.49	39.05
+Higuera la Real	-6.69	38.14
+Carbonero el Mayor	-4.26	41.12
+Carranque	-3.90	40.17
+Casarabonela	-4.84	36.79
+Catadau	-0.57	39.27
+Mequinensa / Mequinenza	0.30	41.37
+Granja de Torrehermosa	-5.58	38.32
+Santa Cruz	-1.06	38.02
+Boimorto	-8.13	43.00
+Yuncler	-3.90	40.04
+Perales de Tajuña	-3.35	40.23
+San Mateo de Gállego	-0.77	41.83
+L'Ampolla	0.71	40.81
+Herrera de Pisuerga	-4.33	42.59
+Monfero	-8.02	43.33
+Comillas	-4.29	43.39
+Encinas Reales	-4.49	37.27
+Jalón	-0.01	38.74
+San Cristóbal de Segovia	-4.08	40.95
+Pedralba	-0.72	39.60
+Camprodon	2.37	42.31
+Valtierra	-1.63	42.20
+Almudévar	-0.58	42.04
+Padrenda	-8.15	42.13
+Serón	-2.51	37.34
+Ontur	-1.50	38.62
+El Hoyo de Pinares	-4.42	40.50
+Velada	-4.98	39.98
+Deifontes	-3.60	37.33
+Cesuras	-8.20	43.17
+Villahermosa	-2.87	38.75
+Yunquera de Henares	-3.16	40.75
+Echarri-Aranaz	-2.06	42.91
+El Barco de Ávila	-5.52	40.36
+Fiñana	-2.84	37.17
+Manzanilla	-6.43	37.39
+Funes	-1.80	42.32
+Castilleja de Guzmán	-6.06	37.41
+Buñuel	-1.45	41.98
+Navacerrada	-4.02	40.73
+Oria	-2.29	37.49
+Rafelguaraf	-0.46	39.05
+Zaratán	-4.78	41.66
+Puntallana	-17.73	28.73
+Garrovillas	-6.55	39.71
+Jabalquinto	-3.73	38.02
+Monreal del Campo	-1.36	40.79
+Santa Cruz del Retamar	-4.24	40.12
+Casinos	-0.70	39.70
+Arguedas	-1.60	42.18
+Cànoves i Samalús	2.35	41.68
+Pina de Ebro	-0.53	41.49
+A Pobra do Brollon	-7.39	42.56
+El Pla de Santa Maria	1.29	41.36
+Bienvenida	-6.20	38.30
+Pinseque	-1.10	41.74
+Pals	3.15	41.97
+Ponts	1.19	41.92
+Sopuerta	-3.16	43.26
+Belmonte	-2.70	39.56
+La Lastrilla	-4.10	40.97
+Tielmes	-3.31	40.25
+Medellín	-5.96	38.96
+Paradela	-7.57	42.77
+Villatobas	-3.32	39.90
+Amoeiro	-7.95	42.42
+Cortes de Baza	-2.77	37.66
+San Leonardo de Yagüe	-3.07	41.83
+Agullent	-0.55	38.82
+Aldeanueva de la Vera	-5.70	40.13
+Carrión de los Condes	-4.60	42.34
+Ojén	-4.86	36.56
+Piles	-0.13	38.94
+Valdilecha	-3.30	40.30
+Navas del Rey	-4.25	40.39
+Sant Josep de sa Talaia	1.29	38.92
+Murgia	-2.82	42.96
+Tejeda	-15.62	28.00
+Serra	-0.43	39.68
+Barlovento	-17.80	28.83
+La Romana	-0.90	38.37
+Espiel	-5.02	38.20
+La Guardia	-3.48	39.79
+Alpera	-1.23	38.96
+Montealegre del Castillo	-1.33	38.79
+Sobrado	-8.03	43.04
+El Toro	2.48	39.48
+Almorox	-4.39	40.23
+O Incio	-7.35	42.63
+Zurgena	-2.04	37.34
+La Coronada	-5.67	38.92
+Bande	-7.97	42.03
+Aiguafreda	2.25	41.77
+Avellaneda	-3.16	43.23
+Castelló de Rugat	-0.37	38.88
+Cazalla	-1.67	37.65
+Minglanilla	-1.60	39.53
+Boñar	-5.32	42.87
+La Guardia de Jaén	-3.69	37.74
+Cadrete	-0.96	41.56
+Ramales de la Victoria	-3.47	43.26
+Benamaurel	-2.70	37.61
+Alberite	-2.44	42.41
+Villablanca	-7.34	37.30
+Carrión de los Céspedes	-6.33	37.37
+Santa Marina del Rey	-5.86	42.51
+Villar del Rey	-6.85	39.13
+Benahavís	-5.05	36.52
+Paredes de Nava	-4.69	42.15
+Aitona	0.47	41.48
+Santo Tomé	-3.10	38.03
+Busot	-0.42	38.48
+Torrefarrera	0.61	41.67
+Albaida del Aljarafe	-6.17	37.42
+La Adrada	-4.64	40.30
+La Cabrera	-3.61	40.86
+Olivella	1.82	41.32
+Bellvís	0.82	41.67
+Carreña	-4.85	43.32
+Lezama	-2.97	43.03
+Tolox	-4.91	36.69
+Noja	-3.52	43.49
+Cualedro	-7.59	41.99
+Guadalupe	-5.33	39.45
+Alozaina	-4.86	36.73
+Roa	-3.93	41.70
+Aranga	-8.02	43.23
+Daimús	-0.15	38.97
+Canillas de Aceituno	-4.08	36.87
+Cabra del Santo Cristo	-3.29	37.70
+Valencia del Ventoso	-6.47	38.27
+Benasque	0.52	42.61
+Polinyà de Xúquer	-0.37	39.20
+Navalcán	-5.08	40.07
+Dosbarrios	-3.48	39.88
+Pola de Allande	-6.62	43.27
+Siruela	-5.05	38.98
+Purullena	-3.19	37.32
+Besalú	2.70	42.20
+Valdeolmos	-3.45	40.64
+Logrosán	-5.49	39.34
+La Codosera	-7.17	39.21
+Fitero	-1.86	42.06
+Tembleque	-3.50	39.70
+Cabezuela del Valle	-5.81	40.19
+Portonovo	-8.83	42.39
+Pelayos de la Presa	-4.33	40.36
+Gurb	2.24	41.95
+Hermigua	-17.19	28.17
+Vilablareix	2.77	41.96
+Cadreita	-1.68	42.22
+Pobra de Trives	-7.25	42.34
+Segura de León	-6.52	38.12
+Aoiz	-1.37	42.79
+Daroca	-1.41	41.11
+Torremegía	-6.38	38.79
+Ajofrín	-3.98	39.71
+El Carpio de Tajo	-4.45	39.89
+Zafarraya	-4.14	36.98
+Bagà	1.86	42.25
+Castellar de Santiago	-3.28	38.54
+Idiazabal	-2.23	43.01
+Salvaleón	-6.79	38.51
+Portillo de Toledo	-4.23	40.06
+Santa Maria de Corcó	2.37	42.03
+Villanueva de la Vera	-5.46	40.13
+Higuera de Vargas	-6.98	38.45
+Villanueva de la Jara	-1.93	39.43
+Albalate del Arzobispo	-0.51	41.12
+Boal	-6.82	43.43
+Noalejo	-3.66	37.53
+Grazalema	-5.37	36.76
+Morales del Vino	-5.73	41.45
+Gerindote	-4.30	39.97
+El Toboso	-3.00	39.51
+Escacena del Campo	-6.39	37.41
+Casarrubuelos	-3.83	40.17
+Villarrasa	-6.61	37.39
+La Font de la Figuera	-0.88	38.80
+La Gineta	-2.00	39.11
+Piedralaves	-4.70	40.32
+Quijorna	-4.06	40.43
+Villadecanes	-6.76	42.58
+Navaconcejo	-5.83	40.18
+Gilet	-0.32	39.68
+Maria de la Salut	3.07	39.66
+Navaluenga	-4.71	40.41
+Granja de Rocamora	-0.89	38.15
+Orcera	-2.66	38.32
+Sant Pere de Riudebitlles	1.70	41.45
+Algorfa	-0.80	38.09
+Barraco	-4.64	40.48
+Nava del Rey	-5.08	41.33
+Ezcaray	-3.01	42.33
+Belorado	-3.19	42.42
+Brozas	-6.78	39.61
+Orba	-0.06	38.78
+La Pueblanueva	-4.68	39.91
+Fuente de Piedra	-4.73	37.14
+Avinyó	1.97	41.86
+Canena	-3.48	38.05
+Madrigalejo	-5.63	39.14
+Orkoien	-1.70	42.82
+Batea	0.31	41.09
+Hondón de las Nieves	-0.85	38.31
+Campillo de Arenas	-3.64	37.56
+Monda	-4.83	36.63
+San Justo de la Vega	-6.02	42.46
+Valderrobres	0.15	40.87
+Ceclavín	-6.77	39.82
+Huete	-2.69	40.15
+Riós	-7.28	41.97
+Sort	1.13	42.41
+Salas de los Infantes	-3.29	42.02
+Campo de Caso	-5.34	43.18
+Cedillo del Condado	-3.92	40.11
+Cañete la Real	-5.02	36.95
+Guaro	-4.83	36.66
+Alajeró	-17.24	28.06
+Campos del Río	-1.35	38.04
+Puente de Génave	-2.80	38.36
+Fornelos de Montes	-8.45	42.34
+Arbeca	0.92	41.54
+Ateca	-1.79	41.33
+Almargen	-5.02	37.00
+Riaza	-3.48	41.28
+Muros de Nalón	-6.10	43.54
+Villalón de Campos	-5.03	42.10
+Vélez-Blanco	-2.10	37.69
+Alcoletge	0.69	41.65
+Coca	-4.52	41.22
+Dozón	-8.02	42.58
+Almoharín	-6.04	39.18
+Cuevas del Campo	-2.93	37.61
+Cobeja	-3.86	40.02
+Valderas	-5.44	42.08
+Santa Eugènia de Berga	2.28	41.90
+Mayorga	-5.26	42.17
+Castrelo de Miño	-8.11	42.28
+Ribes de Freser	2.17	42.30
+Monturque	-4.58	37.47
+Real de Montroi	-0.60	39.33
+Arriba	-5.54	43.52
+Covaleda	-2.88	41.93
+Galisteo	-6.27	39.98
+Llubí	3.01	39.70
+La Plaza	-6.10	43.16
+Cifuentes	-2.62	40.79
+Càrcer	-0.57	39.07
+Aldea del Rey	-3.84	38.74
+Brea de Aragón	-1.60	41.52
+Cenicero	-2.64	42.48
+Quinto	-0.50	41.42
+Benimodo	-0.53	39.21
+Alange	-6.25	38.78
+Lumbrales	-6.72	40.94
+Quel	-2.05	42.23
+Montánchez	-6.15	39.23
+Puebla de Obando	-6.63	39.18
+Belmonte	-6.22	43.28
+Guadahortuna	-3.40	37.56
+La Pobla de Claramunt	1.68	41.55
+Montizón	-3.10	38.34
+El Varadero	-3.52	36.73
+La Torrecilla	-1.73	37.62
+Maella	0.14	41.12
+Barrax	-2.20	39.05
+Baños de Molgas	-7.67	42.24
+El Viso de San Juan	-3.92	40.14
+Usagre	-6.17	38.35
+Grañén	-0.37	41.94
+Selaya	-3.81	43.21
+Aguadulce	-4.99	37.25
+Aldea del Fresno	-4.20	40.32
+Chucena	-6.39	37.36
+Benzú	-5.37	35.92
+San Román	-7.06	42.87
+Chelva	-1.00	39.75
+El Bosque	-5.51	36.76
+Talamanca de Jarama	-3.51	40.74
+Luzmela	-4.21	43.30
+Torres de Segre	0.51	41.53
+Yátova	-0.80	39.38
+Vilaflor	-16.64	28.16
+Alconchel	-7.07	38.52
+Arquillos	-3.43	38.18
+Arenas del Rey	-3.89	36.96
+Oimbra	-7.47	41.89
+Chozas de Abajo	-5.69	42.51
+Benisanó	-0.57	39.62
+Malpica	-4.55	39.90
+Espinosa de los Monteros	-3.55	43.08
+Ontígola	-3.57	40.00
+Cilleros	-6.79	40.11
+Muiños	-7.97	41.96
+Larraga	-1.85	42.56
+Xeresa	-0.22	39.02
+Beneixama	-0.77	38.70
+Fines	-2.26	37.36
+Bimenes	-5.55	43.32
+San Juan de Moró	-0.14	40.06
+El Gastor	-5.32	36.85
+Güevéjar	-3.60	37.26
+Sant Joan de Mediona	1.61	41.48
+Fuentealbilla	-1.55	39.27
+Cijuela	-3.81	37.20
+Corcubión	-9.19	42.94
+Aldeamayor de San Martín	-4.64	41.51
+Melgar de Fernamental	-4.24	42.40
+Fuenlabrada de los Montes	-4.94	39.13
+Garafía	-17.93	28.82
+San Antolín	-6.87	43.04
+Soto de la Vega	-5.88	42.33
+Híjar	-0.45	41.17
+Sádaba	-1.27	42.28
+Ledaña	-1.70	39.37
+Chozas de Canales	-4.04	40.10
+Valdefresno	-5.49	42.59
+Valldemossa	2.62	39.71
+Almáchar	-4.22	36.81
+Socovos	-1.98	38.33
+Benifairó de les Valls	-0.27	39.73
+Villadiego	-4.01	42.52
+Arenas de Iguña	-4.05	43.18
+Villamanta	-4.11	40.30
+Sierra de Fuentes	-6.27	39.44
+Aliseda	-6.69	39.42
+Fuencaliente de la Palma	-17.85	28.49
+Palmeira	-8.95	42.58
+Bareyo	-3.60	43.47
+Mundaka	-2.70	43.41
+O Páramo	-7.30	42.95
+Real de Gandía	-0.19	38.95
+Cuevas de Vinromá	0.12	40.31
+Higuera de Arjona	-3.99	37.97
+Salvatierra de los Barros	-6.68	38.49
+Oliva de Mérida	-6.12	38.79
+El Burgo de Ebro	-0.74	41.57
+Ambía	-7.74	42.21
+Seròs	0.42	41.47
+Fuentesaúco	-5.50	41.23
+Valdeganga	-1.68	39.14
+Mediona	1.61	41.48
+Arcos de Jalón	-2.27	41.22
+Oliana	1.31	42.07
+Samos	-7.33	42.73
+Bélmez de la Moraleda	-3.38	37.72
+Cuevas del Becerro	-5.04	36.88
+Molledo	-4.04	43.15
+Sobradelo	-8.78	42.58
+Alfajarín	-0.70	41.61
+Favara	-0.28	39.12
+Horche	-3.06	40.56
+Ledesma	-6.00	41.09
+Artana	-0.26	39.89
+Gaucín	-5.32	36.52
+Mansilla de las Mulas	-5.42	42.50
+Rosal de la Frontera	-7.22	37.97
+Moraira	0.13	38.69
+Cobatillas	-1.08	38.06
+les Borges del Camp	1.02	41.17
+La Victoria	-4.85	37.68
+Villar del Olmo	-3.23	40.33
+Chapinería	-4.21	40.38
+Quintanar de la Sierra	-3.04	41.98
+Castropodame	-6.47	42.58
+Pozohondo	-1.91	38.72
+Puente de Domingo Flórez	-6.82	42.41
+Vallgorguina	2.51	41.65
+La Iruela	-3.00	37.92
+Fornells de la Selva	2.81	41.93
+Chirivel	-2.27	37.60
+Serradilla	-6.14	39.83
+Camuñas	-3.46	39.43
+Buitrago del Lozoya	-3.63	40.99
+Castro Caldelas	-7.43	42.37
+Laujar de Andarax	-2.89	37.00
+Berriobeiti	-1.70	42.85
+Cuadros	-5.64	42.71
+Bellver de Cerdanya	1.78	42.37
+Lerín	-1.97	42.48
+La Alberca de Záncara	-2.49	39.51
+Madrigal de las Altas Torres	-5.00	41.09
+les Planes d'Hostoles	2.54	42.06
+Rairiz de Veiga	-7.84	42.08
+La Albuera	-6.82	38.72
+Vilaión	-6.71	43.45
+Viana de Cega	-4.75	41.53
+Chiloeches	-3.16	40.57
+Frailes	-3.84	37.49
+Gata	-6.60	40.24
+Cardeña	-4.32	38.27
+Combarro	-8.71	42.43
+Beniparrell	-0.42	39.38
+Montaberner	-0.50	38.89
+Zorita	-5.70	39.29
+Meira	-7.29	43.21
+Sisante	-2.20	39.41
+Belvis de la Jara	-4.95	39.76
+Segura de la Sierra	-2.65	38.30
+Laza	-7.46	42.06
+Riudellots de la Selva	2.80	41.89
+Montroy	-0.62	39.33
+Sarreaus	-7.60	42.09
+Cabañas de la Sagra	-3.95	40.01
+Uceda	-3.46	40.84
+Alcaraz	-2.49	38.67
+Ea	-2.59	43.38
+Trasmiras	-7.62	42.03
+Torres	-3.51	37.79
+Villaturiel	-5.49	42.52
+Zarza de Granadilla	-6.05	40.24
+Gurrea de Gállego	-0.76	42.02
+Guadamur	-4.15	39.81
+El Rompido	-7.12	37.22
+Huerta de Valdecarábanos	-3.61	39.86
+Bustarviejo	-3.71	40.86
+Fresno de Torote	-3.41	40.59
+Jacarilla	-0.87	38.06
+Madrigal de la Vera	-5.37	40.15
+Ranón	-6.06	43.55
+Zaidín	0.26	41.60
+Alcántara	-6.88	39.72
+Olazagutía	-2.20	42.88
+Pedroche	-4.76	38.43
+Villacarriedo	-3.81	43.23
+Burguillos de Toledo	-3.99	39.80
+Riola	-0.33	39.20
+Penagos	-3.81	43.35
+Campillo de Altobuey	-1.80	39.60
+Huétor Santillán	-3.52	37.22
+Minaya	-2.32	39.27
+Navalagamella	-4.12	40.47
+Axpe de Busturia	-2.70	43.38
+Baños de Río Tobía	-2.76	42.34
+Alcaucín	-4.11	36.90
+Lezuza	-2.35	38.95
+Villanueva de Tapia	-4.33	37.18
+Chilluévar	-3.03	38.00
+Ríotorto	-7.23	43.35
+Villalba de los Barros	-6.51	38.61
+Coirós	-8.17	43.25
+Montiel	-2.86	38.70
+Lubrín	-2.07	37.22
+Alaejos	-5.22	41.31
+Abenójar	-4.36	38.88
+Torreorgaz	-6.25	39.38
+Valdestillas	-4.77	41.48
+Taboadela	-7.83	42.24
+La Torre de Esteban Hambrán	-4.22	40.17
+Miramar	-0.14	38.95
+Sacedón	-2.73	40.48
+Fuentidueña de Tajo	-3.16	40.12
+Villaralbo	-5.68	41.49
+Navia de Suarna	-7.00	42.97
+Villanueva del Duque	-5.00	38.38
+Almoines	-0.18	38.94
+Magán	-3.93	39.96
+Càlig	0.36	40.46
+Benaoján	-5.25	36.72
+Villafamés	-0.05	40.12
+Dílar	-3.60	37.07
+Puntagorda	-17.98	28.77
+Casas de Don Pedro	-5.33	39.11
+Congosto	-6.52	42.62
+Nerpio	-2.30	38.15
+Palma de Gandía	-0.22	38.93
+Honrubia	-2.28	39.61
+Mendaro	-2.39	43.25
+Pinofranqueado	-6.33	40.30
+Pradoluengo	-3.20	42.32
+Zaratamo	-2.87	43.22
+San Cristóbal de Entreviñas	-5.63	42.05
+Artajona	-1.77	42.59
+Algar	-5.66	36.66
+Rábade	-7.62	43.12
+Alcolea de Calatrava	-4.12	38.99
+El Castillo de las Guardas	-6.32	37.69
+Igüeña	-6.28	42.73
+Campillo de Llerena	-5.83	38.50
+Bustillo del Páramo	-5.79	42.44
+Cañamero	-5.39	39.38
+Ascó	0.57	41.18
+Barxeta	-0.42	39.02
+Villacastín	-4.41	40.78
+Puebla de Sanabria	-6.63	42.05
+Villalpando	-5.41	41.87
+Binaced	0.20	41.83
+Lagartera	-5.20	39.91
+Carballeda de Avia	-8.16	42.32
+Villaseca de la Sagra	-3.88	39.96
+Castilléjar	-2.64	37.72
+Purchena	-2.36	37.35
+Velilla del Río Carrión	-4.85	42.83
+Viñuela	-4.14	36.86
+Rascafría	-3.88	40.90
+Ahigal	-6.19	40.19
+Araia	-2.31	42.89
+Soses	0.48	41.53
+Montemolín	-6.20	38.15
+Barruelo de Santullán	-4.29	42.91
+Polopos	-3.30	36.79
+Valdefuentes	-6.12	39.27
+Zahara	-5.39	36.84
+Albaladejo	-2.81	38.62
+Melón	-8.21	42.26
+Belchite	-0.75	41.31
+Canjáyar	-2.74	37.01
+La Granada	1.72	41.38
+Onzonilla	-5.58	42.52
+Artenara	-15.65	28.02
+Palenciana	-4.58	37.25
+María	-2.16	37.71
+Liétor	-1.95	38.54
+Carrizosa	-2.99	38.84
+Cenlle	-8.09	42.34
+Sabero	-5.15	42.84
+Cabeza la Vaca	-6.42	38.08
+Benamargosa	-4.19	36.83
+Guijo de Galisteo	-6.41	40.09
+Vilasantar	-8.12	43.07
+Lucena del Cid	-0.28	40.13
+Peraleda de la Mata	-5.46	39.85
+Colomera	-3.71	37.37
+La Roca de la Sierra	-6.69	39.11
+Jérica	-0.57	39.92
+Santa Pau	2.57	42.14
+Albesa	0.66	41.75
+Nuñomoral	-6.25	40.41
+Villar de Rena	-5.81	39.08
+Beniarbeig	-0.00	38.82
+Fermoselle	-6.40	41.32
+Fuentes de Oñoro	-6.81	40.59
+Vallfogona de Balaguer	0.81	41.75
+Cerdido	-8.00	43.62
+Masalavés	-0.52	39.14
+Éller	1.79	42.42
+Traiguera	0.29	40.53
+Les Cases d'Alcanar	0.53	40.55
+Piornal	-5.85	40.12
+Trabada	-7.20	43.44
+Macotera	-5.29	40.83
+Quismondo	-4.32	40.11
+Esparragalejo	-6.44	38.94
+Alfamén	-1.24	41.44
+Añora	-4.90	38.42
+Tibi	-0.58	38.53
+Puigpunyent	2.53	39.63
+Pola de Somiedo	-6.26	43.09
+Cádiar	-3.18	36.95
+Ataun	-2.18	43.01
+Doneztebe	-1.67	43.13
+Villamanrique	-3.00	38.55
+Riópar	-2.45	38.50
+Albudeite	-1.39	38.03
+Aínsa	0.14	42.42
+Camp de Mar	2.42	39.54
+Darro	-3.29	37.35
+Antella	-0.59	39.08
+Laguardia	-2.59	42.55
+Jimena	-3.48	37.84
+Benferri	-0.96	38.14
+Matallana de Torío	-5.52	42.87
+Alforja	0.98	41.21
+Venta del Moro	-1.35	39.48
+Ricote	-1.37	38.15
+Carabaña	-3.24	40.25
+Navas del Madroño	-6.65	39.62
+Aldeadávila de la Ribera	-6.62	41.22
+Daya Nueva	-0.76	38.11
+Limpias	-3.42	43.36
+Potes	-4.62	43.15
+Zarza la Mayor	-6.86	39.88
+Abla	-2.78	37.14
+Bárzana	-5.97	43.16
+El Puente del Arzobispo	-5.17	39.80
+Cuevas Bajas	-4.49	37.24
+Rueda	-4.96	41.41
+Campaspero	-4.20	41.49
+Chimeneas	-3.82	37.13
+Montalbán	-0.80	40.83
+Valle de la Serena	-5.80	38.71
+Torres de Berrellén	-1.07	41.76
+Mora de Rubielos	-0.75	40.25
+Térmens	0.77	41.72
+Ullastrell	1.96	41.53
+Lanaja	-0.33	41.77
+Marines	-0.53	39.74
+Obejo	-4.80	38.13
+Comares	-4.25	36.85
+Adzaneta	-0.17	40.22
+L'Alqueria de la Comtessa	-0.15	38.93
+el Torricó / Altorricon	0.41	41.80
+Istán	-4.95	36.58
+Benirredrà	-0.18	38.97
+Casavieja	-4.77	40.28
+Alcaracejos	-4.97	38.38
+Bolbaite	-0.67	39.06
+Cazalegas	-4.68	40.01
+Escalonilla	-4.35	39.93
+Golmés	0.93	41.63
+Los Santos de la Humosa	-3.25	40.50
+Algueña	-1.00	38.34
+La Fuente de San Esteban	-6.26	40.80
+Lominchar	-3.97	40.09
+Oña	-3.41	42.73
+Sant Esteve d'en Bas	2.46	42.12
+Valdepolo	-5.23	42.58
+La Haba	-5.80	38.92
+Villanueva de San Juan	-5.18	37.05
+Burujón	-4.30	39.90
+Moeche	-8.02	43.55
+San Juan de la Arena	-6.07	43.56
+Mas de las Matas	-0.24	40.83
+Viver	-0.60	39.92
+Yerri	-1.94	42.70
+Lumbier	-1.31	42.65
+Navas de Oro	-4.44	41.20
+Bordils	2.91	42.04
+Beniarjó	-0.19	38.93
+La Parra	-6.62	38.52
+Las Ventas de Retamosa	-4.11	40.16
+Cubillos del Sil	-6.56	42.63
+Majadas	-5.75	39.94
+Baltanás	-4.25	41.94
+Barx	-0.30	39.02
+Salinas	-0.91	38.52
+Alfarnate	-4.26	36.99
+Santa Eugènia	2.84	39.62
+Vallmoll	1.25	41.24
+Coripe	-5.44	36.97
+Campotéjar	-3.62	37.48
+la Pobla de Mafumet	1.22	41.18
+Verea	-8.00	42.11
+Montesa	-0.65	38.95
+Portbou	3.16	42.43
+Somozas	-7.93	43.53
+Batres	-3.92	40.21
+Landete	-1.37	39.90
+Medina de las Torres	-6.40	38.33
+San Miguel de Meruelo	-3.59	43.46
+Villaralto	-4.98	38.45
+Alcalá del Júcar	-1.43	39.19
+Olesa de Bonesvalls	1.85	41.35
+Quartell	-0.26	39.74
+Rafelcofer	-0.17	38.93
+Fontanar	-3.17	40.72
+Pulgar	-4.15	39.69
+Los Martínez	-1.08	37.82
+Albocàsser	0.03	40.35
+Casatejada	-5.68	39.89
+Villoría	-5.37	40.99
+Valenzuela	-4.22	37.78
+Benalúa de las Villas	-3.68	37.43
+Ventas con Peña Aguilera	-4.23	39.61
+Duruelo de la Sierra	-2.93	41.95
+Torrecampo	-4.67	38.47
+Feria	-6.56	38.51
+Belver de Cinca	0.18	41.69
+Alcàntera de Xúquer	-0.55	39.07
+Argoños	-3.49	43.46
+Abrucena	-2.80	37.13
+Peñalsordo	-5.11	38.82
+El Ronquillo	-6.18	37.73
+Gatika	-2.87	43.36
+Rosalejo	-4.91	39.44
+Camporrobles	-1.40	39.65
+Valverde de Júcar	-2.22	39.72
+Asteasu	-2.10	43.19
+Jadraque	-2.92	40.92
+Alfarp	-0.55	39.28
+Galar	-1.70	42.76
+El Casar de Escalona	-4.53	40.05
+Sariego	-5.53	43.40
+Sayalonga	-4.01	36.80
+Sesma	-2.08	42.48
+Morata de Jalón	-1.48	41.47
+Santibáñez de la Peña	-4.73	42.81
+Villanubla	-4.84	41.70
+Bastida / Labastida	-2.80	42.59
+Mirandilla	-6.29	39.00
+Sartaguda	-2.06	42.38
+Sepúlveda	-3.74	41.30
+Golmayo	-2.52	41.77
+Legorreta	-2.15	43.08
+San Amaro	-8.07	42.37
+Vilaxoán	-8.79	42.58
+Trillo	-2.59	40.70
+Entrimo	-8.12	41.93
+Higueruela	-1.44	38.96
+Cuerva	-4.21	39.66
+Santiurde de Toranzo	-3.94	43.24
+Soneja	-0.42	39.82
+Trujillanos	-6.26	38.95
+Ador	-0.22	38.92
+Mahora	-1.73	39.22
+Atzeneta d'Albaida	-0.50	38.83
+Villagonzalo	-6.20	38.86
+Palacios del Sil	-6.43	42.88
+Laguna de Negrillos	-5.66	42.24
+Beniarrés	-0.38	38.82
+Casalarreina	-2.91	42.55
+Galende	-6.66	42.10
+Orce	-2.48	37.72
+Algámitas	-5.15	37.02
+Torre de Juan Abad	-3.06	38.58
+Mazarambroz	-4.02	39.69
+Rioja	-2.46	36.95
+Moraleja del Vino	-5.66	41.46
+Ríolobos	-6.30	39.92
+Benassal	-0.14	40.38
+Ourol	-7.61	42.87
+Almendral	-6.82	38.61
+Zarzalejo	-4.18	40.55
+Oltza	-1.77	42.85
+Mataporquera	-4.16	42.87
+Casas de Juan Núñez	-1.56	39.10
+Castellví de Rosanes	1.90	41.45
+Ribesalbes	-0.27	40.02
+Ayegui	-2.04	42.66
+Casas de Fernando Alonso	-2.32	39.35
+Anglesola	1.08	41.66
+Cheles	-7.28	38.51
+San Lorenzo de la Parrilla	-2.36	39.85
+Jerte	-5.75	40.22
+Paymogo	-7.34	37.74
+Santa María la Real de Nieva	-4.41	41.07
+Sasamón	-4.04	42.42
+Bermillo de Sayago	-6.11	41.37
+Sumacàrcer	-0.63	39.10
+Miralcamp	0.88	41.61
+Zahara de los Atunes	-5.85	36.14
+Almaraz	-5.68	39.81
+Cózar	-3.07	38.66
+Humanes	-3.15	40.83
+Rosell	0.22	40.62
+Orcheta	-0.26	38.56
+Ariza	-2.05	41.31
+Valdetorres	-6.07	38.92
+Montillana	-3.67	37.50
+Alcalalí	-0.04	38.75
+Cantimpalos	-4.16	41.07
+Santa Elena de Jamuz	-5.89	42.26
+Los Arcos	-2.19	42.57
+Esgos	-7.70	42.33
+El Vellón	-3.58	40.76
+El Pedernoso	-2.75	39.49
+Sástago	-0.35	41.32
+Folgoso de la Ribera	-6.32	42.65
+Hazas de Cesto	-3.59	43.40
+Luintra	-7.73	42.41
+Sallent de Gállego	-0.33	42.77
+San Asensio	-2.75	42.50
+Fuente de Pedro Naharro	-3.01	39.92
+Ibeas de Juarros	-3.54	42.33
+Tornavacas	-5.69	40.25
+Rótova	-0.26	38.93
+San Pedro	-2.18	38.82
+Alfarrasí	-0.50	38.90
+Mejorada	-4.89	40.01
+Cañaveral	-6.39	39.79
+Degaña	-6.57	42.94
+Puebla de Alcocer	-5.26	38.99
+Llaurí	-0.33	39.15
+Casar de Palomero	-6.26	40.29
+Leciñena	-0.61	41.80
+Corral de Calatrava	-4.08	38.86
+Islantilla	-7.24	37.21
+Peñas de San Pedro	-2.00	38.73
+San Martín de Elines	-3.87	42.83
+Caminomorisco	-6.29	40.33
+Corte de Peleas	-6.67	38.73
+Alcolea de Cinca	0.12	41.72
+Agulo	-17.20	28.19
+Bonete	-1.35	38.87
+Villamañán	-5.58	42.32
+Santibáñez de Vidriales	-6.02	42.07
+Valdecaballeros	-5.19	39.24
+Entrena	-2.53	42.39
+Pedro Bernardo	-4.91	40.24
+Puebla de Don Rodrigo	-4.62	39.09
+Jayena	-3.82	36.95
+Ainzón	-1.52	41.82
+Quero	-3.25	39.51
+Torà de Riubregós	1.40	41.82
+Fonollosa	1.67	41.76
+Chiclana de Segura	-3.04	38.31
+La Fuliola	1.02	41.71
+Sinarcas	-1.23	39.73
+S'Agaró	3.05	41.79
+Pinos Genil	-3.50	37.16
+Fuencaliente	-4.03	39.19
+Huéneja	-2.95	37.18
+Cruïlles	3.02	41.95
+Guadalcázar	-4.94	37.76
+Segura	-2.25	43.01
+Siete Aguas	-0.92	39.47
+Sorihuela del Guadalimar	-3.05	38.24
+Murillo de Río Leza	-2.32	42.40
+Pedro Martínez	-3.23	37.50
+Ayllón	-3.38	41.42
+Cantalapiedra	-5.18	41.13
+Huerta del Rey	-3.35	41.84
+Castrocalbón	-5.98	42.20
+Fuerte del Rey	-3.88	37.87
+Bellcaire d'Urgell	0.92	41.75
+Gelsa	-0.46	41.41
+San Carlos del Valle	-3.24	38.84
+Santa Cristina de la Polvorosa	-5.71	42.00
+San Vicente de la Sonsierra	-2.76	42.56
+Sant Julià de Cerdanyola	1.89	42.22
+Tuéjar	-1.03	39.77
+Costacabana	-2.38	36.84
+Mira	-1.43	39.72
+Letur	-2.10	38.37
+Cenizate	-1.65	39.30
+Grandas de Salime	-6.88	43.22
+Arenas	-4.04	36.82
+Valle de Santa Ana	-6.79	38.37
+Belmonte de Tajo	-3.34	40.13
+Torre de Miguel Sesmero	-6.80	38.62
+Turcia	-5.88	42.53
+Venturada	-3.62	40.80
+El Cotillo	-14.01	28.68
+Fabara	0.17	41.18
+Remolinos	-1.18	41.84
+Calvos	-7.90	41.95
+Olost	2.09	41.99
+Astudillo	-4.29	42.19
+Torrecillas de la Tiesa	-5.74	39.57
+Albalate de Cinca	0.15	41.73
+Burgohondo	-4.79	40.41
+Estremera	-3.10	40.18
+Castañar de Ibor	-5.42	39.63
+Iznatoraf	-3.03	38.16
+Navalmanzano	-4.26	41.22
+Gavarda	-0.55	39.08
+Alhambra	-3.05	38.90
+Fuensaldaña	-4.77	41.71
+La Secuita	1.28	41.20
+Loriguilla	-0.92	39.68
+Villabrágima	-5.12	41.82
+Gradefes	-5.23	42.62
+Colmenar del Arroyo	-4.20	40.42
+Navalperal de Pinares	-4.41	40.59
+Bodonal de la Sierra	-6.56	38.15
+Alar del Rey	-4.31	42.66
+Alía	-5.22	39.45
+Arróniz	-2.09	42.59
+Fresno El Viejo	-5.14	41.20
+Castilblanco	-5.09	39.28
+Moclinejo	-4.26	36.77
+Baltar	-7.72	41.95
+Verges	3.05	42.06
+Villada	-4.97	42.25
+Corbins	0.70	41.68
+Estivella	-0.35	39.72
+Zeanuri	-2.75	43.10
+La Pesga	-6.18	40.33
+Biota	-1.19	42.26
+Fonelas	-3.17	37.41
+Santa Eulalia	-1.31	40.57
+Villardompardo	-4.00	37.84
+Garganta la Olla	-5.78	40.11
+Villalpardo	-1.63	39.47
+Mombeltrán	-5.02	40.26
+Molinicos	-2.24	38.47
+Turégano	-4.01	41.16
+Alhama de Aragón	-1.89	41.30
+Muel	-1.09	41.47
+Quintanilla de Onésimo	-4.36	41.62
+Coreses	-5.62	41.55
+Escatrón	-0.32	41.29
+La Nava de Santiago	-6.51	39.06
+Magallón	-1.46	41.83
+Ademuz	-1.29	40.06
+Bogarra	-2.21	38.58
+Manzaneda	-7.23	42.31
+Villasabariego	-5.41	42.53
+Macastre	-0.78	39.38
+Figueruelas	-1.17	41.77
+Torremocha	-6.17	39.35
+Calaceite	0.19	41.02
+Lloret de Vistalegre	2.97	39.62
+Serrada	-4.86	41.46
+Segurilla	-4.86	40.02
+Fresnedillas	-4.17	40.49
+Corullón	-6.82	42.58
+Villamanín	-5.66	42.94
+Olocau	-0.53	39.70
+Llers	2.91	42.30
+Blancos	-7.75	42.00
+Eljas	-6.85	40.22
+Irura	-2.07	43.17
+Villagordo del Júcar	-2.07	39.30
+Berriatua	-2.47	43.32
+Valverde de Mérida	-6.22	38.91
+Vilanova de Bellpuig	0.96	41.61
+Ruesga	-4.53	42.86
+Esparragosa de la Serena	-5.61	38.65
+Brazatortas	-4.29	38.66
+Castellserà	1.00	41.75
+Tous	-0.59	39.14
+Alàs i Cerc	1.52	42.35
+Galera	-2.55	37.74
+Higuera de la Serena	-5.74	38.65
+Maguilla	-5.83	38.37
+Benavarri / Benabarre	0.48	42.11
+Piñar	-3.44	37.44
+Villagonzalo-Pedernales	-3.74	42.30
+Villafufre	-3.89	43.27
+Punta de Mujeres	-13.45	29.15
+Torre-Cardela	-3.36	37.50
+Castillo de Bayuela	-4.69	40.10
+Villanueva de Duero	-4.87	41.52
+Ahillones	-5.85	38.27
+Garrafe de Torío	-5.52	42.73
+Valderrueda	-4.95	42.82
+Los Hinojosos	-2.83	39.60
+Escucha	-0.81	40.79
+Ayerbe	-0.69	42.27
+Morales de Toro	-5.31	41.54
+Riudecols	0.98	41.17
+Zagra	-4.17	37.26
+Berlanga de Duero	-2.86	41.47
+Alcañices	-6.35	41.70
+Valdevimbre	-5.62	42.42
+Allo	-2.02	42.57
+Petín	-7.13	42.38
+Quart de les Valls	-0.27	39.73
+Almoster	1.11	41.20
+La Alberca	-6.11	40.49
+Montederramo	-7.50	42.28
+Llamas de la Ribera	-5.83	42.64
+Arenas de San Juan	-3.50	39.22
+Pastrana	-2.92	40.42
+Solórzano	-3.59	43.38
+Gérgal	-2.54	37.12
+Villanueva de Valdegovía	-3.10	42.85
+Calonge	3.20	39.40
+Aledo	-1.57	37.79
+Villarino de los Aires	-6.47	41.27
+La Seca	-4.91	41.41
+Beas de Granada	-3.48	37.22
+El Robledo	-4.28	39.22
+Sierra-Engarcerán	-0.02	40.27
+Torquemada	-4.32	42.03
+Castrocontrigo	-6.19	42.18
+Jérez del Marquesado	-3.16	37.18
+Mácher	-13.69	28.95
+Villanueva del Campo	-5.41	41.98
+Ítrabo	-3.64	36.80
+El Real de San Vicente	-4.69	40.14
+Albuñuelas	-3.63	36.93
+Santa Eulalia	-5.41	43.42
+Cordobilla de Lácara	-6.44	39.15
+Sarrión	-0.82	40.14
+Tardienta	-0.54	41.98
+Hospital de Órbigo	-5.89	42.46
+Cárcar	-1.98	42.39
+Llanera de Ranes	-0.58	39.00
+Trespaderne	-3.39	42.80
+Casas de Benítez	-2.13	39.37
+Hondón de los Frailes	-0.93	38.27
+Castronuño	-5.26	41.39
+Verdú	1.14	41.61
+Vilajuïga	3.09	42.33
+Cantalpino	-5.33	41.05
+Otívar	-3.68	36.82
+Priego	-2.31	40.45
+Trijueque	-2.99	40.77
+Esparragosa de Lares	-5.27	38.98
+Igualeja	-5.12	36.63
+Calera de León	-6.33	38.10
+Freila	-2.91	37.53
+San Enrique de Guadiaro	-5.29	36.30
+Fonz	0.26	42.01
+Retuerta de Bullaque	-4.41	39.46
+La Pedraja de Portillo	-4.65	41.47
+Grijota	-4.58	42.05
+Luceni	-1.24	41.83
+Mendigorría	-1.83	42.63
+Santa Maria d'Oló	2.03	41.87
+Villavieja de Yeltes	-6.47	40.88
+Montemayor de Pililla	-4.46	41.51
+Nonaspe	0.25	41.21
+Senyera	-0.50	39.07
+Villadangos del Páramo	-5.77	42.52
+Terrinches	-2.84	38.61
+Matapozuelos	-4.79	41.41
+Vimbodí	1.05	41.40
+Corrales	-5.72	41.36
+Fonfría	-6.14	41.63
+Cáseda	-1.37	42.52
+Villar de Olalla	-2.20	40.01
+La Cumbre	-5.98	39.40
+Boquiñeni	-1.25	41.85
+Candelario	-5.74	40.37
+Villatuerta	-1.99	42.66
+Gor	-2.97	37.37
+Quéntar	-3.47	37.19
+Vinuesa	-2.76	41.91
+Ballobar	0.19	41.62
+Becerril de Campos	-4.64	42.11
+Benidoleig	-0.03	38.79
+Solosancho	-4.90	40.55
+Figaró	2.27	41.72
+Carcaboso	-6.21	40.05
+Villaquejida	-5.60	42.15
+Maluenda	-1.62	41.29
+Quintana del Castillo	-6.05	42.66
+Forua	-2.68	43.33
+Santacara	-1.63	42.37
+Búger	2.98	39.76
+Santa Eufemia	-4.90	38.60
+Illas	-5.97	43.50
+Masdenverge	0.53	40.72
+Alcolea	-2.96	36.97
+San José	-2.11	36.76
+Linares de Riofrío	-5.92	40.58
+Villagarcía de la Torre	-6.08	38.30
+Fortaleny	-0.30	39.18
+Albarracín	-1.44	40.41
+Toloriu	1.63	42.36
+Lupión	-3.55	38.00
+Quer	-3.28	40.61
+Ríofrío de Aliste	-6.18	41.82
+Viladrau	2.39	41.85
+Calvarrasa de Abajo	-5.55	40.95
+Rotglá y Corbera	-0.56	39.00
+Costitx	2.95	39.66
+Puerto Lápice	-3.48	39.32
+Polanco	-4.02	43.39
+Cortes de Pallás	-0.93	39.25
+Babilafuente	-5.43	40.98
+Castellnovo	-0.45	39.87
+Nombela	-4.50	40.16
+Bujaraloz	-0.15	41.50
+Mozoncillo	-4.19	41.15
+Navaleno	-3.00	41.84
+Fontanars dels Alforins	-0.79	38.78
+Santa Elena	-3.54	38.34
+Miranda de Arga	-1.83	42.48
+Riego de la Vega	-5.98	42.39
+Ruente	-4.27	43.26
+Santa María de la Alameda	-4.26	40.59
+Torremayor	-6.54	38.90
+Abengibre	-1.53	39.22
+Villarramiel	-4.91	42.04
+Relleu	-0.31	38.59
+Samper de Calanda	-0.39	41.19
+Tamames	-6.11	40.66
+Montejaque	-5.25	36.74
+Ulea	-1.33	38.14
+Villoruela	-5.39	41.01
+Jalance	-1.07	39.20
+Mancor de la Vall	2.87	39.75
+Soto y Amío	-5.89	42.77
+Fuentepelayo	-4.18	41.22
+Tejeda de Tiétar	-5.87	40.02
+Echo	-0.75	42.74
+Perales del Puerto	-6.68	40.16
+Arbizu	-2.04	42.92
+Pioz	-3.17	40.46
+Cabrillanes	-6.15	42.95
+San Martín de Trevejo	-6.80	40.21
+Agoncillo	-2.29	42.45
+Poblete	-3.98	38.94
+Ginestar	0.63	41.04
+Hoyos	-6.72	40.17
+Camarzana de Tera	-6.03	41.99
+Villamontán de la Valduerna	-6.00	42.31
+Nalda	-2.49	42.33
+Villanueva de Perales	-4.10	40.35
+Algimia de Alfara	-0.37	39.75
+Santas Martas	-5.37	42.43
+Puebla del Príncipe	-2.93	38.57
+Sevilleja de la Jara	-4.96	39.57
+Uleila del Campo	-2.20	37.18
+Encinedo	-6.59	42.27
+Alborache	-0.77	39.38
+Cofrentes	-1.06	39.23
+Traspinedo	-4.48	41.58
+Fondón	-2.86	36.98
+Vega de Pas	-3.78	43.16
+Titulcia	-3.57	40.14
+Ayna	-2.08	38.55
+Llera	-6.05	38.45
+Muras	-7.72	43.47
+Ullà	3.11	42.05
+Villarquemado	-1.26	40.52
+Rasines	-3.43	43.31
+San Cristóbal de la Polantera	-5.91	42.39
+Villagarcía del Llano	-1.83	39.32
+Hoya-Gonzalo	-1.56	38.96
+Fontiveros	-4.96	40.93
+Algatocín	-5.28	36.57
+Nava de Arévalo	-4.78	40.98
+Botarell	0.99	41.14
+Tábara	-5.96	41.82
+Escañuela	-4.03	37.88
+Olaberria	-2.20	43.03
+Puebla de la Reina	-6.10	38.66
+Villazala	-5.86	42.36
+Parcent	-0.06	38.75
+Quiruelas de Vidriales	-5.83	42.02
+Talaván	-6.28	39.72
+Nigüelas	-3.54	36.98
+Turleque	-3.61	39.60
+Frómista	-4.41	42.27
+Fuentelapeña	-5.38	41.25
+Pelabravo	-5.58	40.94
+Carboneras de Guadazaón	-1.80	39.88
+Palomares del Campo	-2.60	39.95
+Albondón	-3.21	36.83
+Camarasa	0.88	41.87
+Elciego	-2.62	42.52
+Potríes	-0.20	38.92
+Abades	-4.27	40.92
+Mijares	-4.84	40.30
+Aldeacentenera	-5.63	39.53
+Almonacid de la Sierra	-1.32	41.40
+Canet lo Roig	0.24	40.55
+Ariño	-0.59	41.03
+Santibáñez el Bajo	-6.22	40.18
+Albalá	-6.19	39.26
+Sant Martí de Centelles	2.21	41.77
+Boltaña	0.07	42.45
+Obanos	-1.78	42.68
+Bàscara	2.91	42.16
+Huércanos	-2.70	42.43
+Chert/Xert	0.16	40.52
+Casas del Monte	-5.96	40.20
+Otero de Herreros	-4.21	40.82
+Vilamalla	2.97	42.22
+Luna	-0.93	42.17
+Escurial	-5.88	39.17
+Benilloba	-0.39	38.70
+Albelda	0.46	41.87
+Ausejo	-2.17	42.34
+Langa de Duero	-3.40	41.61
+Santiago de Calatrava	-4.17	37.75
+Palacios de la Sierra	-3.13	41.96
+Torre Alháquime	-5.23	36.92
+Pétrola	-1.56	38.83
+Villabuena del Puente	-5.41	41.38
+Aldeatejada	-5.69	40.92
+Amieva	-5.07	43.24
+Cabezas Rubias	-7.09	37.73
+Cañete	-1.65	40.05
+Cimanes del Tejar	-5.81	42.62
+Lumpiaque	-1.30	41.63
+San Sebastián de los Ballesteros	-4.82	37.65
+Rasquera	0.60	41.00
+Tivenys	0.51	40.91
+Crémenes	-5.14	42.90
+Petrés	-0.30	39.68
+Villalbilla de Burgos	-3.78	42.35
+Luyego	-6.23	42.37
+Ohanes	-2.75	37.04
+Aldeanueva del Camino	-5.93	40.26
+Villamejil	-6.03	42.56
+Alpuente	-1.02	39.87
+Arganza	-6.69	42.64
+Jarafuel	-1.07	39.14
+Bugarra	-0.77	39.62
+Alfondeguilla	-0.27	39.83
+Carmena	-4.40	39.96
+Fuenteguinaldo	-6.68	40.43
+Navata	2.86	42.22
+Cogeces del Monte	-4.32	41.51
+Eslida	-0.30	39.88
+Albatana	-1.52	38.57
+San Esteban del Valle	-4.98	40.28
+Uncastillo	-1.13	42.36
+Longares	-1.17	41.40
+Carratraca	-4.82	36.85
+Briones	-2.79	42.54
+Catí	0.02	40.47
+Vega de Infanzones	-5.53	42.48
+Burganes de Valverde	-5.78	41.92
+Laguna Dalga	-5.75	42.33
+Acedera	-5.57	39.08
+Priaranza del Bierzo	-6.67	42.51
+Torrico	-5.23	39.83
+Villares de Órbigo	-5.91	42.47
+Vilabertran	2.98	42.28
+Benlloch	0.03	40.21
+Torrecaballeros	-4.02	40.99
+Valdemanco	-3.66	40.87
+Trevélez	-3.27	37.00
+Casillas	-4.57	40.33
+Casas de Haro	-2.27	39.33
+Sanchonuño	-4.31	41.32
+Deleitosa	-5.65	39.64
+Lapuebla de Labarca	-2.57	42.49
+Santa Magdalena de Pulpis	0.30	40.36
+Doñinos de Salamanca	-5.74	40.96
+Palomeque	-3.96	40.12
+Galápagos	-3.34	40.69
+Estadilla	0.24	42.06
+Villarta	-1.65	39.45
+Aliaguilla	-1.33	39.74
+Taramundi	-7.11	43.36
+Villanueva de los Castillejos	-7.29	37.50
+Zuheros	-4.32	37.54
+Iznate	-4.18	36.78
+Vallelado	-4.43	41.40
+Almonacid de Zorita	-2.85	40.33
+Alcolea de Tajo	-5.15	39.81
+Tornabous	1.05	41.70
+Cazalilla	-3.88	37.98
+Villanueva de Bogas	-3.66	39.72
+Alamedilla	-3.24	37.58
+Lora de Estepa	-4.83	37.27
+Alquife	-3.12	37.18
+Quintela de Leirado	-8.10	42.14
+Diezma	-3.33	37.32
+Fontellas	-1.58	42.03
+Ataquines	-4.80	41.18
+Castelserás	-0.15	40.98
+Valencia del Mombuey	-7.12	38.24
+Fuente-Tójar	-4.15	37.51
+Barajas de Melo	-2.92	40.12
+Benifallet	0.52	40.97
+Férez	-2.00	38.35
+Novallas	-1.70	41.95
+Bérchules	-3.19	36.98
+Lúcar	-2.42	37.40
+Noez	-4.18	39.74
+Vega de Valcarce	-6.94	42.66
+Casas de Ves	-1.33	39.25
+Mestanza	-4.07	38.58
+Os de Balaguer	0.72	41.87
+Totalán	-4.30	36.77
+Albalat dels Tarongers	-0.33	39.70
+Manganeses de la Polvorosa	-5.75	42.04
+Puebla del Maestre	-6.08	38.08
+Bárcena de Pie de Concha	-4.06	43.13
+Planes	-0.34	38.79
+Bienservida	-2.61	38.52
+Canillas de Albaida	-3.99	36.85
+Miravet	0.60	41.04
+Salorino	-7.01	39.48
+Torresandino	-3.91	41.83
+Villaumbrales	-4.61	42.09
+Aguarón	-1.27	41.34
+Alborea	-1.38	39.28
+Caudete de las Fuentes	-1.28	39.56
+Alcublas	-0.70	39.80
+San Miguel del Arroyo	-4.46	41.44
+la Granadella	0.67	41.35
+San Pedro de Mérida	-6.19	38.95
+San Martín de Pusa	-4.63	39.78
+Valdeavero	-3.33	40.63
+Villar del Buey	-6.19	41.33
+Alcadozo	-1.98	38.65
+Proaza	-6.02	43.25
+Valenzuela de Calatrava	-3.77	38.85
+Bédar	-1.98	37.19
+Estépar	-3.90	42.28
+Hontoria del Pinar	-3.16	41.85
+Castellote	-0.32	40.80
+Tiñosillos	-4.73	40.93
+Goizueta	-1.86	43.17
+Monfarracinos	-5.71	41.55
+Castejón de Sos	0.49	42.51
+Olombrada	-4.16	41.41
+Pollos	-5.12	41.44
+Albalate de Zorita	-2.84	40.31
+Hinojosa de Duero	-6.80	40.99
+Uruñuela	-2.71	42.44
+Víznar	-3.55	37.23
+Valdemaqueda	-4.30	40.51
+Valdeobispo	-6.25	40.08
+Chulilla	-0.88	39.65
+Vilabella	1.33	41.25
+Vilademuls	2.89	42.14
+Espelúy	-3.86	38.03
+Santa María del Campo Rus	-2.42	39.56
+Holguera	-6.35	39.90
+Tales	-0.31	39.95
+Valverde de Llerena	-5.82	38.22
+Villapalacios	-2.63	38.58
+Agullana	2.85	42.39
+Bot	0.38	41.01
+Alconera	-6.47	38.40
+Fuentes de Nava	-4.78	42.08
+Lécera	-0.71	41.20
+Mélida	-1.55	42.36
+Navalafuente	-3.67	40.82
+Puigpelat	1.30	41.28
+Escalante	-3.51	43.44
+Sanchidrián	-4.58	40.89
+San Emiliano	-6.00	42.97
+Caminreal	-1.32	40.84
+Cervià de Ter	2.91	42.07
+Illana	-2.91	40.18
+Les	0.71	42.81
+Alcanadre	-2.12	42.40
+Páramo del Sil	-6.49	42.82
+Sobradiel	-1.04	41.74
+Rabanales	-6.28	41.74
+Pozo de Guadalajara	-3.18	40.50
+Villanueva de las Torres	-3.09	37.56
+Aguilafuente	-4.11	41.23
+Ariany	3.11	39.65
+Cantavieja	-0.41	40.53
+Fuendejalón	-1.47	41.76
+Manchita	-6.02	38.81
+Albánchez	-2.18	37.28
+Murillo el Fruto	-1.46	42.39
+Villar del Pedroso	-5.20	39.71
+Aldea del Cano	-6.32	39.29
+Sorvilán	-3.27	36.80
+Escúzar	-3.76	37.06
+Quesa	-0.74	39.12
+San Martín de Montalbán	-4.39	39.70
+Saucedilla	-5.68	39.85
+Válor	-3.08	37.00
+Aldeire	-3.07	37.16
+Bercianos del Páramo	-5.71	42.38
+Mirabel	-6.23	39.86
+Vilviestre del Pinar	-3.08	41.95
+Santiuste de San Juan Bautista	-4.57	41.16
+Geldo	-0.47	39.83
+Alcoba	-4.48	39.26
+Fuenterrobles	-1.35	39.58
+Sos del Rey Católico	-1.22	42.50
+Villarejo de Fuentes	-2.70	39.79
+Cardenete	-1.68	39.77
+Molinaseca	-6.52	42.54
+Esplús	0.28	41.80
+Villalobón	-4.50	42.03
+Aldeanueva de Barbarroya	-5.02	39.76
+Navezuelas	-5.44	39.51
+Palomas	-6.13	38.69
+Valdealgorfa	-0.03	40.99
+Mosqueruela	-0.45	40.36
+Jubrique	-5.22	36.56
+Santorcaz	-3.23	40.47
+Villamuelas	-3.73	39.82
+Benaocaz	-5.42	36.70
+Paniza	-1.21	41.28
+Cogollos de Guadix	-3.16	37.23
+Garriguella	3.07	42.34
+Berbinzana	-1.83	42.53
+Igea	-2.01	42.07
+Roperuelos del Páramo	-5.78	42.24
+Villamiel de Toledo	-4.13	39.96
+Malpartida de la Serena	-5.64	38.67
+Peñalba	-0.04	41.50
+Cabezuela	-3.93	41.24
+Gallegos del Río	-6.17	41.73
+Garlitos	-5.05	38.88
+Valdeverdeja	-5.25	39.80
+Castellnou de Seana	0.97	41.65
+Murtas	-3.11	36.89
+Benuza	-6.71	42.40
+Bèlgida	-0.47	38.85
+Muniesa	-0.81	41.03
+Villargordo del Cabriel	-1.43	39.53
+Cetina	-1.96	41.29
+Sotoserrano	-6.03	40.43
+Chañe	-4.43	41.34
+Gestalgar	-0.83	39.60
+Destriana	-6.10	42.33
+Hinojosas de Calatrava	-4.14	38.61
+Mondariz-Balneario	-8.47	42.23
+Alcazarén	-4.67	41.37
+Loranca de Tajuña	-3.11	40.44
+Valencia de las Torres	-6.00	38.41
+Agres	-0.52	38.78
+Casas de Millán	-6.33	39.82
+Higuera de Calatrava	-4.16	37.80
+Horcajo de las Torres	-5.09	41.06
+Valverde de la Vera	-5.50	40.12
+Torrecilla de los Ángeles	-6.42	40.25
+Táliga	-7.02	38.53
+Carboneros	-3.63	38.23
+Acebo	-6.72	40.20
+Colera	3.15	42.40
+Navamorcuende	-4.79	40.16
+Dicastillo	-2.03	42.60
+Villagatón	-6.16	42.63
+Aguilar del Río Alhama	-1.99	41.96
+Fornalutx	2.74	39.78
+Almedina	-2.95	38.62
+Badarán	-2.81	42.37
+Montalbo	-2.67	39.88
+Villafranca de Ebro	-0.65	41.57
+Carbajales de Alba	-6.00	41.65
+Fariza	-6.27	41.42
+Nogales	-6.75	38.59
+Alcabón	-4.37	40.00
+Gavilanes	-4.85	40.28
+Saceruela	-4.61	38.94
+Alcubillas	-3.13	38.75
+Cardeñadijo	-3.67	42.30
+Monzón de Campos	-4.49	42.12
+Maello	-4.51	40.81
+Calzada de Valdunciel	-5.70	41.09
+Alhabia	-2.59	36.99
+Matilla de los Caños del Río	-5.94	40.83
+Topas	-5.63	41.16
+Osa de la Vega	-2.76	39.66
+Alloza	-0.53	40.97
+Manganeses de la Lampreana	-5.71	41.75
+Adsubia	-0.15	38.85
+Boceguillas	-3.64	41.34
+Mas de Barberans	0.37	40.73
+Ampudia	-4.78	41.92
+Culla	-0.17	40.34
+Santa María del Campo	-3.97	42.13
+Castejón de Monegros	-0.24	41.62
+Ventalló	3.03	42.15
+Guijo de Granadilla	-6.16	40.19
+Medinaceli	-2.43	41.17
+Valoria la Buena	-4.53	41.80
+Monterrubio de Armuña	-5.64	41.03
+Montichelvo	-0.34	38.89
+Pozuelo	-2.10	38.81
+Puebla de Lillo	-5.27	43.01
+Quintana y Congosto	-6.04	42.26
+Azuara	-0.87	41.26
+Calvarrasa de Arriba	-5.59	40.91
+Sardón de Duero	-4.43	41.61
+Villaluenga de la Vega	-4.76	42.52
+Albarreal de Tajo	-4.23	39.90
+Magacela	-5.73	38.90
+Alcóntar	-2.60	37.34
+Carcelén	-1.31	39.10
+Aguaviva	-0.20	40.82
+Espinosa de Henares	-3.07	40.90
+San Vitero	-6.35	41.78
+Fuentespina	-3.68	41.63
+Torre de Santa María	-6.12	39.25
+Jorba	1.55	41.60
+Novillas	-1.39	41.93
+Robres	-0.46	41.87
+Villamanrique de Tajo	-3.24	40.07
+Arcicóllar	-4.12	40.06
+Rubielos de Mora	-0.65	40.19
+Casas del Castañar	-5.91	40.11
+Camós	2.76	42.09
+Pereruela	-5.88	41.42
+Picón	-4.06	39.05
+Val de San Lorenzo	-6.12	42.42
+Ventas de Huelma	-3.82	37.07
+Villalba de la Sierra	-2.09	40.23
+Bernardos	-4.35	41.13
+Nívar	-3.58	37.26
+Villalba del Rey	-2.64	40.35
+Villazanzo de Valderaduey	-4.96	42.54
+Deià	2.65	39.75
+Saelices	-2.81	39.92
+Cardeñajimeno	-3.62	42.33
+Cobreros	-6.70	42.07
+Benavites	-0.25	39.73
+Villaobispo de Otero	-6.06	42.50
+Alfambra	-1.03	40.55
+Encinas de Abajo	-5.47	40.93
+Truchas	-6.44	42.26
+Rena	-5.81	39.05
+Toral de los Guzmanes	-5.57	42.24
+Torrejoncillo del Rey	-2.57	40.01
+Bicorp	-0.79	39.13
+Herrera de los Navarros	-1.08	41.21
+Almanza	-5.04	42.66
+Pradilla de Ebro	-1.26	41.86
+Baños de Montemayor	-5.86	40.32
+Sella	-0.27	38.61
+Sanet y Negrals	-0.03	38.82
+Tardajos	-3.82	42.35
+Castilleja del Campo	-6.33	37.39
+Navajas	-0.50	39.88
+Carucedo	-6.77	42.49
+Mucientes	-4.76	41.74
+Cútar	-4.23	36.83
+Ardón	-5.56	42.44
+Fresno de la Vega	-5.54	42.35
+Gordoncillo	-5.40	42.14
+Nuez de Ebro	-0.67	41.59
+Povedilla	-2.60	38.70
+Sant Jordi	0.33	40.51
+Santa Cruz de los Cáñamos	-2.87	38.64
+Pitillas	-1.62	42.42
+San Pedro de Ceque	-6.07	42.04
+Sanzoles	-5.57	41.43
+Guisando	-5.14	40.22
+Cebrones del Río	-5.83	42.26
+Cogolludo	-3.09	40.95
+Buenache de Alarcón	-2.17	39.65
+Crespos	-4.97	40.87
+Olius	1.56	42.01
+Valdaracete	-3.19	40.21
+Villares del Saz	-2.50	39.84
+Aceituna	-6.33	40.15
+Vara de Rey	-2.29	39.43
+Vezdemarbán	-5.37	41.65
+Villafáfila	-5.62	41.85
+Escalona del Prado	-4.12	41.17
+Cervera del Maestre	0.28	40.45
+San Juan de la Nava	-4.68	40.48
+Sotresgudo	-4.18	42.58
+Don Álvaro	-6.27	38.85
+San Silvestre de Guzmán	-7.35	37.39
+Santa María de la Isla	-5.93	42.36
+Cañamares	-2.24	40.45
+Navasfrías	-6.82	40.30
+Carmonita	-6.34	39.15
+Cabanillas de la Sierra	-3.62	40.82
+Covarrubias	-3.52	42.06
+Jaraicejo	-5.81	39.67
+Salobre	-2.55	38.59
+Almarza	-2.47	41.95
+Torija	-3.03	40.74
+Ferreras de Abajo	-6.08	41.90
+Villamayor de Calatrava	-4.14	38.79
+Poyales del Hoyo	-5.17	40.17
+Torremenga	-5.77	40.05
+Cimanes de la Vega	-5.60	42.12
+Villa del Campo	-6.43	40.14
+Villalcampo	-6.05	41.52
+Villarroya de la Sierra	-1.78	41.46
+Ontiñena	0.09	41.68
+San Pedro de Latarce	-5.33	41.74
+Torrequemada	-6.22	39.37
+Villamiel	-6.78	40.19
+Alaraz	-5.29	40.75
+Perdiguera	-0.63	41.75
+Beneixida	-0.55	39.07
+Aiguaviva	2.76	41.94
+Montamarta	-5.80	41.65
+Torre de Don Miguel	-6.58	40.22
+Zarza de Montánchez	-6.03	39.26
+Santibáñez de Béjar	-5.61	40.49
+Villaharta	-4.90	38.13
+Palmera	-0.15	38.94
+Alpartir	-1.38	41.42
+Castrillo de la Vega	-3.78	41.65
+Lucainena de las Torres	-2.20	37.04
+Villalba de Duero	-3.74	41.68
+Aizarnazabal	-2.24	43.26
+Sotillo de la Ribera	-3.83	41.78
+Coll de Nargó	1.32	42.17
+Espinoso del Rey	-4.78	39.65
+Pozuelo de Zarzón	-6.41	40.15
+Ruidera	-2.88	38.98
+Tardelcuende	-2.64	41.59
+Villaverde de Medina	-5.03	41.31
+Ojós	-1.34	38.15
+Casares de las Hurdes	-6.28	40.43
+Torrecilla en Cameros	-2.63	42.26
+Cañizares	-2.19	40.52
+Urdiales del Páramo	-5.77	42.37
+Génave	-2.73	38.43
+Santibáñez de Tera	-5.92	41.99
+Entrín Bajo	-6.71	38.72
+Oristà	2.07	41.93
+Cañizal	-5.37	41.17
+Orihuela del Tremedal	-1.65	40.55
+Torrelobatón	-5.03	41.65
+Canfranc	-0.53	42.72
+Torrejón el Rubio	-6.01	39.77
+Villaminaya	-3.87	39.71
+Senija	0.04	38.73
+Ibahernando	-5.92	39.33
+Peñaranda de Duero	-3.48	41.69
+Rielves	-4.19	39.96
+Valverde del Majano	-4.23	40.96
+Alatoz	-1.36	39.09
+Capileira	-3.36	36.96
+Partaloa	-2.23	37.41
+Benimuslem	-0.49	39.13
+Santa Colomba de Curueño	-5.41	42.75
+Borrassà	2.93	42.22
+Cubillas de Rueda	-5.18	42.66
+Ferreruela	-6.07	41.77
+Lladó	2.81	42.25
+Garcihernández	-5.44	40.86
+Oencia	-6.97	42.55
+San Felices de los Gallegos	-6.71	40.85
+San Pedro del Romeral	-3.82	43.12
+Mazaleón	0.10	41.05
+Beade	-8.13	42.33
+Berrobi	-2.03	43.15
+Castellanos de Villiquera	-5.69	41.05
+Lagunilla del Jubera	-2.32	42.33
+Cedillo	-7.50	39.65
+Vinaixa	0.98	41.43
+Arredondo	-3.60	43.27
+Barásoain	-1.65	42.60
+Zotes del Páramo	-5.74	42.27
+Micereces de Tera	-5.87	41.99
+Cuevas del Valle	-5.01	40.29
+Ledrada	-5.72	40.47
+Valdeaveruelo	-3.31	40.63
+Almuniente	-0.41	41.95
+Paradinas de San Juan	-5.15	40.98
+Banyalbufar	2.51	39.69
+Cristina	-6.10	38.84
+Domeño	-0.67	39.66
+Llocnou de Sant Jeroni	-0.28	38.92
+Lozoya	-3.79	40.95
+Murias de Paredes	-6.19	42.85
+Carrascal de Barregas	-5.76	40.98
+Millares	-0.77	39.25
+San Cristóbal de la Cuesta	-5.62	41.03
+Valderrey	-6.02	42.39
+Villamantilla	-4.13	40.34
+Alicún de Ortega	-3.14	37.61
+Canicosa de la Sierra	-3.04	41.94
+Illano	-6.87	43.33
+Mohedas de la Jara	-5.14	39.60
+Santa Eulalia de Oscos	-7.02	43.26
+Boca de Huérgano	-4.92	42.97
+Castrejón de la Peña	-4.60	42.81
+Vilaplana	1.03	41.23
+Fuentes de Ropel	-5.55	42.00
+Villanueva de la Sierra	-6.41	40.20
+Villarrín de Campos	-5.64	41.80
+Cevico de la Torre	-4.41	41.85
+Dehesas de Guadix	-3.10	37.59
+Aldealengua	-5.55	40.98
+Hinojosa del Valle	-6.18	38.48
+Carrocera	-5.74	42.80
+Quintana Redonda	-2.61	41.64
+Albons	3.08	42.10
+Fortià	3.04	42.24
+Jarque	-1.68	41.56
+Miranda del Castañar	-6.00	40.48
+Lagunilla	-5.97	40.32
+Puebla del Prior	-6.20	38.57
+Villamor de los Escuderos	-5.57	41.25
+Villanueva de las Manzanas	-5.48	42.47
+Fuentes Claras	-1.32	40.86
+Arroyomolinos de la Vera	-5.85	40.05
+Cadalso	-6.54	40.24
+Calicasas	-3.61	37.27
+Zarzuela del Pinar	-4.18	41.26
+Somontín	-2.39	37.39
+Genalguacil	-5.24	36.55
+Benarrabá	-5.28	36.55
+Huécija	-2.61	36.97
+Ibdes	-1.83	41.22
+Langa	-4.86	41.01
+Motilleja	-1.78	39.18
+Siete Iglesias de Trabancos	-5.18	41.35
+Corpa	-3.26	40.42
+Samboal	-4.42	41.26
+Valdelosa	-5.78	41.17
+Bohonal de Ibor	-5.49	39.78
+Castellcir	2.16	41.76
+Figueroles	-0.23	40.12
+Titaguas	-1.08	39.87
+Cisneros	-4.86	42.22
+Plasenzuela	-6.05	39.38
+San Vicente de la Cabeza	-6.25	41.81
+Garbayuela	-5.00	39.05
+Prádena	-3.69	41.14
+Ibarrangelu	-2.63	43.39
+Anchuelo	-3.27	40.47
+Sacramenia	-3.96	41.49
+Torrijo del Campo	-1.34	40.83
+Rollán	-5.92	40.96
+Torremocha de Jarama	-3.50	40.84
+Galindo y Perahuy	-5.87	40.94
+Pozuelo del Páramo	-5.77	42.17
+San Pedro Manrique	-2.23	42.03
+Cornago	-2.09	42.06
+Castrogonzalo	-5.60	41.99
+Robleda	-6.61	40.38
+Villanueva de Sigena	-0.01	41.72
+Albares	-3.01	40.31
+Cardeñosa	-4.75	40.74
+Forcall	-0.20	40.65
+Pobladura de Pelayo García	-5.69	42.31
+Anguiano	-2.76	42.26
+Galinduste	-5.54	40.66
+Riaño	-5.00	42.98
+Muñana	-5.01	40.59
+Villalba de los Alcores	-4.86	41.86
+Aldeaquemada	-3.37	38.41
+Loporzano	-0.32	42.16
+Madridanos	-5.60	41.48
+Casas de los Pinos	-2.37	39.33
+Vilvestre	-6.73	41.11
+Huecas	-4.20	40.01
+Ojos Negros	-1.50	40.74
+Chera	-0.97	39.60
+Moros	-1.83	41.40
+Almonacid del Marquesado	-2.77	39.82
+Cabañas de Ebro	-1.20	41.80
+Manzaneque	-3.79	39.64
+Alcalá de la Selva	-0.72	40.37
+Instinción	-2.66	36.99
+Pomar de Valdivia	-4.17	42.77
+Herreruela de Oropesa	-5.24	39.89
+Villafrechós	-5.22	41.89
+Ansó	-0.83	42.76
+Barruecopardo	-6.66	41.07
+Higueruelas	-0.85	39.78
+Saro	-3.84	43.26
+Cabañas del Castillo	-5.51	39.55
+Murla	-0.08	38.76
+Aldeanueva de San Bartolomé	-5.11	39.64
+Benicolet	-0.35	38.92
+Machacón	-5.52	40.93
+Navas de Jorquera	-1.72	39.28
+Siétamo	-0.28	42.12
+Monegrillo	-0.42	41.64
+Barrado	-5.88	40.08
+Cedrillas	-0.85	40.44
+Martín de Yeltes	-6.29	40.78
+Terrer	-1.71	41.33
+Yebra	-2.97	40.36
+Darnius	2.83	42.37
+Melgar de Tera	-6.01	41.97
+Paracuellos de Jiloca	-1.64	41.31
+Santa María del Berrocal	-5.40	40.51
+Tordillos	-5.35	40.85
+Villardeciervos	-6.29	41.94
+Castrillo del Val	-3.59	42.31
+Ferreras de Arriba	-6.19	41.90
+La Iglesuela del Cid	-0.32	40.48
+Maqueda	-4.37	40.07
+Marugán	-4.38	40.90
+Almodóvar del Pinar	-1.88	39.72
+Camarenilla	-4.08	40.02
+Cinctorres	-0.22	40.58
+Cabrejas del Pinar	-2.85	41.80
+Villarejo-Periesteban	-2.44	39.87
+Cabreros del Río	-5.54	42.40
+Santa Colomba de Somoza	-6.24	42.44
+Zarzuela del Monte	-4.34	40.81
+Abertura	-5.81	39.24
+Aldearrubia	-5.50	41.01
+Arapiles	-5.64	40.89
+Broto	-0.12	42.60
+Gomecello	-5.54	41.04
+Rubite	-3.35	36.81
+Santervás de la Vega	-4.80	42.51
+Garray	-2.45	41.82
+Olivares de Júcar	-2.36	39.76
+Pozal de Gallinas	-4.84	41.32
+Otos	-0.44	38.85
+Sot de Ferrer	-0.40	39.80
+Fuentes	-2.02	39.97
+Hernán-Pérez	-6.46	40.21
+Jorquera	-1.52	39.17
+Palomero	-6.28	40.25
+Posada de Valdeón	-4.92	43.15
+Quintana del Marco	-5.85	42.21
+Villastar	-1.15	40.28
+Àger	0.77	42.00
+Arrúbal	-2.25	42.43
+Domingo Pérez	-4.51	39.98
+Buenaventura	-4.85	40.18
+Cabezamesada	-3.10	39.82
+Lújar	-3.40	36.79
+Torres del Carrizal	-5.67	41.62
+Valdelacasa de Tajo	-5.28	39.73
+Montanejos	-0.52	40.07
+Montearagón	-4.63	39.96
+Rajadell	1.71	41.73
+San Pedro del Arroyo	-4.87	40.80
+Pedrosa de Duero	-3.99	41.71
+Tordehumos	-5.16	41.82
+Faramontanos de Tábara	-5.89	41.83
+Hinojares	-3.00	37.72
+Pedraza	-3.81	41.13
+Valbuena de Duero	-4.29	41.64
+Garcia	0.65	41.13
+Venialbo	-5.54	41.39
+Algerri	0.64	41.81
+Pajares de la Lampreana	-5.69	41.72
+Villaluenga del Rosario	-5.39	36.70
+Amusco	-4.47	42.17
+Conquista	-4.50	38.40
+Milagros	-3.70	41.58
+Casillas de Coria	-6.64	39.97
+Hormigos	-4.44	40.10
+Santa Cruz del Valle	-5.00	40.25
+Larva	-3.20	37.76
+Navalmoral	-4.77	40.46
+Palaciosrubios	-5.20	41.05
+Villasbuenas de Gata	-6.63	40.18
+Peñausende	-5.87	41.29
+Serrejón	-5.80	39.82
+Lanteira	-3.14	37.17
+Alfara de Algimia	-0.35	39.77
+Caleruega	-3.49	41.83
+Capmany	2.92	42.37
+Hinojosa de San Vicente	-4.72	40.10
+Santibáñez el Alto	-6.55	40.19
+Tórtola de Henares	-3.12	40.70
+Villaconejos de Trabaque	-2.32	40.40
+Palacios de la Valduerna	-5.94	42.33
+Villabáñez	-4.52	41.63
+Malcocinado	-5.68	38.12
+Arnedillo	-2.24	42.21
+Lucillos	-4.61	39.99
+Castell de Castells	-0.19	38.73
+Pareja	-2.65	40.56
+Arándiga	-1.50	41.51
+Brea de Tajo	-3.10	40.23
+Pezuela de las Torres	-3.17	40.42
+Villar de Cañas	-2.56	39.78
+Almegíjar	-3.30	36.90
+Losa del Obispo	-0.87	39.70
+Santa María de la Vega	-5.81	42.08
+Figueruela de Arriba	-6.44	41.87
+Vegaquemada	-5.33	42.82
+Villamayor de Campos	-5.36	41.90
+Cabrillas	-6.18	40.74
+Calzadilla	-6.53	40.06
+Mahide	-6.38	41.87
+Villarejo del Valle	-5.00	40.29
+Grisén	-1.16	41.75
+Mascaraque	-3.81	39.72
+Robleda-Cervantes	-6.59	42.08
+Viveros	-2.57	38.77
+Botorrita	-1.03	41.51
+Buendía	-2.76	40.37
+Chillarón de Cuenca	-2.22	40.11
+Cirauqui	-1.89	42.68
+Costur	-0.17	40.12
+Geria	-4.88	41.58
+Ituren	-1.72	43.13
+Oliete	-0.67	41.00
+Paterna del Madera	-2.34	38.60
+Torrecilla de Alcañiz	-0.09	40.96
+Puebla de Almenara	-2.81	39.78
+Martín del Río	-0.90	40.84
+Moreruela de Tábara	-5.87	41.80
+Santiago de la Puebla	-5.28	40.80
+Ulldemolins	0.88	41.32
+Cepeda	-6.04	40.47
+San Martín de Oscos	-6.96	43.27
+Benalauría	-5.26	36.59
+Lastras de Cuéllar	-4.11	41.30
+Sellent	-0.59	39.03
+Albuñán	-3.13	37.23
+Benimarfull	-0.39	38.78
+Regumiel de la Sierra	-2.99	41.96
+Mingorría	-4.67	40.75
+Sestrica	-1.60	41.49
+Villalmanzo	-3.74	42.05
+Pancorbo	-3.11	42.63
+Bielsa	0.22	42.63
+Garínoain	-1.64	42.60
+Robledillo de Trujillo	-5.98	39.27
+Castellolí	1.70	41.60
+Manzanera	-0.83	40.05
+Muga de Sayago	-6.20	41.39
+Bonastre	1.44	41.22
+Calzadilla de Tera	-6.08	41.98
+Galisancho	-5.55	40.74
+Huélago	-3.26	37.42
+Hinojal	-6.36	39.71
+Padules	-2.77	37.00
+San Bartolomé de las Abiertas	-4.72	39.83
+Villademor de la Vega	-5.57	42.27
+Mengabril	-5.93	38.94
+Ortigosa del Monte	-4.18	40.84
+Vega de Tera	-6.13	42.00
+Berbegal	-0.00	41.96
+Codorniz	-4.60	41.07
+Benimantell	-0.21	38.68
+Berantevilla	-2.86	42.68
+Enguídanos	-1.60	39.67
+Hoyos del Espino	-5.18	40.36
+Borrenes	-6.72	42.49
+Bronchales	-1.59	40.51
+San Cebrián de Campos	-4.53	42.20
+Sierro	-2.40	37.32
+Nueno	-0.44	42.27
+Candasnos	0.06	41.50
+Mañaria	-2.66	43.14
+Torroella de Fluvià	3.04	42.18
+Magaz de Cepeda	-6.07	42.54
+Valero	-5.94	40.54
+Vinebre	0.59	41.18
+Castejón del Puente	0.16	41.96
+Palacios de Goda	-4.78	41.12
+Terque	-2.60	36.98
+Pau	3.12	42.32
+Tabuenca	-1.54	41.70
+Valle de Matamoros	-6.80	38.38
+Sangarcía	-4.41	40.95
+Gargantilla	-5.92	40.25
+Graja de Iniesta	-1.67	39.52
+Rábano de Aliste	-6.43	41.74
+Cabeza del Caballo	-6.56	41.13
+Pont de Molins	2.93	42.31
+Canencia	-3.74	40.91
+Lantadilla	-4.28	42.34
+Pozorrubio	-2.95	39.82
+Zarra	-1.08	39.09
+Castellanos de Moriscos	-5.59	41.02
+Dos Aguas	-0.80	39.28
+Almaraz de Duero	-5.92	41.48
+Peñaparda	-6.67	40.32
+Tresjuncos	-2.76	39.70
+Alfafara	-0.56	38.77
+Cabezabellosa	-6.00	40.14
+Fuente la Lancha	-5.03	38.42
+Ribatejada	-3.39	40.66
+Farlete	-0.51	41.68
+Munébrega	-1.71	41.25
+Sena de Luna	-5.95	42.93
+Villalar de los Comuneros	-5.14	41.55
+Hormilla	-2.77	42.44
+Megeces	-4.56	41.41
+Muñogalindo	-4.90	40.60
+Esponellà	2.80	42.17
+Alacón	-0.70	41.03
+Atienza	-2.87	41.20
+Prioro	-4.96	42.89
+Alcubierre	-0.45	41.81
+Erla	-0.95	42.12
+San Román de Hornija	-5.28	41.48
+Villahermosa del Río	-0.42	40.20
+Villoldo	-4.60	42.25
+Árchez	-3.99	36.84
+Buenavista de Valdavia	-4.61	42.64
+Jimera de Líbar	-5.27	36.65
+San Martín de Unx	-1.56	42.52
+Valdepiélago	-5.40	42.87
+Navalvillar de Ibor	-5.41	39.58
+Guijo de Santa Bárbara	-5.65	40.15
+Manzanal de Arriba	-6.44	41.99
+Santa Fe de Mondújar	-2.53	36.97
+Gea de Albarracín	-1.35	40.41
+Montesclaros	-4.94	40.11
+Corral-Rubio	-1.46	38.83
+Cármenes	-5.57	42.96
+Hontanaya	-2.84	39.72
+Morcillo	-6.40	40.02
+Sagra	-0.07	38.81
+Alcolea del Pinar	-2.47	41.04
+Puerto de Béjar	-5.84	40.35
+Alesanco	-2.82	42.41
+Belver de los Montes	-5.45	41.72
+Ayoó de Vidriales	-6.07	42.13
+Espirdo	-4.07	41.00
+Malón	-1.67	41.95
+Arlanzón	-3.46	42.32
+Corduente	-1.98	40.84
+Martín Muñoz de las Posadas	-4.60	41.00
+Moreruela de los Infanzones	-5.71	41.63
+Robledo	-2.45	38.76
+Angüés	-0.15	42.11
+Cabezas del Villar	-5.21	40.72
+Vera de Moncayo	-1.69	41.82
+Paterna del Río	-2.95	37.02
+Santa Ana de Pusa	-4.71	39.76
+Villanueva de las Cruces	-7.02	37.63
+Fresno de la Ribera	-5.57	41.53
+Gómara	-2.22	41.62
+Letux	-0.80	41.26
+Viguera	-2.53	42.31
+Vistabella del Maestrazgo	-0.29	40.30
+Illar	-2.64	36.99
+Mombuey	-6.33	42.02
+San Esteban de la Sierra	-5.91	40.51
+Villaseco de los Reyes	-6.18	41.16
+Masueco	-6.59	41.20
+Valdepiélagos	-3.46	40.76
+Valjunquera	0.03	40.95
+Villagarcía de Campos	-5.19	41.78
+Villanueva de San Carlos	-3.91	38.62
+Villariezo	-3.73	42.27
+Baños de Valdearados	-3.56	41.77
+Casas de Lázaro	-2.24	38.77
+Morés	-1.56	41.47
+Villaverde y Pasaconsol	-2.27	39.77
+Berlanga del Bierzo	-6.61	42.73
+Ciruelos	-3.61	39.94
+Loarre	-0.63	42.31
+Mota del Marqués	-5.18	41.63
+Vadocondes	-3.57	41.64
+Navarrevisca	-4.89	40.36
+Villanueva de Oscos	-6.99	43.31
+Villanúa	-0.54	42.68
+Bolaños de Campos	-5.28	42.01
+Pajares de los Oteros	-5.47	42.33
+Peñaflor de Hornija	-4.98	41.71
+Puerto de Santa Cruz	-5.86	39.32
+Castañares de Rioja	-2.93	42.51
+Villaverde de Guadalimar	-2.52	38.46
+Abejar	-2.78	41.81
+Parrillas	-5.06	40.06
+Pórtugos	-3.31	36.94
+Castroverde de Campos	-5.31	41.97
+Tébar	-2.17	39.50
+Villaviudas	-4.34	41.96
+Navalosa	-4.93	40.40
+Pampliega	-3.99	42.21
+Santa María de Huerta	-2.17	41.27
+Fayón	0.33	41.24
+Joarilla de las Matas	-5.18	42.29
+Alió	1.31	41.29
+Beteta	-2.08	40.57
+Bohoyo	-5.44	40.32
+Villota del Páramo	-4.85	42.55
+Aldea del Obispo	-6.79	40.71
+Castiliscar	-1.27	42.38
+Ocón	-2.24	42.30
+Pedrosillo de los Aires	-5.71	40.72
+Antigüedad	-4.12	41.95
+Mozárbez	-5.65	40.86
+Benegiles	-5.63	41.63
+Santa Croya de Tera	-5.98	41.98
+Canalejas del Arroyo	-2.49	40.37
+Flores de Ávila	-5.08	40.93
+Totanés	-4.23	39.71
+Villoslada de Cameros	-2.67	42.11
+Alfarnatejo	-4.26	37.00
+Cañaveras	-2.40	40.36
+Ciguñuela	-4.86	41.64
+Cogollos	-3.70	42.20
+Tarazona de Guareña	-5.25	41.17
+Valdecarros	-5.42	40.77
+Ancín	-2.19	42.66
+Igriés	-0.43	42.21
+Balboa	-6.92	42.71
+Báguena	-1.36	41.04
+Aranzueque	-3.07	40.49
+Candín	-6.73	42.82
+Cortes de Arenoso	-0.54	40.19
+Mandayona	-2.75	40.96
+Villafranca de Duero	-5.30	41.43
+Tahal	-2.28	37.23
+Terrateig	-0.32	38.89
+Cubillos	-5.74	41.57
+Langayo	-4.20	41.57
+Navas de Estena	-4.52	39.49
+Villaflores	-5.23	41.08
+Castromonte	-5.04	41.77
+Cubells	0.96	41.85
+Ráfol de Salem	-0.40	38.87
+Viloria	-4.38	41.45
+Aliaga	-0.70	40.67
+Cerecinos de Campos	-5.49	41.90
+Espot	1.09	42.58
+Villalengua	-1.84	41.44
+Cosuenda	-1.30	41.37
+Serradilla del Arroyo	-6.36	40.52
+Tiedra	-5.27	41.65
+Capella	0.40	42.20
+Estellencs	2.48	39.65
+Nueva Villa de las Torres	-5.06	41.27
+San Juan de Énova	-0.49	39.07
+Aldea Real	-4.17	41.19
+Espolla	3.00	42.39
+Guadasequies	-0.49	38.93
+Andilla	-0.80	39.83
+Calles	-0.97	39.72
+Iturmendi	-2.12	42.89
+Miranda de Azán	-5.68	40.89
+Nuévalos	-1.79	41.21
+Santa Cruz de Moya	-1.27	39.95
+Saucelle	-6.75	41.05
+Torreiglesias	-4.03	41.10
+Bellús	-0.49	38.95
+Modúbar de la Emparedada	-3.66	42.26
+Poza de la Sal	-3.50	42.67
+Garcillán	-4.27	40.98
+Hontalbilla	-4.12	41.35
+Isar	-3.93	42.36
+Portaje	-6.56	39.92
+San Miguel de Valero	-5.92	40.54
+Alfauir	-0.25	38.93
+Ambite	-3.18	40.33
+Gotor	-1.65	41.55
+Muñopedro	-4.47	40.89
+Sot de Chera	-0.90	39.63
+Mansilla Mayor	-5.44	42.51
+Morasverdes	-6.28	40.60
+Peleagonzalo	-5.48	41.48
+Robledollano	-5.51	39.61
+Rágol	-2.68	37.00
+Bobadilla del Campo	-5.02	41.20
+Fuentespalda	0.07	40.81
+Santa Cruz de Paniagua	-6.34	40.19
+Albalate de las Nogueras	-2.28	40.37
+Fuentenovilla	-3.09	40.36
+Mañeru	-1.86	42.67
+Patones	-3.48	40.86
+Bargota	-2.31	42.56
+Beas de Guadix	-3.21	37.28
+Marchal	-3.20	37.30
+Tudelilla	-2.12	42.30
+Valdefuentes del Páramo	-5.83	42.32
+Albaladejo del Cuende	-2.23	39.81
+Alberuela de Tubo	-0.21	41.91
+Cipérez	-6.27	40.96
+Villabrázaro	-5.73	42.05
+Almendral de la Cañada	-4.74	40.18
+Fresnillo de las Dueñas	-3.65	41.65
+Calzada de los Molinos	-4.65	42.33
+Tricio	-2.72	42.40
+Burón	-5.05	43.02
+Cabezarados	-4.30	38.84
+Wamba	-4.92	41.68
+Argelaguer	2.64	42.22
+Luesia	-1.02	42.37
+San Miguel de la Ribera	-5.58	41.33
+Guimerà	1.19	41.56
+Berrocal	-6.54	37.61
+Casaseca de las Chanas	-5.68	41.44
+Fuentespreadas	-5.63	41.33
+Igúzquiza	-2.09	42.65
+Monreal	-1.51	42.70
+Salvatierra de Santiago	-6.03	39.30
+Tinajas	-2.58	40.33
+Alcalá del Obispo	-0.29	42.08
+Herguijuela	-5.76	39.37
+Jafre	3.01	42.07
+Lubián	-6.91	42.04
+Olmillos de Castro	-5.97	41.73
+San Pedro de Gaíllos	-3.81	41.23
+Villalazán	-5.59	41.49
+Cidones	-2.64	41.81
+Hermisende	-6.90	41.97
+Tornadizos de Ávila	-4.61	40.63
+Zambrana	-2.88	42.66
+Lugros	-3.24	37.23
+Plasencia de Jalón	-1.23	41.68
+Garganta de los Montes	-3.68	40.92
+Hoyocasero	-4.97	40.40
+Layos	-4.06	39.78
+Leaburu	-2.05	43.12
+Urrácal	-2.36	37.40
+Villafranca del Campo	-1.35	40.70
+Amoroto	-2.51	43.33
+Matamala de Almazán	-2.64	41.51
+Pelahustán	-4.60	40.18
+Santa María de Ordás	-5.82	42.73
+Cabrero	-5.89	40.11
+Cotes	-0.57	39.07
+Sanlúcar de Guadiana	-7.47	37.47
+Santiurde de Reinosa	-4.08	43.06
+Basconcillos del Tozo	-3.99	42.70
+Martiago	-6.49	40.45
+Pedrosa de la Vega	-4.75	42.48
+Villel	-1.19	40.23
+Driebes	-3.04	40.24
+Grañón	-3.03	42.45
+Becilla de Valderaduey	-5.22	42.10
+Boada	-6.31	40.82
+Bustillo de la Vega	-4.74	42.46
+Casasola de Arión	-5.24	41.58
+Gallegos de Argañán	-6.70	40.63
+Mazuecos	-3.01	40.26
+Serranillos	-4.91	40.34
+Baterno	-4.91	38.96
+Navales	-5.48	40.79
+Regueras de Arriba	-5.86	42.29
+Azuébar	-0.37	39.83
+Escarabajosa de Cabezas	-4.19	41.10
+Salas Altas	0.07	42.11
+Sorihuela	-5.68	40.44
+Bañobárez	-6.61	40.85
+Belinchón	-3.06	40.05
+Herce	-2.16	42.21
+Villamandos	-5.59	42.18
+Barjas	-6.98	42.61
+Bolulla	-0.11	38.68
+Chiprana	-0.13	41.26
+Used	-1.56	41.06
+Villanázar	-5.78	41.97
+Arauzo de Miel	-3.39	41.86
+Frías	-3.29	42.76
+Santovenia	-5.71	41.88
+Villar del Humo	-1.63	39.87
+Campins	2.47	41.72
+Casas de Don Gómez	-6.60	40.01
+Villaescusa	-5.46	41.21
+Bañares	-2.91	42.47
+Pinarejo	-2.43	39.62
+Arrabalde	-5.89	42.11
+Pozoamargo	-2.20	39.37
+Salinas de Pisuerga	-4.38	42.85
+San Esteban de Nogales	-5.93	42.16
+Vadillo de la Guareña	-5.35	41.28
+Campo de San Pedro	-3.55	41.43
+Checa	-1.79	40.59
+Fresnedoso de Ibor	-5.51	39.68
+Nieva	-4.43	41.08
+Piña de Esgueva	-4.43	41.73
+Villar de Ciervo	-6.74	40.74
+Peraleda de San Román	-5.39	39.74
+Villamesías	-5.87	39.25
+Bello	-1.50	40.92
+Castronuevo de Esgueva	-4.59	41.68
+Cervera de los Montes	-4.81	40.05
+Peguerinos	-4.23	40.63
+Vall de Ebo	-0.16	38.81
+Valverde de Alcalá	-3.30	40.42
+Melgar de Yuso	-4.25	42.25
+Navafría	-3.82	41.06
+Tendilla	-2.96	40.54
+Argujillo	-5.59	41.31
+Valdeltormo	0.08	40.99
+Deza	-2.02	41.46
+San Pedro de Rozados	-5.74	40.79
+Trigueros del Valle	-4.65	41.83
+Urrea de Jalón	-1.23	41.67
+Encinas de Esgueva	-4.10	41.76
+Esguevillas de Esgueva	-4.38	41.75
+Moralina	-6.14	41.49
+Vilanova de Sau	2.38	41.95
+Liédena	-1.28	42.62
+Moral de Sayago	-6.10	41.47
+Salillas de Jalón	-1.32	41.57
+Salomó	1.37	41.23
+Altarejos	-2.36	39.91
+Borobia	-1.90	41.66
+Santiago Millas	-6.11	42.38
+Villahoz	-3.91	42.08
+Almenar de Soria	-2.20	41.68
+Busquístar	-3.29	36.94
+Castronuevo	-5.54	41.72
+Chóvar	-0.32	39.85
+Eulate	-2.21	42.78
+Pobladura del Valle	-5.73	42.10
+Atalaya	-6.47	38.33
+Becedas	-5.64	40.40
+Betelu	-1.98	43.03
+Gualta	3.10	42.03
+Tordómar	-3.87	42.05
+Torrijo de la Cañada	-1.87	41.47
+Torrubia del Campo	-2.96	39.90
+Cáñar	-3.43	36.93
+Salvacañete	-1.50	40.10
+San Pedro Bercianos	-5.71	42.39
+Valcabado	-5.75	41.55
+Aldehuela de la Bóveda	-6.05	40.85
+Algadefe	-5.58	42.22
+Ferreira	-3.04	37.17
+Anguciana	-2.90	42.57
+Linares de Mora	-0.57	40.32
+Rodezno	-2.85	42.53
+Vegacervera	-5.54	42.89
+Burbáguena	-1.34	41.02
+Cervatos de la Cueza	-4.77	42.29
+Foixà	3.00	42.04
+Mesones de Isuela	-1.54	41.55
+Montemayor del Río	-5.89	40.35
+Pinilla de Toro	-5.36	41.63
+Santa Ana	-5.99	39.31
+Ambel	-1.62	41.79
+Montán	-0.55	40.03
+Pozuelo de Aragón	-1.42	41.76
+Torres de Barbués	-0.43	41.96
+Peranzanes	-6.63	42.88
+Yecla de Yeltes	-6.49	40.96
+Enix	-2.60	36.88
+Lentegí	-3.67	36.84
+Granja de Moreruela	-5.74	41.81
+Remondo	-4.48	41.34
+Brazuelo	-6.16	42.50
+Cervera de la Cañada	-1.74	41.43
+Ordis	2.91	42.22
+San Justo	-6.62	42.13
+Santa Cristina de Valmadrigal	-5.31	42.35
+Aguilar de Campos	-5.18	41.98
+Aldeaseca de la Frontera	-5.21	40.94
+Asturianos	-6.49	42.05
+Garrigàs	2.95	42.19
+Oseja de Sajambre	-5.04	43.14
+Querol	1.40	41.42
+Valseca	-4.18	41.00
+Vilanant	2.89	42.25
+Olivares de Duero	-4.37	41.64
+Pueyo de Santa Cruz	0.16	41.86
+San Cebrián de Castro	-5.76	41.71
+Torrecilla de la Orden	-5.22	41.22
+Mieza	-6.69	41.16
+Valverde de Burguillos	-6.54	38.33
+Azután	-5.13	39.79
+Pampaneira	-3.36	36.94
+Pozuelo del Rey	-3.32	40.36
+Sahún	0.47	42.58
+Sobradillo	-6.80	40.92
+Jaulín	-0.99	41.45
+Santiago del Campo	-6.36	39.63
+Torregamones	-6.18	41.49
+Adanero	-4.61	40.94
+Cañada del Hoyo	-1.90	39.97
+Palacios de Sanabria	-6.52	42.06
+Pueyo	-1.65	42.57
+Samaniego	-2.68	42.57
+Santa María del Monte de Cea	-5.12	42.49
+Benissoda	-0.52	38.83
+Torrecilla de la Abadesa	-5.09	41.48
+Beire	-1.62	42.45
+Fuensanta	-2.07	39.23
+Molinos	-0.45	40.82
+Villar de Peralonso	-6.22	41.03
+Torrecilla de la Jara	-4.77	39.70
+Valdastillas	-5.88	40.13
+Valdelacasa	-5.76	40.51
+Mancera de Abajo	-5.20	40.84
+Monroyo	-0.04	40.79
+Pujerra	-5.15	36.61
+Regencós	3.17	41.95
+San Muñoz	-6.13	40.78
+Santa Colomba de las Monjas	-5.68	41.96
+Armuña de Almanzora	-2.41	37.35
+Castillejo de Martín Viejo	-6.64	40.70
+Mata de Alcántara	-6.82	39.72
+San Juan del Molinillo	-4.82	40.46
+Torrellas	-1.77	41.89
+Villangómez	-3.77	42.18
+Alcañizo	-5.11	39.90
+Alfés	0.62	41.52
+Cañizo	-5.50	41.77
+Hernialde	-2.09	43.15
+Robledillo de la Vera	-5.59	40.10
+Tierz	-0.35	42.13
+Gobernador	-3.32	37.48
+Portezuelo	-6.47	39.81
+Villamoronta	-4.70	42.40
+Bárboles	-1.19	41.71
+Carriches	-4.46	39.96
+Castejón de Valdejasa	-0.99	41.98
+Estercuel	-0.63	40.85
+Fuentelespino de Haro	-2.67	39.69
+Alcocer	-2.61	40.47
+Eskuernaga / Villabuena de Álava	-2.67	42.55
+Espino de la Orbada	-5.43	41.11
+Jaraba	-1.88	41.19
+Parada de Rubiales	-5.44	41.15
+Plan	0.34	42.58
+Santa Cruz de la Sierra	-5.85	39.34
+Arcenillas	-5.69	41.46
+Chimillas	-0.45	42.17
+Fuentesaúco de Fuentidueña	-4.06	41.42
+Moyuela	-0.92	41.13
+Villanueva de Azoague	-5.66	41.98
+Aldeaseca	-4.82	41.05
+Canalejas de Peñafiel	-4.12	41.53
+Collsuspina	2.18	41.83
+Fiscal	-0.12	42.50
+Alquézar	0.03	42.17
+Galilea	-2.24	42.35
+Tormos	-0.07	38.80
+Òrrius	2.35	41.55
+Aspariegos	-5.60	41.67
+Mariana	-2.15	40.17
+Viandar de la Vera	-5.54	40.12
+Armenteros	-5.45	40.59
+Barcial del Barco	-5.66	41.93
+Trescasas	-4.04	40.96
+Cirat	-0.45	40.05
+Muruzábal	-1.77	42.69
+Rubí de Bracamonte	-4.92	41.21
+Ábalos	-2.71	42.57
+Aldeanueva de Figueroa	-5.52	41.15
+Perales del Alfambra	-1.00	40.63
+Poveda de las Cintas	-5.26	41.05
+San Millán de la Cogolla	-2.86	42.33
+Sarracín	-3.69	42.26
+Navatalgordo	-4.87	40.42
+Vecinos	-5.88	40.78
+Gordaliza del Pino	-5.16	42.34
+Revellinos	-5.57	41.89
+Agrón	-3.83	37.03
+Alcollarín	-5.74	39.24
+Almonacid de la Cuba	-0.79	41.28
+Benizalón	-2.24	37.21
+Fuentes de Jiloca	-1.54	41.23
+Higuera de las Dueñas	-4.60	40.24
+Hita	-3.05	40.82
+Lizoáin	-1.47	42.80
+Marjaliza	-3.93	39.56
+Albiztur	-2.14	43.13
+Ollauri	-2.83	42.54
+Sebúlcor	-3.88	41.27
+Vilamacolum	3.06	42.20
+Areso	-1.95	43.08
+Castrillo de Don Juan	-4.07	41.79
+Bureta	-1.49	41.82
+Metauten	-2.13	42.68
+Valdefuentes de Sangusín	-5.83	40.47
+Bayárcal	-3.00	37.03
+Caleruela	-5.26	39.87
+Casbas de Huesca	-0.14	42.16
+Mata de Cuéllar	-4.47	41.40
+Morata de Jiloca	-1.59	41.25
+Veganzones	-3.99	41.19
+Villanueva de Alcorón	-2.25	40.68
+Alcalá de Gurrea	-0.69	42.07
+Daya Vieja	-0.74	38.10
+Naval	0.15	42.20
+Cervera del Llano	-2.42	39.78
+Coomonte	-5.81	42.12
+Escurial de la Sierra	-5.96	40.62
+Fuentecén	-3.87	41.63
+Herguijuela de la Sierra	-6.07	40.45
+Valverdón	-5.77	41.05
+Villavicencio de los Caballeros	-5.24	42.06
+Escorca	2.87	39.82
+Pozoantiguo	-5.44	41.60
+Cubillas de Santa Marta	-4.61	41.83
+Papatrigo	-4.83	40.87
+Villalba de la Lampreana	-5.64	41.74
+Zubieta	-1.74	43.12
+Cerdà	-0.57	38.98
+Endrinal	-5.80	40.59
+Fontanarejo	-4.52	39.22
+Losacino	-6.08	41.68
+Santiz	-5.90	41.21
+Abiego	-0.07	42.12
+Bóveda del Río Almar	-5.21	40.86
+Molacillos	-5.66	41.58
+Dúdar	-3.48	37.19
+Florida de Liébana	-5.76	41.02
+Foz-Calanda	-0.26	40.92
+Fuentes de Béjar	-5.69	40.51
+Abadía	-5.98	40.26
+Aguilón	-1.05	41.29
+Hontanares de Eresma	-4.20	40.98
+Moraleja de Sayago	-6.00	41.17
+Puerto de San Vicente	-5.11	39.52
+Villalobos	-5.48	41.95
+Mezalocha	-1.08	41.43
+Olmos de Ojeda	-4.42	42.72
+Rasueros	-5.07	41.02
+Santo Domingo de Silos	-3.42	41.96
+Sierra de Luna	-0.91	42.05
+Vega de Tirados	-5.89	41.03
+Alpandeire	-5.20	36.63
+Chercos	-2.27	37.25
+Confrides	-0.27	38.68
+Descargamaría	-6.49	40.30
+Fresno de Cantespino	-3.50	41.37
+San Mamés de Burgos	-3.79	42.34
+Torrecilla del Pinar	-4.04	41.37
+Villanueva de Gumiel	-3.63	41.74
+Bretocino	-5.75	41.88
+Calzada del Coto	-5.08	42.39
+Castielfabib	-1.30	40.13
+Maleján	-1.55	41.83
+Cilleruelo de Abajo	-3.80	41.88
+Encinacorba	-1.28	41.29
+Fuentearmegil	-3.18	41.71
+Palau-sator	3.11	41.99
+Sanchotello	-5.75	40.44
+Herrera de Alcántara	-7.41	39.64
+Marchagaz	-6.27	40.27
+Piña de Campos	-4.44	42.21
+Villasrubias	-6.64	40.34
+Azofra	-2.80	42.42
+Fuente el Sol	-4.93	41.18
+Tirgo	-2.95	42.55
+Torás	-0.68	39.92
+Pedraza de Alba	-5.38	40.76
+Royuela de Río Franco	-3.96	42.00
+Alustante	-1.66	40.61
+Bercial de Zapardiel	-4.97	41.05
+Mecerreyes	-3.57	42.10
+Sangarrén	-0.43	42.02
+Anaya de Alba	-5.49	40.73
+Cabañas de Yepes	-3.54	39.89
+Ituero de Azaba	-6.69	40.48
+Larrodrigo	-5.45	40.74
+Matadeón de los Oteros	-5.37	42.34
+San Lorenzo de Calatrava	-3.83	38.48
+Uclés	-2.86	39.98
+Velayos	-4.62	40.84
+Bentarique	-2.62	36.99
+Campo de Villavidel	-5.53	42.44
+Encinas de Arriba	-5.56	40.77
+Grajal de Campos	-5.02	42.32
+Moreda Araba / Moreda de Álava	-2.41	42.53
+Arcos de la Polvorosa	-5.70	41.94
+Castilruiz	-2.06	41.88
+Fuenllana	-2.96	38.76
+San Martín del Pimpollar	-5.05	40.37
+Santa Eufemia del Barco	-5.90	41.68
+Aspa	0.67	41.49
+Ceinos de Campos	-5.15	42.03
+Codos	-1.37	41.29
+Fanzara	-0.32	40.02
+Guadalaviar	-1.72	40.39
+Leiva	-3.05	42.50
+Puebla del Salvador	-1.67	39.57
+Soportújar	-3.41	36.93
+Espeja	-6.72	40.57
+Laspaúles	0.60	42.47
+Murieta	-2.15	42.66
+San Martín del Castañar	-6.06	40.52
+Villar de Domingo García	-2.29	40.24
+Budia	-2.76	40.63
+Gema	-5.65	41.42
+Navalacruz	-4.93	40.44
+Quicena	-0.36	42.15
+Bardallur	-1.21	41.68
+Juarros de Voltoya	-4.52	41.03
+Laspuña	0.15	42.50
+Puente del Congosto	-5.53	40.49
+Alcalá de Ebro	-1.19	41.81
+Brañosera	-4.31	42.94
+Buniel	-3.82	42.31
+Cantallops	2.93	42.42
+Hoyales de Roa	-3.86	41.66
+Ladrillar	-6.22	40.47
+Navarredonda de la Rinconada	-6.01	40.61
+Villadepera	-6.13	41.55
+Villar de la Yegua	-6.70	40.73
+Villasbuenas	-6.60	41.06
+Zazuar	-3.55	41.70
+Castroverde de Cerrato	-4.22	41.76
+Mazariegos	-4.72	42.03
+Rágama	-5.13	41.00
+Valdeolivas	-2.45	40.51
+Algimia de Almonacid	-0.43	39.92
+Almedíjar	-0.40	39.87
+Monleras	-6.23	41.19
+Moral de la Reina	-5.07	41.99
+Pueblica de Valverde	-5.90	41.92
+Salvatierra de Esca	-1.00	42.67
+Sotalbo	-4.85	40.54
+Torralba de Oropesa	-5.15	39.93
+Trabanca	-6.38	41.23
+Zarza de Tajo	-3.13	40.02
+Arcones	-3.72	41.12
+Gorga	-0.36	38.72
+Izurtza	-2.63	43.15
+Morales de Valverde	-5.89	41.94
+Palenzuela	-4.13	42.10
+Poza de la Vega	-4.80	42.58
+Tamurejo	-4.93	38.98
+Pino del Río	-4.81	42.65
+Retortillo	-6.36	40.80
+Tagamanent	2.27	41.74
+Corcos	-4.69	41.81
+Navalpino	-4.59	39.23
+Villavaliente	-1.46	39.13
+Clavijo	-2.43	42.35
+Milles de la Polvorosa	-5.73	41.92
+Orea	-1.73	40.56
+Puente la Reina de Jaca	-0.79	42.56
+Almiserà	-0.28	38.92
+Fuenterroble de Salvatierra	-5.73	40.56
+Monteagudo de las Vicarías	-2.17	41.36
+Villaveza del Agua	-5.68	41.92
+Zarzuela	-2.11	40.26
+Vall de Almonacid	-0.45	39.90
+Almenara de Tormes	-5.82	41.06
+Banastás	-0.45	42.18
+Cartajima	-5.15	36.65
+Castromocho	-4.82	42.03
+Corera	-2.22	42.34
+Emperador	-0.33	39.55
+Narros de Matalayegua	-5.93	40.70
+Oliva de Plasencia	-6.09	40.11
+Santoyo	-4.34	42.21
+Velilla de Ebro	-0.43	41.37
+Albalatillo	-0.15	41.74
+Bisaurri	0.51	42.50
+Melgar de Arriba	-5.10	42.27
+Vegas de Matute	-4.28	40.79
+Villar de Torre	-2.86	42.37
+Yesa	-1.20	42.62
+Ilche	0.06	41.96
+Lucena de Jalón	-1.31	41.55
+Mamblas	-5.01	41.02
+Montejo de Arévalo	-4.66	41.14
+Bayarque	-2.44	37.33
+Blascomillán	-5.09	40.80
+Huerto	-0.17	41.93
+Lezáun	-1.99	42.78
+Odón	-1.57	40.88
+Quemada	-3.57	41.70
+Salmoral	-5.22	40.80
+Santiago del Collado	-5.36	40.43
+Ciutadilla	1.14	41.56
+Cuenca de Campos	-5.06	42.06
+Frades de la Sierra	-5.78	40.66
+Hontoria de Valdearados	-3.52	41.74
+Peñarandilla	-5.39	40.88
+Renedo de la Vega	-4.70	42.45
+Zorita de la Frontera	-5.20	41.01
+Adrada de Haza	-3.82	41.59
+Alba de Yeltes	-6.32	40.67
+Anguita	-2.37	41.03
+Argente	-1.16	40.69
+Auñón	-2.79	40.52
+Guijo de Coria	-6.46	40.10
+Navianos de Valverde	-5.82	41.95
+Peleas de Abajo	-5.69	41.39
+Villaherreros	-4.46	42.39
+Villarrubio	-2.89	39.95
+Corbillos de los Oteros	-5.46	42.41
+Encinasola de los Comendadores	-6.53	41.03
+Puebla de Azaba	-6.75	40.45
+Arenzana de Abajo	-2.72	42.39
+Carcedo de Burgos	-3.62	42.29
+Casarejos	-3.03	41.80
+Sorzano	-2.53	42.34
+Alcanó	0.62	41.48
+Alicún	-2.60	36.97
+Cevico Navero	-4.18	41.86
+Cóbdar	-2.21	37.26
+Torremocha del Campo	-2.62	40.98
+Trefacio	-6.65	42.12
+Frechilla	-4.84	42.14
+La Yesa	-0.95	39.88
+Montejo de Tiermes	-3.20	41.37
+Poleñino	-0.31	41.87
+Villalube	-5.55	41.61
+Alba	-1.35	40.62
+Carpio	-5.11	41.21
+Collado de Contreras	-4.93	40.89
+Neila	-3.00	42.06
+Rábano	-4.06	41.53
+Tobed	-1.40	41.34
+Abusejo	-6.14	40.71
+Cantagallo	-5.82	40.37
+Carbajo	-7.20	39.60
+Castrillo de la Reina	-3.24	41.99
+Monreal de Ariza	-2.10	41.29
+San Martín del Río	-1.39	41.07
+Santa Marta de Magasca	-6.10	39.51
+Villafruela	-3.91	41.92
+Zarratón	-2.88	42.52
+Barbolla	-3.67	41.33
+Berge	-0.43	40.86
+Bierge	-0.08	42.16
+Muelas de los Caballeros	-6.34	42.13
+Turrillas	-2.27	37.03
+Villatoro	-5.11	40.56
+Aljucén	-6.33	39.04
+Laluenga	-0.05	42.01
+Morón de Almazán	-2.41	41.41
+Portell de Morella	-0.26	40.53
+Retortillo de Soria	-2.98	41.31
+Velefique	-2.40	37.19
+Yebes	-3.11	40.53
+Campillo de Azaba	-6.69	40.51
+Cantaracillo	-5.16	40.90
+Castrillo de Villavega	-4.48	42.45
+Escobar de Polendos	-4.13	41.09
+Fombellida	-4.18	41.77
+Parauta	-5.13	36.66
+Rapariegos	-4.65	41.09
+Armuña	-4.32	41.08
+Balsa de Ves	-1.20	39.27
+Carenas	-1.80	41.28
+Henarejos	-1.48	39.87
+Leganiel	-2.95	40.17
+Maranchón	-2.20	41.05
+Valdemaluque	-3.05	41.67
+Villanueva de los Caballeros	-5.25	41.76
+Aldehuela de Yeltes	-6.24	40.66
+Almaluez	-2.27	41.29
+Bailo	-0.81	42.51
+Bercero	-5.06	41.56
+Carbellino	-6.15	41.23
+Casas Bajas	-1.27	40.02
+Matilla de Arzón	-5.64	42.10
+Quintana del Puente	-4.21	42.08
+San Martín de la Vega del Alberche	-5.16	40.43
+Alhóndiga	-2.82	40.53
+Faraján	-5.19	36.62
+Moya	-1.37	39.95
+Olba	-0.62	40.13
+Santibáñez de la Sierra	-5.92	40.49
+Villar de Plasencia	-6.03	40.14
+Villarrabé	-4.78	42.42
+Benasau	-0.34	38.69
+Pozán de Vero	0.03	42.08
+Autilla del Pino	-4.63	41.99
+Beniatjar	-0.42	38.85
+Friera de Valverde	-5.84	41.91
+Morille	-5.70	40.81
+Nava de Roa	-3.96	41.61
+Sando	-6.11	40.97
+Colmenar de Montemayor	-5.96	40.40
+Montferri	1.37	41.27
+Sotillo del Rincón	-2.60	41.93
+Ujué	-1.50	42.50
+Valdemorales	-6.07	39.21
+Beniflá	-0.18	38.93
+Conquista de la Sierra	-5.73	39.35
+Cástaras	-3.25	36.93
+San Morales	-5.50	40.99
+Sesa	-0.25	41.99
+Bayubas de Abajo	-2.90	41.53
+Espeja de San Marcelino	-3.22	41.80
+Fuentelencina	-2.88	40.52
+Huerta del Marquesado	-1.68	40.15
+Parada de Arriba	-5.79	40.99
+Tornos	-1.43	40.96
+Bretó	-5.74	41.88
+Cabañes de Esgueva	-3.79	41.83
+Cardiel de los Montes	-4.65	40.06
+Grávalos	-2.00	42.11
+La Ginebrosa	-0.14	40.87
+Lles de Cerdanya	1.69	42.39
+Aguilar de Segarra	1.63	41.75
+Castillazuelo	0.06	42.07
+Fréscano	-1.45	41.88
+Monterde	-1.74	41.17
+Palazuelo de Vedija	-5.15	41.93
+Villasandino	-4.11	42.37
+Alerre	-0.46	42.16
+Forfoleda	-5.75	41.10
+Sequeros	-6.02	40.51
+Biscarrués	-0.75	42.23
+Cistella	2.85	42.27
+Pitiegua	-5.47	41.06
+Villagonzalo de Tormes	-5.50	40.89
+Bulbuente	-1.60	41.82
+Castrillo-Tejeriego	-4.37	41.70
+Fresno de Sayago	-5.97	41.32
+Fuentes de Valdepero	-4.50	42.08
+San Vicente del Palacio	-4.85	41.22
+Santa Clara de Avedillo	-5.68	41.34
+Tubilla del Agua	-3.80	42.71
+Villalba de Guardo	-4.82	42.72
+Briñas	-2.83	42.60
+Cerralbo	-6.59	40.97
+Congosto de Valdavia	-4.63	42.72
+Toril	-5.78	39.90
+Nogueruelas	-0.64	40.24
+Pradosegar	-5.07	40.55
+Quintanilla de Arriba	-4.22	41.62
+Tardáguila	-5.57	41.11
+Carrascal del Obispo	-6.00	40.76
+Ejulve	-0.55	40.78
+Elgorriaga	-1.69	43.14
+Hontoba	-3.04	40.45
+Leza	-2.63	42.57
+Polícar	-3.23	37.26
+Castrodeza	-4.96	41.65
+Chueca	-3.94	39.73
+Garcibuey	-5.99	40.52
+Suflí	-2.39	37.34
+Treviana	-3.05	42.56
+Villamediana	-4.36	42.05
+Ares del Maestre	-0.13	40.46
+Ayódar	-0.37	40.00
+Maire de Castroponce	-5.78	42.11
+Otero	-4.52	40.00
+Redueña	-3.60	40.82
+Zugarramurdi	-1.54	43.27
+Almendra	-6.34	41.23
+Puértolas	0.13	42.55
+Sauquillo de Cabezas	-4.07	41.19
+Cubo de la Solana	-2.42	41.60
+Palacios del Pan	-5.88	41.60
+Videmala	-6.04	41.61
+Arenys de Lledó / Arens de Lledó	0.27	40.99
+Crespià	2.80	42.18
+Granucillo	-5.93	42.05
+Presencio	-3.90	42.19
+Tosos	-1.07	41.32
+Villar del Cobo	-1.67	40.39
+Camporrells	0.52	41.96
+Hernansancho	-4.73	40.86
+Paracuellos de la Ribera	-1.56	41.42
+San Vicente de Arévalo	-4.80	40.97
+Casillas de Flores	-6.76	40.38
+Escariche	-3.05	40.41
+Luelmo	-6.13	41.44
+Mayalde	-5.80	41.25
+Royuela	-1.51	40.38
+Valdeavellano de Tera	-2.58	41.94
+Villanueva del Conde	-6.01	40.51
+Aras	-2.36	42.56
+Barromán	-4.93	41.07
+Calzada de Don Diego	-5.90	40.91
+Cebanico	-5.03	42.73
+Espinosa de Villagonzalo	-4.37	42.48
+Lupiana	-3.05	40.61
+Matabuena	-3.76	41.10
+Montejo	-5.62	40.63
+Robliza de Cojos	-5.98	40.87
+Samir de los Caños	-6.16	41.67
+Tortuera	-1.80	40.97
+Villel de Mesa	-1.99	41.13
+Gósol	1.66	42.24
+Madrigal del Monte	-3.68	42.14
+Ossó de Sió	1.16	41.75
+Padiernos	-4.85	40.62
+Quintanilla de Onsoña	-4.66	42.47
+Valbona	-0.81	40.23
+Villaturde	-4.67	42.38
+Berlangas de Roa	-3.87	41.69
+Enériz	-1.73	42.67
+Monasterio de Rodilla	-3.47	42.46
+Otero de Bodas	-6.15	41.94
+Peral de Arlanza	-4.08	42.08
+Perilla de Castro	-5.88	41.73
+Respenda de la Peña	-4.69	42.77
+Valdenebro de los Valles	-4.97	41.86
+Villafeliche	-1.51	41.20
+Gallifa	2.11	41.69
+Ojacastro	-3.00	42.35
+Palomar de Arroyos	-0.75	40.78
+Villamayor de los Montes	-3.77	42.11
+Villasarracino	-4.50	42.41
+Alameda del Valle	-3.84	40.92
+Cordovín	-2.81	42.39
+Pedrosa del Rey	-5.20	41.56
+Puebla de Yeltes	-6.18	40.63
+Salares	-4.02	36.85
+Salmerón	-2.49	40.55
+Serradilla del Llano	-6.36	40.50
+Villar de la Encina	-2.52	39.64
+Castellfort	-0.19	40.50
+Fresneda de Cuéllar	-4.45	41.32
+Pedrosillo de Alba	-5.40	40.82
+Tamajón	-3.25	41.00
+Villamol	-5.05	42.43
+Biel	-0.94	42.39
+Fortanete	-0.52	40.51
+Olmeda del Rey	-2.08	39.80
+Sotillo de las Palomas	-4.83	40.10
+Aranda de Moncayo	-1.79	41.58
+Pesoz	-6.87	43.25
+Torralba de los Sisones	-1.46	40.89
+Vertavillo	-4.33	41.83
+Alcázar del Rey	-2.81	40.06
+Busto de Bureba	-3.27	42.66
+Cobos de Cerrato	-4.00	42.03
+Itero de la Vega	-4.26	42.29
+Jambrina	-5.66	41.39
+Santa Cruz de Grío	-1.43	41.37
+Albillos	-3.79	42.28
+Albornos	-4.88	40.84
+Aldea de San Miguel	-4.62	41.46
+Barillas	-1.63	41.97
+Castiello de Jaca	-0.55	42.63
+Erustes	-4.50	39.96
+Madrigalejo del Monte	-3.73	42.12
+Noviercas	-2.03	41.71
+Olóriz	-1.61	42.64
+San Martín de Rubiales	-3.99	41.64
+San Miguel del Pino	-4.91	41.51
+Villardefrades	-5.26	41.72
+Villarluengo	-0.53	40.65
+Villarmayor	-5.97	41.02
+Moradillo de Roa	-3.79	41.55
+Navahondilla	-4.50	40.33
+Pozuelo de Tábara	-5.89	41.79
+Urueña	-5.20	41.73
+Valdesamario	-5.95	42.72
+Villavaquerín	-4.46	41.66
+Cristóbal	-5.89	40.47
+Olmos de Esgueva	-4.52	41.69
+Rupià	3.02	42.02
+Uña de Quintana	-6.14	42.09
+Casas de Don Antonio	-6.29	39.24
+Casasbuenas	-4.13	39.76
+Pontós	2.92	42.19
+Villalcázar de Sirga	-4.54	42.32
+Espinosa de Cerrato	-3.95	41.97
+Narros del Castillo	-5.06	40.86
+Valverde-Enrique	-5.30	42.30
+Izagre	-5.26	42.22
+Malva	-5.49	41.65
+Navaridas	-2.63	42.55
+Soto de Cerrato	-4.43	41.95
+Tenebrón	-6.35	40.62
+Torresmenudas	-5.78	41.10
+Valdehúncar	-5.52	39.84
+Alcudia de Veo	-0.35	39.92
+Carataunas	-3.41	36.92
+Mesas de Ibor	-5.55	39.76
+Pedrosa del Príncipe	-4.20	42.25
+San Agustín del Pozo	-5.59	41.89
+Santa Cecília de Voltregà	2.23	42.00
+Tapioles	-5.50	41.86
+Bercianos del Real Camino	-5.14	42.39
+Fuentelcésped	-3.64	41.59
+Gaibiel	-0.48	39.93
+Lazagurría	-2.24	42.49
+Valdecañas de Tajo	-5.62	39.76
+La Frontera	-2.22	40.40
+Mura	1.98	41.70
+Nuño Gómez	-4.62	40.11
+Peñalver	-2.89	40.58
+Prádanos de Ojeda	-4.35	42.68
+Sargentes de la Lora	-3.87	42.77
+Valdunquillo	-5.31	42.04
+Alconada	-5.36	40.91
+Brime de Sog	-6.05	42.06
+Villaseco de los Gamitos	-6.11	41.04
+Villaverde de Guareña	-5.52	41.06
+Bahabón	-4.28	41.48
+Goñi	-1.90	42.85
+Martiherrero	-4.78	40.67
+Orpí	1.58	41.52
+Yanguas de Eresma	-4.24	41.07
+Atapuerca	-3.51	42.38
+Belmontejo	-2.34	39.82
+Ludiente	-0.37	40.08
+Medrano	-2.55	42.38
+San Cristóbal de Cuéllar	-4.40	41.41
+Anento	-1.33	41.07
+Camporredondo	-4.51	41.47
+Cerezo de Abajo	-3.59	41.22
+Escorihuela	-0.97	40.54
+Espejón	-3.26	41.83
+Husillos	-4.53	42.09
+Bufali	-0.52	38.87
+Campillo de Ranas	-3.31	41.09
+Sotragero	-3.71	42.41
+Arija	-3.94	42.99
+Candilichera	-2.30	41.70
+Fresno de la Polvorosa	-5.77	42.08
+Gabaldón	-1.93	39.62
+Navascués	-1.12	42.72
+Novales	-0.29	42.03
+Torre Val de San Pedro	-3.87	41.08
+Arbancón	-3.12	40.96
+Cañaveruelas	-2.64	40.40
+Cerezo	-6.23	40.24
+Estada	0.23	42.07
+Lagrán	-2.58	42.63
+Nava de Sotrobal	-5.29	40.89
+Puertomingalvo	-0.46	40.26
+Pujalt	1.42	41.72
+Tormantos	-3.07	42.49
+Villarreal de Huerva	-1.29	41.19
+Villatoya	-1.30	39.33
+Villavendimio	-5.34	41.58
+Villavieja del Lozoya	-3.67	41.00
+Autillo de Campos	-4.83	42.09
+Báscones de Ojeda	-4.53	42.67
+Casas de Miravete	-5.74	39.73
+Colldejou	0.89	41.10
+Horcajo de Montemayor	-5.89	40.42
+Muñoveros	-3.95	41.17
+Málaga del Fresno	-3.24	40.79
+Quintanas de Gormaz	-2.98	41.51
+Rugat	-0.36	38.88
+Salduero	-2.80	41.89
+Santa Cruz de Pinares	-4.58	40.54
+Zucaina	-0.42	40.12
+Zaorejas	-2.20	40.76
+Azara	-0.03	42.07
+Benisuera	-0.48	38.91
+Bogajo	-6.53	40.91
+Castillejo de Iniesta	-1.77	39.53
+Manzanal del Barco	-5.95	41.64
+Mara	-1.52	41.29
+Segura de Toro	-5.95	40.22
+Braojos	-3.64	41.04
+Júzcar	-5.17	36.62
+Palacios del Arzobispo	-5.89	41.17
+Pelarrodríguez	-6.21	40.89
+Riodeva	-1.15	40.12
+Torrevelilla	-0.11	40.90
+Ultramort	3.03	42.04
+Capilla	-5.08	38.82
+Casas de Reina	-5.97	38.20
+Huélaga	-6.62	40.06
+Juviles	-3.23	36.95
+Litago	-1.75	41.81
+Pinet	-0.34	38.98
+San Cebrián de Mazote	-5.15	41.68
+Agón	-1.45	41.86
+Cabezas de Alambre	-4.84	40.94
+Cubel	-1.64	41.10
+Guadramiro	-6.49	41.02
+Herreros de Suso	-5.04	40.80
+Préjano	-2.18	42.19
+Santa María de las Hoyas	-3.14	41.77
+Valdescorriel	-5.51	42.02
+Zúñiga	-2.30	42.69
+Amavida	-5.07	40.57
+Bermellar	-6.67	41.00
+Garralda	-1.29	42.95
+Santibáñez de Valcorba	-4.45	41.57
+Terriente	-1.50	40.30
+Vallanca	-1.33	40.07
+Zamayón	-5.83	41.15
+Alcocer de Planes	-0.40	38.80
+Aldeacipreste	-5.90	40.38
+Aldeanueva del Codonal	-4.54	41.08
+Gotarrendura	-4.74	40.83
+Monsagro	-6.27	40.50
+Piñel de Abajo	-4.15	41.67
+Reina	-5.95	38.18
+Valsalabroso	-6.50	41.11
+Alcubilla de Avellaneda	-3.30	41.73
+Arandilla	-3.43	41.74
+Castillo de Garcimuñoz	-2.38	39.66
+Castrillo de la Valduerna	-6.13	42.32
+Dehesa de Montejo	-4.51	42.82
+Velascálvaro	-4.97	41.23
+Alarcón	-2.08	39.55
+Arañuel	-0.48	40.07
+Condemios de Arriba	-3.13	41.22
+Gajates	-5.37	40.78
+Gemuño	-4.78	40.59
+Martínez	-5.35	40.63
+Valdepeñas de la Sierra	-3.38	40.91
+Villarroya de los Pinares	-0.67	40.53
+Arellano	-2.05	42.61
+Beniardá	-0.22	38.68
+Campillo de Aranda	-3.73	41.61
+Cerezo de Arriba	-3.56	41.24
+Cárdenas	-2.77	42.37
+Formiche Alto	-0.89	40.32
+Juzbado	-5.86	41.08
+Martín Muñoz de la Dehesa	-4.69	41.07
+Molinos de Duero	-2.79	41.89
+Olmedillo de Roa	-3.93	41.78
+Peralejos de Abajo	-6.36	41.00
+Salvador de Zapardiel	-4.87	41.12
+Villar de Gallimazo	-5.29	40.95
+Visiedo	-1.10	40.69
+Almajano	-2.34	41.85
+Cubillas de los Oteros	-5.51	42.37
+Espadañedo	-6.39	42.12
+Pajares de Adaja	-4.64	40.92
+Aldearrodrigo	-5.81	41.11
+Berzosa del Lozoya	-3.52	40.97
+Durón	-2.73	40.63
+Herrín de Campos	-4.95	42.12
+Larraul	-2.10	43.19
+Peñacaballera	-5.86	40.34
+San Cebrián de Mudá	-4.39	42.89
+Santa Cruz de la Salceda	-3.59	41.60
+Tejado	-2.27	41.59
+Torralba de Ribota	-1.68	41.42
+Alconaba	-2.38	41.72
+Alcubilla de Nogales	-5.92	42.13
+Barracas	-0.68	40.02
+Cantiveros	-4.95	40.95
+Estubeny	-0.62	39.02
+Lledó	0.28	40.95
+Montejo de la Vega de la Serrezuela	-3.65	41.55
+Peraltilla	-0.02	42.05
+Santa Inés	-3.70	42.04
+Vilopriu	3.00	42.10
+Algodre	-5.60	41.57
+Golpejas	-5.91	41.00
+Hacinas	-3.29	41.99
+Millanes	-5.58	39.85
+Valdorros	-3.71	42.17
+Villalba de los Llanos	-5.98	40.80
+Abia de las Torres	-4.42	42.42
+Alocén	-2.75	40.57
+Quintana del Pidio	-3.75	41.76
+Torralba	-2.29	40.30
+Agallas	-6.44	40.45
+Benafigos	-0.21	40.28
+Revillarruz	-3.65	42.23
+Villamartín de Don Sancho	-5.06	42.57
+Bañón	-1.19	40.84
+Hormilleja	-2.73	42.46
+Loscos	-1.04	41.08
+Revenga de Campos	-4.48	42.28
+Serra de Daró	3.07	42.03
+Villarta-Quintana	-3.05	42.43
+Gascones	-3.64	41.02
+Llimiana	0.92	42.07
+Manzanal de los Infantes	-6.38	42.05
+Martín Miguel	-4.27	40.95
+Matillas	-2.84	40.94
+Niharra	-4.84	40.59
+Orrios	-0.99	40.59
+Valdezate	-3.93	41.60
+Beleña	-5.63	40.75
+Benagéber	-1.10	39.72
+Langa del Castillo	-1.40	41.21
+Malpartida de Corneja	-5.35	40.52
+Montorio	-3.78	42.58
+Pinedas	-5.96	40.44
+Riba de Saelices	-2.30	40.91
+Ribas de Campos	-4.52	42.15
+Santurdejo	-2.95	42.38
+Adrados	-4.11	41.37
+Basardilla	-4.03	41.03
+Herrera de Valdecañas	-4.20	42.05
+Montalbanejo	-2.50	39.73
+Rabós	3.03	42.38
+Rubena	-3.57	42.39
+Tejadillos	-1.63	40.13
+Torrent	3.13	41.95
+Alcudia de Monteagud	-2.27	37.24
+Fuendetodos	-0.96	41.34
+Garde	-0.93	42.79
+Morentin	-2.01	42.61
+Ráfales	0.02	40.84
+Sotobañado y Priorato	-4.44	42.59
+Trasobares	-1.64	41.64
+Villaquirán de los Infantes	-4.01	42.23
+Villar del Río	-2.35	42.08
+Casla	-3.66	41.17
+Cuevas de Provanco	-3.96	41.54
+Dios le Guarde	-6.32	40.64
+Mollet de Peralada	3.00	42.36
+San Miguel de Serrezuela	-5.29	40.67
+Soto en Cameros	-2.43	42.29
+Villalba de Rioja	-2.89	42.61
+Villán de Tordesillas	-4.92	41.59
+Castroponce	-5.18	42.13
+Cernadilla	-6.42	42.02
+Cisla	-5.01	40.97
+Fuentes de Año	-4.90	41.02
+Gusendos de los Oteros	-5.43	42.38
+Humada	-4.08	42.67
+Millena	-0.36	38.73
+Población de Campos	-4.45	42.27
+Poveda de la Sierra	-2.03	40.64
+Saelices de Mayorga	-5.21	42.21
+San Millán de los Caballeros	-5.56	42.29
+Sinlabajos	-4.83	41.08
+Torrecilla del Rebollar	-1.07	40.91
+Valderrodrigo	-6.51	41.07
+Alconchel de la Estrella	-2.57	39.72
+Cabañas de Sayago	-5.78	41.33
+Castellonet de la Conquesta	-0.27	38.92
+Frumales	-4.19	41.38
+Morales de Campos	-5.17	41.86
+Tartanedo	-1.92	40.99
+Villafranca de la Sierra	-5.23	40.50
+Villamoratiel de las Matas	-5.30	42.40
+Atea	-1.56	41.16
+Huerta de Arriba	-3.08	42.12
+Migueláñez	-4.36	41.12
+Peque	-6.27	42.07
+Torres del Río	-2.27	42.55
+Atajate	-5.25	36.64
+Barrachina	-1.14	40.90
+Cihuri	-2.92	42.56
+Cuevas Labradas	-1.05	40.45
+Frías de Albarracín	-1.61	40.34
+Lapoblación	-2.46	42.60
+Pescueza	-6.65	39.92
+San Llorente	-4.07	41.69
+Sigüés	-1.01	42.63
+Uterga	-1.76	42.71
+Vilamaniscle	3.07	42.38
+Adahuesca	-0.01	42.15
+Balones	-0.34	38.74
+Campillo de Aragón	-1.84	41.13
+Irañeta	-1.95	42.92
+Mantinos	-4.84	42.75
+Zafra de Záncara	-2.56	39.89
+Antillón	-0.16	42.04
+Rebolledo de la Torre	-4.23	42.69
+San Esteban del Molar	-5.55	41.94
+San Juan del Monte	-3.52	41.68
+Santa Gadea del Cid	-3.06	42.72
+Tubilla del Lago	-3.59	41.80
+Valdemoro-Sierra	-1.77	40.10
+Alcoroches	-1.75	40.63
+Almócita	-2.79	37.00
+Boniches	-1.62	39.98
+Peralejos de las Truchas	-1.91	40.59
+Pinarejos	-4.29	41.26
+San Pablo de la Moraleja	-4.78	41.16
+Seira	0.43	42.48
+Vilanova de Prades	0.96	41.35
+Villanueva de Campeán	-5.77	41.35
+Aldeanueva de Santa Cruz	-5.42	40.38
+Barbadillo del Mercado	-3.36	42.04
+Camarena de la Sierra	-1.03	40.15
+Fuentelahiguera de Albatages	-3.30	40.78
+Melgar de Abajo	-5.14	42.24
+Piedratajada	-0.80	42.12
+Torre del Compte	0.11	40.94
+Torrella	-0.57	38.98
+Torrescárcela	-4.32	41.48
+Valpalmas	-0.85	42.16
+Beizama	-2.20	43.13
+Blancas	-1.48	40.81
+Fuentenebro	-3.75	41.53
+Fuentesoto	-3.92	41.46
+Millana	-2.57	40.51
+Quintanavides	-3.42	42.48
+Vidrà	2.31	42.12
+Villanueva del Campillo	-5.18	40.58
+Yebra de Basa	-0.28	42.49
+Ahigal de los Aceiteros	-6.75	40.87
+Labuerda	0.14	42.45
+Mainar	-1.30	41.19
+Maraña	-5.18	43.05
+Matute	-2.80	42.30
+Orendain	-2.11	43.08
+Villanueva del Aceral	-4.85	41.04
+Albeta	-1.50	41.83
+Constanzana	-4.88	40.94
+Cotillas	-2.51	38.43
+Fonzaleche	-3.01	42.58
+Fuentelespino de Moya	-1.47	39.92
+Laguna de Cameros	-2.54	42.17
+Vellisca	-2.81	40.13
+Amusquillo	-4.30	41.75
+Pinilla del Valle	-3.82	40.92
+Villares de Yeltes	-6.41	40.87
+Adiós	-1.74	42.69
+Arama	-2.17	43.06
+Bonilla de la Sierra	-5.26	40.53
+Cozuelos de Fuentidueña	-4.10	41.39
+Gallegos del Pan	-5.58	41.60
+Medinilla	-5.62	40.44
+Vallesa de la Guareña	-5.33	41.14
+Villanueva de las Peras	-5.98	41.93
+Albendea	-2.42	40.49
+Arguisuelas	-1.82	39.83
+Boadilla del Camino	-4.35	42.26
+Espronceda	-2.31	42.60
+Gargüera	-5.93	40.06
+Huerta de la Obispalía	-2.48	39.99
+Madroñal	-6.06	40.46
+Monteagudo de las Salinas	-1.90	39.80
+Salas Bajas	0.08	42.10
+Santa Cruz de la Serós	-0.68	42.52
+Vega de Valdetronco	-5.11	41.59
+Villaverde del Monte	-3.81	42.16
+la Morera de Montsant	0.84	41.27
+Ejeme	-5.54	40.77
+Entrala	-5.76	41.43
+Fuente de Santa Cruz	-4.64	41.21
+Casas Altas	-1.27	40.03
+Castro de Filabres	-2.44	37.18
+Coruña del Conde	-3.39	41.77
+Fuentidueña	-3.98	41.44
+Gistaín	0.33	42.59
+Pinarnegrillo	-4.21	41.19
+Quintanaortuño	-3.68	42.45
+Romangordo	-5.70	39.74
+Santa María de Sando	-6.13	40.98
+Segart	-0.37	39.68
+Tordesilos	-1.59	40.67
+Villardiegua de la Ribera	-6.18	41.54
+Armiñón	-2.87	42.72
+Buenavista	-5.61	40.77
+Castrillo de Duero	-4.02	41.57
+Cerecinos del Carrizal	-5.65	41.68
+Collazos de Boedo	-4.48	42.62
+Paracuellos	-1.78	39.72
+Valtiendas	-3.92	41.48
+Zapardiel de la Cañada	-5.34	40.61
+Becedillas	-5.33	40.54
+Castrillo de Cabrera	-6.54	42.34
+Chalamera	0.16	41.67
+Chodes	-1.48	41.49
+Nieva de Cameros	-2.67	42.22
+Piedras Albas	-6.93	39.78
+Valgañón	-3.07	42.32
+Arquillinos	-5.66	41.71
+Capdesaso	-0.18	41.84
+Gallipienzo	-1.41	42.52
+Mahamud	-3.94	42.12
+Mohernando	-3.17	40.80
+Montón	-1.52	41.21
+Navacepedilla de Corneja	-5.18	40.49
+Puebla de Arenoso	-0.58	40.10
+Siurana	2.99	42.21
+Agüero	-0.79	42.36
+Alcalá de la Vega	-1.52	40.03
+Eslava	-1.46	42.56
+Herguijuela de Ciudad Rodrigo	-6.52	40.46
+Laguna de Contreras	-4.03	41.50
+Mutiloa	-2.27	43.02
+Riumors	3.04	42.23
+Rábanos	-3.27	42.32
+San Román de Cameros	-2.47	42.23
+Villaferrueña	-5.86	42.10
+Castillejo de Mesleón	-3.60	41.28
+Castrillo de Onielo	-4.30	41.86
+Cubo de Benavente	-6.16	42.12
+Gallegos de Hornija	-5.10	41.61
+Iglesias	-3.99	42.30
+Quintanilla de la Mata	-3.77	41.99
+Sacecorbo	-2.42	40.83
+Saelices el Chico	-6.63	40.67
+Saldeana	-6.64	41.02
+Tavertet	2.42	42.00
+Abanto	-1.70	41.14
+Alcalá de Moncayo	-1.70	41.79
+Barcial de la Loma	-5.28	41.95
+Buenamadre	-6.25	40.86
+Camañas	-1.14	40.64
+Collado Hermoso	-3.92	41.04
+Hinojosa de Jarque	-0.79	40.69
+Pozo de Almoguera	-3.03	40.34
+Villalbarba	-5.21	41.60
+Allepuz	-0.72	40.49
+Azlor	-0.05	42.09
+Barbadillo de Herreros	-3.18	42.15
+Campazas	-5.49	42.14
+Gaztelu	-2.02	43.12
+Monterrubio de la Sierra	-5.69	40.76
+Bergasa	-2.13	42.25
+Botija	-6.07	39.34
+Bugedo	-3.02	42.65
+Enciso	-2.27	42.15
+Gascueña	-2.52	40.30
+Puebla de Albortón	-0.86	41.39
+Robledillo de Gata	-6.47	40.32
+Vega de Villalobos	-5.46	41.97
+Nava de Francia	-6.12	40.54
+Prados Redondos	-1.79	40.79
+Revilla del Campo	-3.54	42.21
+Santa Cecilia del Alcor	-4.66	41.93
+Setiles	-1.62	40.73
+Umbrías	-5.58	40.32
+Valdelinares	-0.61	40.39
+Valdenebro	-2.96	41.57
+Castillejo de Robledo	-3.50	41.56
+Gallocanta	-1.51	41.00
+Hontanar	-4.50	39.61
+Justel	-6.30	42.15
+Labajos	-4.52	40.84
+Olula de Castro	-2.47	37.17
+San Miguel de Aguayo	-4.03	43.05
+San Pelayo de Guareña	-5.86	41.12
+Brime de Urz	-5.87	42.04
+Castrillo de la Guareña	-5.33	41.23
+Libros	-1.23	40.16
+Sacañet	-0.72	39.87
+Vegalatrave	-6.11	41.70
+Hueva	-2.96	40.46
+Manchones	-1.47	41.15
+Pajares de la Laguna	-5.51	41.09
+Pina de Montalgrao	-0.65	40.02
+Rabé de las Calzadas	-3.83	42.34
+Villodrigo	-4.10	42.14
+Olmedilla de Alarcón	-2.10	39.62
+Peromingo	-5.77	40.46
+Puerto Castilla	-5.62	40.29
+Urones de Castroponce	-5.28	42.10
+Vallecillo	-5.21	42.36
+Villafuerte	-4.32	41.73
+Villar de los Navarros	-1.04	41.16
+Blesa	-0.89	41.05
+Rabanera del Pinar	-3.20	41.89
+Santervás de Campos	-5.10	42.22
+Valle de Tabladillo	-3.84	41.36
+Villamayor de Monjardín	-2.11	42.63
+Aragüés del Puerto	-0.67	42.71
+Castel de Cabra	-0.70	40.80
+Fuentepinilla	-2.76	41.57
+Hiendelaencina	-3.00	41.08
+Lascuarre	0.52	42.20
+Meneses de Campos	-4.92	41.94
+Montalvos	-2.02	39.17
+Navacarros	-5.71	40.40
+Redecilla del Camino	-3.07	42.44
+Unzué	-1.63	42.65
+Villaflor	-4.87	40.76
+Avellanosa de Muñó	-3.83	41.98
+Bordón	-0.32	40.69
+Cantalojas	-3.25	41.23
+Cañas	-2.85	42.39
+Fuentepiñel	-4.04	41.40
+Narros de Saldueña	-4.87	40.87
+Villanueva de Gómez	-4.72	40.88
+Alarba	-1.61	41.20
+Carrascosa de Haro	-2.54	39.60
+Hontoria de la Cantera	-3.64	42.19
+Laroya	-2.33	37.30
+Maderuelo	-3.52	41.49
+Reyero	-5.20	42.95
+Torres de Albarracín	-1.53	40.43
+Villabraz	-5.45	42.25
+Duruelo	-3.65	41.24
+Fompedraza	-4.14	41.54
+Griegos	-1.71	40.43
+Larraona	-2.26	42.78
+Malpartida	-5.23	40.76
+Muñosancho	-5.04	40.92
+Salas de Bureba	-3.47	42.69
+Secastilla	0.27	42.18
+Tabanera de Cerrato	-4.12	42.02
+Ciruelos de Cervera	-3.53	41.91
+Gimileo	-2.82	42.55
+Murero	-1.48	41.16
+Quintanilla de Urz	-5.85	42.03
+San Cristóbal de la Vega	-4.64	41.11
+Santa Eufemia del Arroyo	-5.27	41.90
+Velliza	-4.95	41.58
+Villa del Rey	-6.82	39.66
+Ablanque	-2.23	40.90
+Anguix	-3.93	41.75
+Castellanos de Zapardiel	-4.91	41.08
+Jasa	-0.67	42.69
+Población de Cerrato	-4.43	41.79
+Sanchorreja	-4.91	40.66
+Uña	-1.98	40.22
+Almazul	-2.15	41.57
+Anaya	-4.31	40.99
+Cervillego de la Cruz	-4.95	41.19
+Galve	-0.88	40.66
+Navalilla	-3.93	41.34
+Olmedo de Camaces	-6.62	40.88
+Ventosa	-2.63	42.40
+Villameriel	-4.48	42.53
+Villeguillo	-4.58	41.25
+Bobadilla	-2.76	42.32
+Lagartos	-4.90	42.41
+Malaguilla	-3.25	40.82
+Mironcillo	-4.82	40.55
+Narrillos del Álamo	-5.47	40.57
+Nava del Barco	-5.54	40.29
+Pineda de Gigüela	-2.54	40.09
+Piñel de Arriba	-4.13	41.70
+Tramacastilla	-1.57	40.43
+Vadillo	-3.01	41.79
+Zamarra	-6.45	40.52
+Bustillo del Oro	-5.46	41.67
+Cimballa	-1.77	41.10
+Sagàs	1.97	42.05
+San García de Ingelmos	-5.12	40.77
+Benimassot	-0.28	38.75
+Blascosancho	-4.64	40.88
+Navalperal de Tormes	-5.30	40.35
+Piedrahita de Castro	-5.73	41.68
+Pinilla de los Barruecos	-3.30	41.92
+Sartajada	-4.79	40.21
+Vega de Ruiponce	-5.11	42.19
+Colungo	0.07	42.17
+Cordovilla	-5.41	40.95
+Galve de Sorbe	-3.18	41.22
+Mambrilla de Castrejón	-3.98	41.67
+Santa Eulalia de Gállego	-0.76	42.29
+Todolella	-0.25	40.65
+Campillos-Paravientos	-1.55	39.98
+Cuelgamures	-5.66	41.31
+Fuentes Calientes	-0.97	40.70
+Matet	-0.47	39.93
+Mirambel	-0.34	40.59
+Olocau del Rey	-0.34	40.64
+Orera	-1.48	41.30
+Zorita del Maestrazgo	-0.17	40.73
+Aldeavieja de Tormes	-5.62	40.58
+Casaseca de Campeán	-5.75	41.37
+Cillán	-4.98	40.71
+Hervías	-2.89	42.45
+Lumbreras	-2.62	42.10
+Pelayos	-5.58	40.65
+Prado de la Guzpeña	-5.03	42.78
+Romanones	-2.99	40.57
+Sayatón	-2.85	40.38
+Abizanda	0.20	42.24
+Casas de Guijarro	-2.17	39.35
+Cervera de Buitrago	-3.53	40.92
+Herramélluri	-3.02	42.50
+Lagunaseca	-2.02	40.53
+Malanquilla	-1.87	41.57
+Olvés	-1.65	41.24
+Peñalba de Ávila	-4.75	40.77
+Rebollo	-3.86	41.19
+Santa Eulalia Bajera	-2.19	42.21
+Velilla	-5.00	41.56
+Villalba de Perejil	-1.55	41.33
+Armuña de Tajuña	-3.03	40.53
+Estollo	-2.85	42.33
+Fresnedoso	-5.71	40.44
+Fuentes de Rubielos	-0.62	40.17
+Graja de Campalbo	-1.27	39.90
+Hontangas	-3.80	41.58
+Muduex	-2.96	40.83
+Navares de Enmedio	-3.72	41.38
+Quintanilla del Monte	-5.35	41.87
+San Adrián del Valle	-5.73	42.13
+Sesué	0.47	42.55
+Terradillos de Esgueva	-3.84	41.82
+Ventosa de la Cuesta	-4.83	41.41
+Villaescusa de Roa	-4.02	41.73
+Villamartín de Campos	-4.66	42.02
+Villaveza de Valverde	-5.85	41.95
+Yanguas	-2.34	42.10
+Alborge	-0.36	41.33
+Bocigas	-4.68	41.23
+Donjimeno	-4.85	40.96
+Fuente Encalada	-6.00	42.11
+Margalef	0.75	41.28
+Roda de Eresma	-4.18	41.03
+Saldaña de Burgos	-3.70	42.26
+Ventosa del Río Almar	-5.35	40.93
+Alsodux	-2.59	37.00
+Cayuela	-3.82	42.27
+Cerezal de Peñahorcada	-6.65	41.13
+Coscurita	-2.48	41.43
+Huérmeces	-3.77	42.52
+Manjarrés	-2.68	42.39
+Masegoso	-2.32	38.72
+Navamorales	-5.48	40.48
+Pertusa	-0.13	42.00
+Plenas	-0.96	41.11
+Salce	-6.22	41.27
+Villarmentero de Esgueva	-4.55	41.69
+Arcos de las Salinas	-1.03	39.98
+Benifallim	-0.40	38.66
+Cabra de Mora	-0.81	40.32
+Fuertescusa	-2.18	40.48
+Hortigüela	-3.43	42.07
+Muñico	-5.03	40.71
+Pineda de la Sierra	-3.30	42.22
+Samper del Salz	-0.83	41.23
+Vega de Santa María	-4.64	40.84
+Zael	-3.83	42.11
+Zafrilla	-1.62	40.20
+Argavieso	-0.28	42.05
+Huélamo	-1.81	40.28
+Legarda	-1.77	42.71
+Lobras	-3.21	36.93
+Pancrudo	-1.03	40.76
+Peñalén	-2.07	40.67
+San Pedro del Valle	-5.86	41.03
+Villanueva de San Mancio	-5.01	41.93
+Alconchel de Ariza	-2.12	41.20
+Añe	-4.29	41.04
+Campillo de Deleitosa	-5.57	39.70
+Castelflorite	-0.02	41.80
+Coca de Alba	-5.37	40.88
+Grijalba	-4.12	42.43
+Lagata	-0.80	41.24
+Ledanca	-2.84	40.87
+Lituénigo	-1.76	41.84
+Munilla	-2.30	42.19
+Pardilla	-3.71	41.55
+Pedrosillo el Ralo	-5.55	41.06
+Tribaldos	-2.90	39.97
+Urueñas	-3.77	41.36
+Valverdejo	-2.02	39.62
+Villanueva de Argaño	-3.93	42.38
+Benafarces	-5.29	41.62
+Cabañas de Polendos	-4.11	41.07
+Cabezabellosa de la Calzada	-5.49	41.04
+Calahorra de Boedo	-4.38	42.57
+Cuevas de Almudén	-0.83	40.71
+Desojo	-2.27	42.59
+Hérmedes de Cerrato	-4.17	41.82
+Legaria	-2.17	42.65
+Torres de Alcanadre	-0.11	41.97
+Valdeande	-3.53	41.83
+Zapardiel de la Ribera	-5.33	40.36
+Aldealafuente	-2.33	41.67
+Belascoáin	-1.83	42.76
+Berninches	-2.80	40.57
+Cabizuela	-4.80	40.90
+Cinco Olivas	-0.37	41.34
+Encina de San Silvestre	-6.09	41.01
+Marazoleja	-4.34	40.96
+Mozota	-1.07	41.48
+Robledillo de Mohernando	-3.23	40.85
+San Torcuato	-2.89	42.48
+Torre del Burgo	-3.08	40.79
+Velamazán	-2.70	41.45
+Alarilla	-3.10	40.85
+Honrubia de la Cuesta	-3.70	41.51
+Muñomer del Peco	-4.88	40.86
+Renieblas	-2.37	41.82
+Rillo	-1.00	40.72
+Sajazarra	-2.96	42.59
+Saldías	-1.78	43.09
+San Juan de la Encinilla	-4.84	40.83
+Santa Coloma	-2.66	42.37
+Torregalindo	-3.75	41.58
+Villar del Pozo	-3.96	38.85
+Argelita	-0.35	40.05
+Bahabón de Esgueva	-3.73	41.86
+Beires	-2.79	37.01
+Berrocal de Salvatierra	-5.69	40.63
+Cabezas del Pozo	-4.95	41.00
+Canredondo	-2.49	40.81
+Chillarón del Rey	-2.69	40.60
+Ibieca	-0.21	42.16
+Quintanilla de Trigueros	-4.66	41.85
+Solanillos del Extremo	-2.70	40.75
+Valverde de Campos	-5.04	41.84
+Villalbilla de Gumiel	-3.63	41.81
+Villardondiego	-5.38	41.58
+Albero Alto	-0.34	42.05
+Cubo de Bureba	-3.21	42.64
+Garaballa	-1.37	39.82
+Gutierre-Muñoz	-4.64	40.98
+Henche	-2.71	40.71
+Hornillos de Cerrato	-4.27	41.99
+Mazuecos de Valdeginate	-4.84	42.17
+Monleón	-5.84	40.58
+Moriscos	-5.58	41.01
+San Agustín	-0.69	40.06
+Vadillo de la Sierra	-5.13	40.61
+Yélamos de Arriba	-2.84	40.64
+Alesón	-2.69	42.41
+Berrocalejo	-5.35	39.82
+Mezquita de Jarque	-0.87	40.72
+Negrilla de Palencia	-5.59	41.09
+Pedroso de Acim	-6.41	39.83
+Pitarque	-0.59	40.65
+Reíllo	-1.87	39.90
+Salobral	-4.81	40.61
+Sotosalbos	-3.94	41.04
+Susinos del Páramo	-3.93	42.47
+Alfántega	0.15	41.83
+Barbuñales	-0.09	42.03
+Castigaleu	0.58	42.20
+Fuente el Olmo de Fuentidueña	-4.00	41.38
+Herguijuela del Campo	-5.86	40.63
+Santa Cecilia	-3.80	42.05
+Valtorres	-1.74	41.30
+Villahán	-4.13	42.05
+Viñuelas	-3.34	40.79
+Aldeanueva de Guadalajara	-3.04	40.68
+Almadrones	-2.77	40.90
+Bercial	-4.44	40.91
+Corrales de Duero	-4.05	41.67
+Fuentelsaz	-1.83	41.07
+Languilla	-3.42	41.45
+Mancera de Arriba	-5.15	40.79
+Masegosa	-2.03	40.55
+Matalebreras	-2.05	41.84
+Milmarcos	-1.88	41.09
+Pedraza de Campos	-4.74	41.98
+Puentedura	-3.58	42.04
+Quintanapalla	-3.53	42.41
+Talamanca	1.98	41.74
+Tramaced	-0.30	41.97
+Villaciervos	-2.63	41.76
+Aldeanueva de la Sierra	-6.10	40.62
+Atalaya del Cañavate	-2.25	39.52
+Barca	-2.62	41.45
+Barchín del Hoyo	-2.07	39.67
+Bisimbre	-1.44	41.86
+Cirueña	-2.90	42.41
+Cordovilla la Real	-4.26	42.08
+Layana	-1.24	42.30
+Moneva	-0.84	41.13
+Prádena del Rincón	-3.54	41.04
+Susqueda	2.52	41.98
+Tramacastiel	-1.24	40.19
+Casa de Uceda	-3.37	40.84
+Chía	0.47	42.52
+Fulleda	1.02	41.46
+Golosalvo	-1.63	39.23
+Moronta	-6.43	40.98
+Recuerda	-2.99	41.47
+Romanos	-1.28	41.13
+Santa María de los Caballeros	-5.45	40.39
+Vallclara	0.98	41.38
+Villalgordo del Marquesado	-2.51	39.68
+Villar de Samaniego	-6.43	41.12
+Aguilar de Codés	-2.39	42.61
+Almudaina	-0.35	38.76
+Carrascosa	-2.16	40.59
+Fresneda de la Sierra Tirón	-3.14	42.32
+Fuentemolinos	-3.85	41.60
+Loscorrales	-0.64	42.25
+Matilla de los Caños	-4.97	41.55
+Pajarón	-1.78	39.95
+Salillas	-0.22	41.99
+Santa Cruz del Valle Urbión	-3.22	42.31
+Sojuela	-2.55	42.37
+Tejeda y Segoyuela	-6.02	40.63
+Torralba de Aragón	-0.51	41.93
+Torreadrada	-3.84	41.44
+Villaco	-4.27	41.74
+Ituero y Lama	-4.38	40.80
+Olmeda de Cobeta	-2.18	40.86
+Salinas de Oro	-1.89	42.77
+Santa Cruz de Moncayo	-1.76	41.88
+Santo Tomé de Zabarcos	-4.91	40.79
+Valle de Cerrato	-4.36	41.88
+Villegas	-4.02	42.47
+Castillo de Villamalefa	-0.38	40.13
+Cobeta	-2.14	40.87
+Hontoria de Cerrato	-4.44	41.91
+Membrillera	-2.98	40.95
+Nava de Béjar	-5.68	40.48
+Pozuel del Campo	-1.51	40.77
+Urzainqui	-0.95	42.83
+Valderrodilla	-2.81	41.56
+Velilla de Jiloca	-1.60	41.28
+Villalonso	-5.30	41.60
+Zarapicos	-5.85	41.04
+Castelnou	-0.36	41.23
+Cañizar del Olivar	-0.65	40.82
+Crivillén	-0.58	40.88
+Páramo de Boedo	-4.40	42.58
+Sanchón de la Ribera	-6.41	41.09
+Valdearcos de la Vega	-4.05	41.64
+Viniegra de Abajo	-2.89	42.15
+Algora	-2.67	40.96
+Arcos de la Sierra	-2.11	40.35
+Aveinte	-4.84	40.78
+Caballar	-3.96	41.12
+Caltojar	-2.76	41.40
+Fuentelisendo	-3.90	41.62
+Guijo de Ávila	-5.64	40.53
+Membribe de la Sierra	-5.81	40.69
+Monasterio de Vega	-5.18	42.23
+Arancón	-2.28	41.80
+Campillo de Dueñas	-1.69	40.88
+Castejón de Henares	-2.79	40.94
+Gimialcón	-5.12	40.88
+Mediana de Voltoya	-4.56	40.70
+Peracense	-1.47	40.64
+San Martín de Valvení	-4.57	41.75
+San Román de la Cuba	-4.86	42.26
+Tronchón	-0.40	40.62
+Valdehijaderos	-5.85	40.42
+Villanuño de Valdavia	-4.52	42.51
+Villasexmir	-5.06	41.64
+Cortes de Aragón	-0.84	40.97
+Gargallo	-0.58	40.84
+Grajera	-3.61	41.37
+Hoyorredondo	-5.41	40.46
+Huesa del Común	-0.92	41.01
+Oncala	-2.31	41.97
+Paredes de Escalona	-4.43	40.20
+Robledo de Corpes	-2.95	41.12
+Salinas del Manzano	-1.55	40.08
+Salvadiós	-5.10	40.88
+Tolbaños	-4.58	40.75
+Villahermosa del Campo	-1.25	41.11
+Abánades	-2.49	40.89
+Arauzo de Torre	-3.42	41.80
+Bonansa	0.67	42.43
+Cabredo	-2.41	42.63
+Cañada de Calatrava	-4.02	38.85
+Cepeda la Mora	-5.05	40.46
+Fresneña	-3.13	42.41
+Marracos	-0.78	42.09
+Mirabueno	-2.72	40.94
+Muñotello	-5.04	40.54
+Robladillo	-4.91	41.61
+Tajueco	-2.85	41.54
+Tulebras	-1.68	41.98
+Valdelageve	-5.99	40.37
+Badules	-1.25	41.14
+Barbués	-0.42	41.98
+Berrocal de Huebra	-6.00	40.72
+Cedillo de la Torre	-3.61	41.42
+Farrera	1.27	42.50
+Fórnoles	-0.00	40.89
+Gamones	-6.18	41.47
+Luzaga	-2.44	40.97
+Medranda	-2.94	40.98
+Ortigosa de Pestaño	-4.40	41.09
+Villamalur	-0.40	39.97
+Villanueva del Rebollar	-4.74	42.24
+Villovieco	-4.48	42.29
+Aldeaseca de Alba	-5.45	40.82
+Arcediano	-5.56	41.09
+Baliarrain	-2.13	43.07
+Canillas de Esgueva	-4.13	41.75
+Cañizar	-3.06	40.77
+Escamilla	-2.56	40.55
+Garvín	-5.35	39.72
+Itero del Castillo	-4.24	42.29
+Magaña	-2.16	41.90
+Moncalvillo	-3.20	41.95
+Quintanilla del Coco	-3.52	41.98
+Retascón	-1.38	41.14
+Tabera de Abajo	-6.00	40.91
+Valdeavellano	-2.97	40.67
+Villanueva de Cameros	-2.65	42.17
+Villaverde-Mogina	-4.05	42.16
+Alberite de San Juan	-1.47	41.82
+Arruazu	-2.00	42.92
+Foncea	-3.04	42.62
+Fuencemillán	-3.10	40.92
+Laperdiguera	-0.05	41.99
+Miedes de Atienza	-2.96	41.27
+Miraveche	-3.20	42.67
+Orés	-1.00	42.28
+Perales	-4.58	42.19
+Piracés	-0.32	42.00
+Renau	1.31	41.22
+Valluércanes	-3.12	42.57
+Berrueces	-5.10	41.95
+Celada del Camino	-3.93	42.26
+Cueva de Ágreda	-1.89	41.76
+Hurtumpascual	-5.11	40.69
+Micieces de Ojeda	-4.46	42.69
+Muñopepe	-4.82	40.63
+Orbita	-4.65	41.00
+Padilla de Abajo	-4.18	42.41
+Padilla de Arriba	-4.19	42.44
+Robledillo de la Jara	-3.52	40.95
+Solarana	-3.66	41.97
+Valdunciel	-5.67	41.09
+Valmadrid	-0.88	41.44
+Valverde de los Arroyos	-3.23	41.13
+Villacid de Campos	-5.12	42.08
+Villar del Salz	-1.50	40.68
+Camarillas	-0.75	40.61
+Canillas de Abajo	-5.93	40.92
+Castrobol	-5.31	42.14
+Moratilla de los Meleros	-2.94	40.50
+Narboneta	-1.47	39.75
+Peralveche	-2.45	40.61
+Portilla	-2.08	40.29
+Pozalmuro	-2.10	41.77
+Saceda-Trasierra	-2.85	40.16
+Villafrades de Campos	-4.97	42.08
+Abáigar	-2.14	42.65
+Artazu	-1.84	42.69
+Añover de Tormes	-5.92	41.14
+Barbalos	-5.94	40.68
+Benquerencia	-6.08	39.31
+Bárcabo	0.07	42.24
+Capillas	-4.89	42.01
+Ciria	-1.97	41.62
+Gallegos	-3.79	41.08
+Genevilla	-2.39	42.65
+Mudá	-4.39	42.88
+Pozondón	-1.47	40.56
+San Miguel de Corneja	-5.29	40.49
+Torrechiva	-0.40	40.05
+Valles de Palenzuela	-4.08	42.12
+Vidayanes	-5.57	41.91
+Villárdiga	-5.46	41.82
+Alba de Cerrato	-4.36	41.81
+Alpanseque	-2.67	41.27
+Barbadillo del Pez	-3.23	42.12
+Bijuesca	-1.92	41.54
+Clarés de Ribota	-1.84	41.53
+Fresnedilla	-4.62	40.23
+Manzanares de Rioja	-2.90	42.40
+Neila de San Miguel	-5.65	40.42
+Pedrosa del Páramo	-3.97	42.44
+Pedroso	-2.72	42.30
+Puerto Seguro	-6.76	40.83
+Zorita de los Canes	-2.89	40.33
+Alcantud	-2.33	40.55
+Ameyugo	-3.06	42.66
+Argecilla	-2.82	40.88
+Bustares	-3.07	41.13
+Carpio de Azaba	-6.65	40.60
+Centenera	-3.05	40.65
+Ciruelas	-3.09	40.75
+Contreras	-3.41	42.02
+Cosa	-1.14	40.83
+Doñinos de Ledesma	-6.03	41.01
+Hontecillas	-2.18	39.70
+Torrehermosa	-2.13	41.24
+Cereceda de la Sierra	-6.09	40.57
+Espinosa de Cervera	-3.47	41.90
+Facheca	-0.27	38.74
+Higuera	-5.67	39.73
+Montenegro de Cameros	-2.75	42.09
+Muriel de la Fuente	-2.86	41.72
+Singra	-1.31	40.66
+Torre de Esgueva	-4.20	41.77
+Torre los Negros	-1.10	40.85
+Ucero	-3.05	41.72
+Bustillo de Chaves	-5.09	42.13
+Campolara	-3.43	42.12
+Cascante del Río	-1.11	40.20
+Caspueñas	-2.98	40.69
+Castejón de Alarba	-1.64	41.18
+Corral de Ayllón	-3.46	41.39
+Elexalde	-2.93	43.15
+Fuentes de Ayódar	-0.42	40.03
+Garcirrey	-6.13	40.90
+Guirguillano	-1.88	42.72
+Pajaroncillo	-1.73	39.95
+Santa María del Val	-2.04	40.50
+Torre de Arcas	-0.07	40.75
+Valdemeca	-1.74	40.22
+Valdemora	-5.43	42.20
+Vita	-5.01	40.81
+Arévalo de la Sierra	-2.40	41.95
+Etayo	-2.15	42.62
+Frandovínez	-3.84	42.31
+Masegoso de Tajuña	-2.70	40.83
+Mesegar de Corneja	-5.30	40.50
+Tamariz de Campos	-5.02	41.98
+Vallés	-0.56	38.99
+Villadoz	-1.29	41.16
+Abezames	-5.43	41.63
+Beamud	-1.83	40.19
+Castejón de las Armas	-1.81	41.31
+Chamartín	-4.96	40.70
+Hornos de Moncalvillo	-2.59	42.39
+Huérguina	-1.60	40.03
+Jarque de la Val	-0.80	40.70
+Rozalén del Monte	-2.81	39.99
+Vierlas	-1.68	41.93
+Villar de Fallaves	-5.34	41.93
+Villasayas	-2.61	41.35
+Aldeonte	-3.68	41.35
+Baños de Rioja	-2.95	42.51
+Benillup	-0.38	38.75
+Ciadoncha	-3.93	42.16
+Curiel de Duero	-4.10	41.64
+Donhierro	-4.70	41.12
+Muñogrande	-4.92	40.82
+Santa María de Valverde	-5.94	41.93
+Santo Domingo de las Posadas	-4.63	40.81
+Sarratella	0.03	40.31
+Torlengua	-2.16	41.45
+Valfermoso de Tajuña	-2.95	40.62
+Ababuj	-0.81	40.55
+Barcience	-4.23	39.98
+Bordalba	-2.07	41.42
+Ledigos	-4.86	42.35
+Nebreda	-3.63	41.97
+Nigüella	-1.52	41.54
+Sales de Llierca	2.65	42.23
+San Pedro Palmiches	-2.41	40.43
+Torrecilla del Monte	-3.69	42.09
+Tórtoles	-5.26	40.56
+Bubierca	-1.85	41.31
+Castejón de Tornos	-1.43	41.00
+Gallegos de Sobrinos	-5.11	40.72
+Higueras	-0.50	39.98
+Monforte de la Sierra	-6.06	40.48
+Ródenas	-1.52	40.64
+Toga	-0.37	40.05
+Villalobar de Rioja	-2.96	42.49
+Villamayor de Treviño	-4.12	42.46
+Villasila de Valdavia	-4.56	42.53
+Canales de la Sierra	-3.02	42.14
+Puebla de Pedraza	-3.91	41.21
+Valdefinjas	-5.45	41.45
+Albero Bajo	-0.38	42.02
+Bellprat	1.43	41.52
+Ibrillos	-3.08	42.45
+San Mamés de Campos	-4.57	42.36
+San Martín de Boniches	-1.57	39.90
+Valdearenas	-2.99	40.81
+Cazurra	-5.70	41.42
+Cucalón	-1.21	41.09
+Encinillas	-4.16	41.02
+Lastras del Pozo	-4.35	40.88
+Nolay	-2.35	41.53
+Riberos de la Cueza	-4.73	42.28
+Sediles	-1.53	41.35
+Tormellas	-5.51	40.30
+Valdecasa	-5.01	40.66
+Anquela del Ducado	-2.13	40.97
+Brazacorta	-3.37	41.72
+Brincones	-6.35	41.11
+Cachorrilla	-6.67	39.92
+Fuentestrún	-2.08	41.87
+Jirueque	-2.90	40.96
+Monterrubio	-4.35	40.85
+Peralejos	-1.03	40.48
+Población de Arroyo	-4.87	42.34
+Alobras	-1.39	40.18
+Argañín	-6.21	41.44
+Castilfalé	-5.42	42.22
+Corbalán	-0.99	40.40
+Mochales	-2.02	41.10
+Quintanilla del Molar	-5.45	41.99
+Valfarta	-0.13	41.56
+Bercimuel	-3.57	41.40
+Castil de Vela	-4.96	41.98
+Fresneda de Altarejos	-2.31	39.93
+Ruesca	-1.48	41.28
+Torrijas	-0.95	40.02
+Villacarralón	-5.04	42.19
+Villagalijo	-3.19	42.35
+Villagómez la Nueva	-5.14	42.16
+Adradas	-2.47	41.35
+Alaminos	-2.73	40.86
+Cabreros del Monte	-5.27	41.85
+Payo de Ojeda	-4.48	42.72
+Pesquera	-4.08	43.08
+Sardón de los Frailes	-6.27	41.21
+Torralba de los Frailes	-1.66	41.04
+Valdeolmillos	-4.40	42.04
+Vallibona	0.05	40.60
+Villaconancio	-4.22	41.87
+Villalcón	-4.86	42.29
+Vivel del Río Martín	-0.94	40.87
+Ajamil	-2.49	42.17
+Fresno de la Fuente	-3.64	41.39
+Orísoain	-1.60	42.60
+Puertas	-6.29	41.10
+San Millán de Lara	-3.35	42.14
+Val de San Martín	-1.45	41.06
+Villamuriel de Campos	-5.21	41.95
+Alcohujate	-2.61	40.42
+Alforque	-0.39	41.33
+Aranarache	-2.23	42.78
+Fuentesecas	-5.47	41.63
+Nepas	-2.40	41.53
+Osornillo	-4.29	42.37
+Santibáñez de Ecla	-4.37	42.71
+Triollo	-4.68	42.92
+Villaprovedo	-4.40	42.52
+Villarroya del Campo	-1.32	41.14
+Herbés	-0.00	40.72
+Jabaloyas	-1.41	40.24
+Junciana	-5.56	40.41
+Llano de Bureba	-3.46	42.62
+Molezuelas de la Carballeda	-6.19	42.08
+Navatejares	-5.53	40.34
+Paredes	-2.85	40.07
+Piqueras del Castillo	-2.07	39.72
+Quintanaélez	-3.30	42.67
+Rojas	-3.44	42.58
+Villavellid	-5.28	41.69
+Viñegra de Moraña	-4.92	40.85
+Yélamos de Abajo	-2.86	40.63
+Aldealengua de Santa María	-3.47	41.46
+Belbimbre	-4.01	42.17
+Berberana	-3.06	42.92
+Bujalaro	-2.88	40.94
+Casafranca	-5.76	40.59
+Cihuela	-2.00	41.41
+Fuentes de Magaña	-2.18	41.94
+Granera	2.06	41.73
+Gúdar	-0.72	40.44
+Luzón	-2.28	41.03
+Pinilla de Jadraque	-2.94	41.02
+Poveda	-5.08	40.57
+Ruanes	-6.01	39.33
+Tobía	-2.81	42.30
+Villanueva de Jiloca	-1.39	41.08
+Villavelayo	-2.99	42.13
+Bustillo del Páramo de Carrión	-4.74	42.36
+Carrícola	-0.47	38.84
+Castromembibre	-5.30	41.67
+Llano de Olmedo	-4.61	41.27
+Nafría de Ucero	-3.09	41.72
+Olmos de Peñafiel	-4.04	41.57
+Pizarral	-5.65	40.61
+Redecilla del Campo	-3.12	42.47
+San Andrés del Congosto	-3.02	41.00
+Valdemorillo de la Sierra	-1.78	40.03
+Armañanzas	-2.28	42.56
+Bezas	-1.33	40.33
+Cabrejas del Campo	-2.27	41.68
+Calmarza	-1.91	41.16
+Lidón	-1.11	40.72
+Pozuelo de la Orden	-5.26	41.82
+Riaguas de San Bartolomé	-3.49	41.43
+Torremormojón	-4.78	41.96
+Valdelcubo	-2.68	41.23
+Villa de Ves	-1.23	39.20
+Villaverde de Rioja	-2.81	42.32
+Aguilar del Alfambra	-0.80	40.59
+Aldeasoña	-4.06	41.47
+Beuda	2.71	42.24
+Revilla de Collazos	-4.50	42.63
+Villaseca de Uceda	-3.35	40.82
+Villazopeque	-4.02	42.20
+Alcubilla de las Peñas	-2.53	41.25
+Arauzo de Salce	-3.41	41.82
+Campillos-Sierra	-1.70	40.10
+Cubillas de Cerrato	-4.47	41.80
+Miño de San Esteban	-3.35	41.54
+Monforte de Moyuela	-1.01	41.06
+Moratinos	-4.93	42.36
+Ochánduri	-3.00	42.53
+Rucandio	-3.54	42.75
+Sienes	-2.65	41.20
+Sigeres	-4.93	40.80
+Tabanera la Luenga	-4.24	41.10
+Ventrosa	-2.85	42.16
+Villarejo de Montalbán	-4.57	39.77
+Yésero	-0.25	42.62
+Barrios de Colina	-3.46	42.40
+Embid de Ariza	-1.97	41.38
+Hoz de Jaca	-0.31	42.69
+Lerga	-1.50	42.57
+Mazuela	-3.92	42.21
+Oquillas	-3.71	41.83
+Polentinos	-4.53	42.94
+Santed	-1.51	41.03
+Taroda	-2.43	41.35
+Torrubia de Soria	-2.09	41.63
+Borau	-0.59	42.66
+Cubillo del Campo	-3.61	42.17
+Escopete	-3.00	40.41
+Ferreruela de Huerva	-1.23	41.06
+Laguna del Marquesado	-1.67	40.18
+Majaelrayo	-3.30	41.11
+Monreal del Llano	-2.76	39.57
+San Bartolomé de Corneja	-5.39	40.49
+San Millán de Yécora	-3.10	42.55
+Villalaco	-4.26	42.16
+Adobes	-1.68	40.68
+Bueña	-1.27	40.71
+Calomarde	-1.57	40.37
+Fresneda de la Sierra	-2.14	40.39
+Mantiel	-2.66	40.62
+Navaescurial	-5.28	40.47
+Rillo de Gallo	-1.94	40.87
+Viana de Duero	-2.46	41.53
+Algar de Mesa	-1.96	41.13
+Bocos de Duero	-4.07	41.62
+Brabos	-4.94	40.78
+Brieva de Cameros	-2.79	42.16
+Fuentebureba	-3.24	42.63
+Hontanas	-4.05	42.31
+Jatiel	-0.38	41.22
+Palazuelos de la Sierra	-3.46	42.21
+Riocavado de la Sierra	-3.20	42.15
+Santibáñez del Val	-3.48	41.97
+Villacidaler	-4.98	42.22
+Villar de Corneja	-5.43	40.47
+Aguilar de Bureba	-3.33	42.59
+Aladrén	-1.16	41.25
+Hurones	-3.62	42.41
+Navares de Ayuso	-3.71	41.37
+Oco	-2.16	42.64
+Ramiro	-4.79	41.23
+Villaeles de Valdavia	-4.58	42.57
+Ciriza	-1.83	42.79
+Escobar de Campos	-4.97	42.31
+Hornillos del Camino	-3.93	42.34
+Navalmoralejo	-5.14	39.74
+Obón	-0.72	40.90
+Saelices de la Sal	-2.32	40.91
+Santa María del Invierno	-3.44	42.44
+Saúca	-2.53	41.03
+Talamantes	-1.68	41.73
+Torralbilla	-1.34	41.21
+Vallejera de Riofrío	-5.72	40.41
+Valleruela de Sepúlveda	-3.77	41.19
+Villoruebo	-3.44	42.17
+Bayubas de Arriba	-2.89	41.56
+Castro de Fuentidueña	-3.86	41.42
+Donvidas	-4.81	41.09
+Encinas	-3.67	41.38
+Galbárruli	-2.96	42.62
+Guaza de Campos	-4.91	42.13
+Leza de Río Leza	-2.41	42.33
+Monsalupe	-4.78	40.77
+Monteagudo del Castillo	-0.82	40.46
+Aria	-1.27	42.95
+Berdejo	-1.94	41.56
+Cilleruelo de Arriba	-3.66	41.90
+Javier	-1.21	42.59
+Mambrillas de Lara	-3.46	42.09
+Martinamor	-5.60	40.81
+Miralrío	-2.94	40.89
+Puebla de San Miguel	-1.13	40.05
+Pálmaces de Jadraque	-2.91	41.06
+Villaldemiro	-3.99	42.25
+Villanueva de Viver	-0.65	40.05
+Campisábalos	-3.13	41.27
+Cañada de Benatanduz	-0.54	40.58
+Chumillas	-2.03	39.77
+Mengamuñoz	-5.00	40.50
+Molinillo	-5.94	40.47
+Muriel Viejo	-2.92	41.78
+Salvatierra de Tormes	-5.60	40.59
+Sotodosos	-2.39	40.92
+Brieva	-4.05	41.03
+Cabolafuente	-2.04	41.21
+Calcena	-1.72	41.66
+Huertahernando	-2.29	40.82
+La Bouza	-6.80	40.84
+Lobera de Onsella	-1.02	42.48
+Mazarete	-2.16	41.00
+Valbuena de Pisuerga	-4.24	42.15
+Adalia	-5.12	41.65
+Ausejo de la Sierra	-2.37	41.89
+Ayuela	-4.66	42.63
+Castildelgado	-3.08	42.44
+Fontioso	-3.74	41.94
+Narrillos del Rebollar	-4.97	40.66
+Rada de Haro	-2.62	39.57
+Renera	-3.01	40.49
+Santo Domingo de Pirón	-3.99	41.04
+Trasmoz	-1.72	41.83
+Valleruela de Pedraza	-3.81	41.18
+Valsalobre	-2.09	40.62
+Villaescusa la Sombría	-3.42	42.42
+Benitagla	-2.24	37.23
+Cabezón de la Sierra	-3.24	41.93
+Castellanos de Castro	-4.03	42.33
+Cebrecos	-3.60	41.98
+Cendejas de la Torre	-2.85	40.98
+Gajanejos	-2.89	40.84
+Rubiales	-1.27	40.28
+Selas	-2.10	40.95
+Tosantos	-3.24	42.41
+Valdeprados	-4.26	40.82
+Valverde de Valdelacasa	-5.78	40.48
+Marzales	-5.13	41.59
+Moraleja de Matacabras	-4.96	41.11
+Navalmoral de Béjar	-5.78	40.42
+Piqueras	-1.72	40.66
+Pradillo	-2.64	42.18
+Reinoso de Cerrato	-4.38	41.98
+Santa Cruz de Yanguas	-2.45	42.06
+Taravilla	-1.97	40.70
+Undués de Lerda	-1.17	42.57
+Valdegrudas	-3.01	40.71
+Villatuelda	-3.88	41.81
+Alcaine	-0.71	40.95
+Berzosilla	-4.04	42.78
+Buciegas	-2.46	40.34
+Collado del Mirón	-5.35	40.55
+Mamolar	-3.36	41.93
+Manquillos	-4.57	42.21
+Marañón	-2.44	42.63
+Marcilla de Campos	-4.40	42.32
+Pelayos del Arroyo	-3.94	41.05
+Pleitas	-1.20	41.71
+Pobladura de Valderaduey	-5.54	41.70
+Pozos de Hinojo	-6.41	40.91
+Puras	-4.65	41.18
+Torralba del Pinar	-0.43	39.98
+Bascuñana	-3.08	42.43
+Famorca	-0.25	38.73
+Irueste	-2.89	40.61
+Piedramillera	-2.20	42.63
+Prádanos de Bureba	-3.35	42.50
+Retuerta	-3.51	42.03
+San Vicente del Valle	-3.16	42.34
+Sant Ferriol	2.67	42.20
+Villamuera de la Cueza	-4.69	42.26
+Viloria de Rioja	-3.10	42.43
+Zuñeda	-3.23	42.61
+Altable	-3.08	42.60
+Arguis	-0.44	42.31
+Armallones	-2.30	40.74
+Calatañazor	-2.82	41.70
+Iglesiarrubia	-3.85	41.97
+Matilla la Seca	-5.50	41.58
+Mirafuentes	-2.28	42.62
+Peralejos de Arriba	-6.33	41.00
+Purujosa	-1.77	41.68
+Valderrábano	-4.66	42.61
+Vallarta de Bureba	-3.20	42.59
+Arbeteta	-2.40	40.67
+Baides	-2.78	41.01
+Bárcena de Campos	-4.50	42.48
+Cubilla	-2.94	41.75
+Cubillo	-3.91	41.12
+Embid	-1.71	40.97
+Grisel	-1.73	41.87
+Liceras	-3.24	41.38
+Muro de Aguas	-2.11	42.13
+Nogal de las Huertas	-4.64	42.39
+Pradales	-3.71	41.46
+Romanillos de Atienza	-2.90	41.27
+Tordellego	-1.67	40.72
+Arahuetes	-3.86	41.14
+Espadilla	-0.35	40.03
+Ojos-Albos	-4.52	40.71
+Padrones de Bureba	-3.53	42.71
+San Lorenzo de Tormes	-5.49	40.37
+Tolocirio	-4.65	41.13
+Alconada de Maderuelo	-3.49	41.45
+Blacos	-2.86	41.68
+Huelves	-2.88	40.04
+Lechón	-1.28	41.09
+Longás	-0.93	42.48
+Marazuela	-4.37	40.98
+Matarrubia	-3.29	40.86
+Membibre de la Hoz	-4.10	41.45
+Monterde de Albarracín	-1.49	40.50
+Mota de Altarejos	-2.31	39.88
+Navadijos	-5.08	40.43
+Nazar	-2.28	42.64
+Orbara	-1.24	42.97
+Pavías	-0.48	39.97
+Yelo	-2.52	41.22
+Borjabad	-2.37	41.55
+Castraz	-6.33	40.71
+Cerratón de Juarros	-3.37	42.42
+Cobos de Fuentidueña	-3.93	41.38
+Cuevas de San Clemente	-3.57	42.13
+Fuentecantos	-2.43	41.85
+Oronz	-1.10	42.87
+Oseja	-1.70	41.60
+Sisamón	-2.00	41.17
+Torremocha del Pinar	-2.04	40.89
+Urriés	-1.13	42.52
+Villageriz	-5.96	42.12
+Villanueva de Teba	-3.16	42.65
+Villaseca de Henares	-2.80	40.96
+Villaverde de Montejo	-3.65	41.52
+Buitrago	-2.41	41.85
+Garganta del Villar	-5.10	40.45
+Godojos	-1.86	41.27
+Olejua	-2.14	42.62
+Puebla de Beleña	-3.22	40.89
+Rueda de la Sierra	-1.85	40.92
+Canales	-4.90	41.00
+Cigudosa	-2.05	41.93
+Fuentecambrón	-3.33	41.51
+Fuentelviejo	-2.98	40.53
+Gascueña de Bornova	-3.02	41.14
+Iruelos	-6.33	41.14
+Lagueruela	-1.19	41.04
+Lomas	-4.55	42.27
+Megina	-1.87	40.64
+Navardún	-1.15	42.51
+Tirapu	-1.70	42.66
+Torre de Peñafiel	-4.09	41.54
+Villaquirán de la Puebla	-4.10	42.28
+Villar del Ala	-2.57	41.92
+Vizcaínos	-3.27	42.10
+Alcocero de Mola	-3.36	42.47
+Barceo	-6.45	41.06
+Cascajares de Bureba	-3.24	42.68
+Manjabálago	-5.08	40.66
+Puebla de San Medel	-5.74	40.51
+Rubielos de la Cérida	-1.21	40.77
+Santa Marta del Cerro	-3.69	41.22
+Torrecilla sobre Alesanco	-2.83	42.41
+Zorraquín	-3.04	42.33
+Cabezón de Valderaduey	-5.16	42.17
+Castilforte	-2.43	40.56
+Castroserracín	-3.80	41.39
+Esplegares	-2.37	40.86
+Establés	-2.02	41.01
+Huérmeces del Cerro	-2.80	41.05
+Jaramillo de la Fuente	-3.31	42.11
+Narros	-2.29	41.85
+San Adrián de Juarros	-3.48	42.27
+San Bartolomé de Béjar	-5.66	40.41
+Semillas	-3.12	41.06
+Utande	-2.93	40.85
+Villores	-0.20	40.67
+Cardeñosa de Volpejera	-4.70	42.23
+Isuerre	-1.05	42.49
+Morenilla	-1.71	40.79
+Pozanco	-4.67	40.80
+Salinillas de Bureba	-3.39	42.55
+Torrecuadradilla	-2.53	40.85
+Villalán de Campos	-5.24	42.01
+Villanueva del Rebollar de la Sierra	-1.01	40.89
+Villares de Jadraque	-3.03	41.10
+Villarmuerto	-6.36	41.06
+Arconada	-4.50	42.33
+Arraya de Oca	-3.40	42.41
+Berrocalejo de Aragona	-4.59	40.69
+Cañada Vellida	-0.91	40.71
+Cueva del Hierro	-2.04	40.58
+Fuentelsaz de Soria	-2.42	41.87
+Gejuelo del Barro	-6.12	41.08
+Hoyos de Miguel Muñoz	-5.07	40.39
+Ribota	-3.43	41.36
+Tierzo	-1.93	40.75
+Villabaruz de Campos	-5.00	42.01
+Villar del Infantado	-2.48	40.46
+Almochuel	-0.55	41.28
+Cubla	-1.08	40.21
+Moscardón	-1.54	40.33
+Plou	-0.85	40.99
+Rollamienta	-2.53	41.93
+Sanchón de la Sagrada	-6.03	40.74
+Santa Cruz de Boedo	-4.37	42.53
+Valdeconcha	-2.88	40.46
+Valdehorna	-1.42	41.07
+Zarzuela de Jadraque	-3.04	41.07
+Congostrina	-2.99	41.04
+Corporales	-3.00	42.43
+Domingo García	-4.38	41.12
+Leache	-1.41	42.61
+Prádena de Atienza	-3.01	41.17
+San Pascual	-4.76	40.88
+Senés de Alcubierre	-0.49	41.91
+Tabanera de Valdavia	-4.69	42.65
+Valdecuenca	-1.41	40.30
+Villanueva de Argecilla	-2.91	40.90
+Aldealseñor	-2.32	41.88
+Alentisque	-2.33	41.42
+Beratón	-1.81	41.72
+Contamina	-1.92	41.31
+Espadaña	-6.28	41.06
+Hombrados	-1.69	40.80
+Navaquesera	-4.91	40.43
+Nombrevilla	-1.36	41.11
+Quintanilla del Olmo	-5.41	41.91
+Retiendas	-3.27	40.97
+Valdemierque	-5.58	40.82
+Berzosa de Bureba	-3.27	42.63
+Castroserna de Abajo	-3.73	41.21
+Encío	-3.09	42.67
+Fuenferrada	-1.01	40.87
+Jalón de Cameros	-2.49	42.22
+Manzanillo	-4.19	41.59
+Monasterio de la Sierra	-3.19	42.05
+Pastores	-6.51	40.52
+San Andrés del Rey	-2.82	40.64
+Seno	-0.34	40.81
+Valderrebollo	-2.73	40.81
+Carazo	-3.35	41.97
+Carcedo de Bureba	-3.50	42.58
+Cerbón	-2.17	41.93
+Cilleruelo de San Mamés	-3.57	41.43
+Mianos	-0.95	42.59
+Navas de Bureba	-3.33	42.68
+Pozo de Urama	-4.89	42.25
+Villalba de la Loma	-5.19	42.17
+Villanueva de la Condesa	-5.10	42.15
+Viniegra de Arriba	-2.83	42.10
+Castillejo-Sierra	-2.14	40.37
+Fresno de Rodilla	-3.49	42.42
+Valhermoso de la Fuente	-2.02	39.57
+Vozmediano	-1.86	41.84
+Adrada de Pirón	-4.05	41.05
+Azuelo	-2.35	42.61
+Buberos	-2.19	41.65
+Cañamaque	-2.24	41.44
+Fontihoyuelo	-5.06	42.16
+Gatón de Campos	-4.98	42.05
+Grisaleña	-3.26	42.59
+Narros del Puerto	-4.99	40.54
+Olmeda de la Cuesta	-2.48	40.31
+Rublacedo de Abajo	-3.50	42.55
+Tamarón	-3.99	42.27
+Valhermoso	-1.96	40.79
+Ahigal de Villarino	-6.38	41.16
+Arroyo de las Fraguas	-3.13	41.10
+Bagüés	-0.95	42.55
+Bliecos	-2.27	41.53
+Dehesa de Romanos	-4.44	42.64
+Fuente la Reina	-0.60	40.07
+Olea de Boedo	-4.45	42.61
+Paredes de Sigüenza	-2.73	41.24
+Pazuengos	-2.93	42.32
+Pinilla de los Moros	-3.33	42.07
+Reznos	-2.03	41.59
+Sequera de Fresno	-3.55	41.37
+Torrelapaja	-1.95	41.58
+Viana de Jadraque	-2.77	41.03
+Arevalillo de Cega	-3.89	41.16
+Avellaneda	-5.39	40.39
+Barcones	-2.82	41.29
+Bañuelos de Bureba	-3.28	42.50
+Berceruelo	-5.03	41.58
+Castellar de la Muela	-1.76	40.82
+Luesma	-1.15	41.17
+Montarrón	-3.11	40.91
+Tejada	-3.54	41.95
+Tiurana	1.26	41.98
+Tobar	-3.94	42.48
+Tormón	-1.35	40.20
+Villarejo	-2.89	42.37
+Almenara de Adaja	-4.68	41.21
+Carrias	-3.28	42.48
+Cirujales del Río	-2.33	41.87
+Hinojosa del Campo	-2.10	41.74
+San Pelayo	-5.03	41.68
+Velilla de los Ajos	-2.26	41.49
+Arrancacepas	-2.36	40.30
+Bea	-1.15	41.04
+Cincovillas	-2.82	41.21
+Cogollor	-2.74	40.85
+Maicas	-0.89	40.97
+Olmillos de Muñó	-3.94	42.20
+Requena de Campos	-4.34	42.31
+Robres del Castillo	-2.29	42.28
+Taragudo	-3.08	40.82
+Torrubia	-1.90	40.97
+Torrubia del Castillo	-2.31	39.66
+Villamiel de la Sierra	-3.42	42.19
+Villaseca de Arciel	-2.16	41.62
+Alique	-2.64	40.59
+Amayuelas de Arriba	-4.49	42.21
+Castrojimeno	-3.85	41.40
+Fresno de Caracena	-3.09	41.45
+Hoyos del Collado	-5.20	40.36
+Jorcas	-0.75	40.54
+Piérnigas	-3.41	42.59
+Rabanera	-2.49	42.19
+Soliedra	-2.38	41.47
+Sorlada	-2.22	42.62
+Sotillo	-3.64	41.26
+Tortuero	-3.35	40.93
+Abajas	-3.58	42.62
+Albendiego	-3.05	41.23
+Algarra	-1.43	40.00
+Cantabrana	-3.47	42.73
+Pajarejos	-3.59	41.39
+Quintanabureba	-3.37	42.59
+San Cristóbal de Boedo	-4.35	42.54
+Tajahuerce	-2.15	41.74
+Torre de las Arcas	-0.72	40.84
+Arandilla del Arroyo	-2.38	40.51
+Bascuñana de San Pedro	-2.23	40.21
+Escobosa de Almazán	-2.37	41.49
+Haza	-3.82	41.62
+Momblona	-2.35	41.44
+Ocentejo	-2.40	40.77
+Orcajo	-1.49	41.11
+San Esteban de los Patos	-4.62	40.75
+Segura de los Baños	-0.95	40.94
+Somolinos	-3.06	41.25
+Tremedal de Tormes	-6.18	41.07
+Villar del Campo	-2.15	41.79
+Vizmanos	-2.41	42.02
+Casas de Garcimolina	-1.42	40.00
+Cilleros de la Bastida	-6.06	40.58
+Espinosa del Camino	-3.28	42.41
+Pomer	-1.84	41.64
+Frechilla de Almazán	-2.51	41.43
+Moraleja de las Panaderas	-4.83	41.28
+Muro en Cameros	-2.53	42.23
+Saldón	-1.43	40.33
+Sempere	-0.48	38.92
+Villarejo de la Peñuela	-2.41	40.09
+Villodre	-4.24	42.21
+Barriopedro	-2.75	40.79
+Belmonte de Campos	-4.99	41.94
+Cidamón	-2.88	42.50
+Fago	-0.88	42.73
+Herrería	-1.96	40.89
+Vistabella	-1.15	41.22
+Arenzana de Arriba	-2.69	42.39
+Barrio de Muñó	-4.01	42.18
+Carrascosa de Abajo	-3.09	41.42
+Casas de San Galindo	-2.96	40.87
+Cerveruela	-1.22	41.22
+Manciles	-3.94	42.46
+Petilla de Aragón	-1.12	42.45
+Rebollosa de Jadraque	-2.84	41.09
+Rello	-2.75	41.33
+Roturas	-4.12	41.67
+Sordillos	-4.11	42.46
+Torreblacos	-2.88	41.67
+Ujados	-3.00	41.24
+Valmala	-3.25	42.31
+Aldehuela de Liestos	-1.70	41.06
+Aliud	-2.25	41.65
+Bergasillas Bajera	-2.16	42.24
+Carabantes	-2.00	41.55
+Pozuel de Ariza	-2.15	41.35
+Santa Olalla de Bureba	-3.44	42.48
+Tollos	-0.27	38.76
+Baños de Tajo	-1.97	40.72
+Condemios de Abajo	-3.10	41.22
+Galbarros	-3.44	42.53
+Olmedilla de Eliz	-2.42	40.30
+Santa Cruz de Nogueras	-1.09	41.11
+Suellacabras	-2.22	41.85
+Torrecilla de la Torre	-5.05	41.67
+Vindel	-2.38	40.59
+Arenillas	-2.85	41.35
+Cascajares de la Sierra	-3.40	42.06
+Fonfría	-1.08	41.00
+Lanzuela	-1.21	41.10
+Navares de las Cuevas	-3.75	41.41
+Palanques	-0.18	40.72
+Palo	0.24	42.32
+Terroba	-2.44	42.26
+Vileña	-3.32	42.62
+Cabezón de Cameros	-2.52	42.20
+Josa	-0.77	40.96
+Valdarachas	-3.13	40.52
+Valdevacas de Montejo	-3.64	41.52
+Valtajeros	-2.22	41.94
+Almarza de Cameros	-2.60	42.22
+Monasterio	-3.10	40.99
+Terzaga	-1.90	40.70
+Torrelara	-3.52	42.17
+Aldealpozo	-2.20	41.78
+Almohaja	-1.44	40.60
+Alpeñés	-1.07	40.80
+Castil de Peones	-3.38	42.48
+Castilfrío de la Sierra	-2.30	41.92
+Pinilla de Molina	-1.88	40.68
+Valacloche	-1.09	40.19
+Yémeda	-1.72	39.77
+Ledesma de la Cogolla	-2.72	42.32
+Perosillo	-4.14	41.39
+Torrecuadrada de Molina	-1.81	40.75
+Aguasal	-4.65	41.27
+Estriégana	-2.52	41.06
+Rezmondo	-4.24	42.52
+Villanueva de Carazo	-3.32	41.98
+Aguatón	-1.23	40.67
+Alcolea de las Peñas	-2.78	41.21
+Baquerín de Campos	-4.78	42.02
+Cellorigo	-3.00	42.63
+Centenera de Andaluz	-2.72	41.51
+Gallinero de Cameros	-2.62	42.17
+Santiuste	-2.81	41.08
+Valdesotos	-3.33	40.96
+Villamedianilla	-4.15	42.16
+Boada de Campos	-4.88	41.99
+Castillo-Albaráñez	-2.39	40.30
+Torremocha de Jadraque	-2.90	41.02
+Veguillas de la Sierra	-1.40	40.15
+Villanueva de Gormaz	-3.06	41.47
+Anquela del Pedregal	-1.74	40.74
+Castillonuevo	-1.03	42.68
+Copernal	-3.05	40.86
+Negredo	-2.86	41.03
+Pinilla del Campo	-2.08	41.72
+Pinillos	-2.60	42.20
+Reinoso	-3.38	42.51
+Torremontalbo	-2.68	42.50
+Valdeprado	-2.11	41.94
+Villaespasa	-3.40	42.10
+Aldealcorvo	-3.79	41.24
+Bañuelos	-2.91	41.29
+Bádenas	-1.12	41.09
+Castell de Cabres	0.04	40.66
+Herrera de Soria	-3.01	41.76
+Hijes	-3.00	41.25
+Valtablado del Río	-2.40	40.71
+Anadón	-0.98	40.98
+Chequilla	-1.83	40.61
+Gormaz	-3.00	41.49
+Torremochuela	-1.84	40.77
+Navajún	-2.10	41.97
+Villasdardo	-6.16	41.00
+Caracena	-3.09	41.38
+Nogueras	-1.07	41.13
+Portillo de Soria	-2.12	41.64
+Iniéstola	-2.37	40.99
+Villarmentero de Campos	-4.50	42.30
+Balconchán	-1.46	41.09
+Hornillos de Cameros	-2.42	42.21
+Jaramillo Quemado	-3.36	42.09
+Maján	-2.30	41.47
+Torre en Cameros	-2.52	42.24
+Valdelagua del Cerro	-2.12	41.89
+Carrascosa de la Sierra	-2.28	41.90
+Fuembellida	-2.00	40.76
+Zarzosa	-2.34	42.18
+Fombuena	-1.19	41.14
+Allueva	-1.04	40.99
+Tordelrábano	-2.76	41.22
+Castilnuevo	-1.86	40.81
+Estepa de San Juan	-2.33	41.93
+Valdemadera	-2.07	41.98
+Villarroya	-2.07	42.13
+Illán de Vacas	-4.56	39.97
+Salcedillo	-1.00	40.96
+A Guarda	-8.87	41.90
+Abadiño	-2.61	43.15
+Abaltzisketa	-2.11	43.05
+Ablitas	-1.64	41.97
+Acebedo	-5.12	43.04
+Acered	-1.60	41.17
+Aduna	-2.05	43.20
+Agudo	-4.87	38.98
+Aia	-2.15	43.24
+Aigües	-0.35	38.50
+Alamillo	-4.79	38.68
+Alanís	-5.72	38.03
+Albentosa	-0.77	40.10
+Albinyana	1.48	41.25
+Aldehuela del Codonal	-4.54	41.06
+Alegia	-2.10	43.10
+Alkiza	-2.11	43.17
+Almadén	-4.83	38.78
+Almadén de la Plata	-6.08	37.87
+Almoguera	-2.98	40.30
+Alonsotegi	-2.99	43.24
+Alp	1.89	42.37
+Alpens	2.10	42.12
+Altzaga	-2.15	43.06
+Alájar	-6.67	37.87
+Amezketa	-2.09	43.05
+Anchuras	-4.83	39.48
+Andosilla	-1.94	42.38
+Anoeta	-2.07	43.16
+Antzuola	-2.38	43.10
+Arano	-1.90	43.20
+Arantza	-1.72	43.20
+Arbúcies	2.52	41.82
+Arcos	-3.75	42.27
+Areatza	-2.77	43.12
+Areny de Noguera / Arén	0.72	42.26
+Argensola	1.45	41.60
+Aribe	-1.25	42.95
+Arnuero	-3.57	43.48
+Aroche	-6.96	37.94
+Arroyomolinos de León	-6.42	38.02
+Artieda	-0.98	42.59
+Asin	-1.05	42.28
+Atanzón	-3.00	40.67
+Aulesti	-2.57	43.30
+Avinyonet de Puigventós	2.92	42.25
+Avinyonet del Penedès	1.78	41.35
+Avià	1.85	42.07
+Añorbe	-1.71	42.66
+Baells	0.46	41.95
+Bakaiku	-2.10	42.89
+Bakio	-2.81	43.43
+Balanegra	-2.91	36.75
+Ballesteros de Calatrava	-3.94	38.83
+Balmaseda	-3.20	43.20
+Barreiros	-7.23	43.53
+Barro	-8.62	42.56
+Belauntza	-2.05	43.14
+Benatae	-2.65	38.35
+Benimeli	-0.04	38.82
+Beranuy	0.59	42.37
+Berastegi	-1.98	43.12
+Berceo	-2.85	42.34
+Bezares	-2.67	42.37
+Biescas	-0.32	42.63
+Biure	2.90	42.34
+Blancafort	1.16	41.44
+Bolvir	1.88	42.42
+Bonrepòs i Mirambell	-0.37	39.52
+Borredà	1.99	42.14
+Bovera	0.65	41.32
+Brunyola	2.68	41.90
+Bubión	-3.36	36.95
+Bóveda	-7.48	42.62
+Cabanelles	2.82	42.23
+Cabanes	2.98	42.31
+Cabanillas	-1.53	42.03
+Cabezón de Liébana	-4.58	43.13
+Cabra del Camp	1.28	41.40
+Cadalso de los Vidrios	-4.43	40.30
+Cala	-6.32	37.97
+Caldes d'Estrac	2.53	41.57
+Caldes de Malavella	2.82	41.83
+Callosa d'En Sarrià	-0.12	38.65
+Callús	1.78	41.78
+Camaleño	-4.69	43.15
+Camarles	0.66	40.78
+Campo	0.40	42.41
+Campofrío	-6.57	37.77
+Camproviín	-2.72	42.35
+Canillas de Río Tuerto	-2.84	42.40
+Capafonts	1.03	41.30
+Capolat	1.75	42.08
+Carballedo	-7.83	42.52
+Carrascal del Río	-3.90	41.37
+Carrascalejo	-5.22	39.63
+Cascante	-1.68	42.00
+Caseres	0.25	41.03
+Castellar del Riu	1.77	42.12
+Castellfollit de Riubregós	1.43	41.77
+Castellfollit del Boix	1.70	41.67
+Castellnou de Bages	1.84	41.83
+Castellterçol	2.12	41.75
+Castelló de Farfanya	0.73	41.82
+Castrillón	-5.99	43.55
+Castropol	-7.03	43.53
+Castroviejo	-2.66	42.33
+Cazalla de la Sierra	-5.75	37.93
+Cañada	-0.81	38.67
+Cañaveral de León	-6.52	38.02
+Cenicientos	-4.47	40.26
+Cerceda	-8.48	43.18
+Cerezo de Río Tirón	-3.14	42.49
+Chillón	-4.87	38.80
+Collado	-5.72	40.06
+Colomers	2.98	42.08
+Conesa	1.30	41.52
+Cornellà del Terri	2.82	42.08
+Corteconcepción	-6.50	37.90
+Cortegada	-8.17	42.21
+Cortegana	-6.82	37.91
+Cortelazor	-6.62	37.94
+Cortes	-1.42	41.92
+Corçà	3.02	41.98
+Cumbres Mayores	-6.65	38.06
+Curtis	-8.15	43.12
+Cuzcurrita de Río Tirón	-2.96	42.54
+Daroca de Rioja	-2.58	42.37
+Das	1.87	42.36
+Dehesas Viejas	-3.55	37.47
+Domingo Pérez	-3.51	37.50
+Duesaigües	0.93	41.15
+Echarri	-1.83	42.78
+El Castellar	-0.82	40.37
+Elantxobe	-2.64	43.40
+Elduain	-2.00	43.14
+Elgeta	-2.49	43.14
+Encinasola	-6.87	38.13
+Entrambasaguas	-3.68	43.38
+Eratsun	-1.80	43.08
+Errezil	-2.17	43.17
+Errigoiti	-2.72	43.32
+Es Migjorn Gran	4.05	39.95
+Etxalar	-1.64	43.23
+Etxebarria	-2.48	43.25
+Ezkurra	-1.82	43.08
+Flaçà	2.97	42.07
+Fogars de Montclús	2.45	41.73
+Font-Rubí	1.59	41.43
+Fontanilles	3.11	42.01
+Fontcoberta	2.80	42.13
+Forcarei	-8.35	42.59
+Forès	1.23	41.48
+Frades	-8.29	43.05
+Fresno del Río	-4.82	42.68
+Fuencaliente	-4.30	38.41
+Fuenteheridos	-6.66	37.91
+Fuentes de Carbajal	-5.45	42.18
+Gabiria	-2.28	43.05
+Gaintza	-2.13	43.05
+Galaroza	-6.71	37.93
+Garaioa	-1.23	42.93
+Garrigoles	3.03	42.10
+Ger	1.85	42.41
+Gordexola	-3.08	43.18
+Guadalcanal	-5.82	38.10
+Guadalmez	-4.97	38.73
+Guardiola de Berguedà	1.88	42.23
+Guils de Cerdanya	1.88	42.45
+Guntín	-7.69	42.89
+Higuera de la Sierra	-6.45	37.83
+Hinojales	-6.58	38.00
+Horcajo de la Sierra	-3.59	41.07
+Horcajuelo de la Sierra	-3.55	41.06
+Horta de Sant Joan	0.32	40.95
+Huerta	-5.47	40.97
+Ibarra	-2.06	43.13
+Igantzi	-1.70	43.23
+Ikaztegieta	-2.12	43.09
+Irixoa	-8.06	43.28
+Irurtzun	-1.83	42.92
+Isòvol	1.82	42.38
+Itsasondo	-2.16	43.07
+Iurreta	-2.63	43.18
+Ivars d'Urgell	0.99	41.68
+Ivorra	1.40	41.77
+Jabugo	-6.73	37.92
+Jarilla	-6.00	40.17
+Jete	-3.67	36.80
+Juià	2.92	42.02
+Jun	-3.59	37.22
+Juncosa	0.78	41.37
+Kortezubi	-2.65	43.33
+La Carrera	-5.55	40.35
+Lakuntza	-2.02	42.92
+Lalueza	-0.25	41.84
+Lanestosa	-3.44	43.22
+Lantz	-1.62	43.00
+Laxe	-9.01	43.22
+Lazkao	-2.19	43.03
+Legazpi	-2.34	43.05
+Leintz-Gatzaga	-2.57	42.99
+Leitza	-1.92	43.08
+Lekunberri	-1.89	43.00
+Les Franqueses del Vallès	2.30	41.62
+Lesaka	-1.70	43.25
+Liendo	-3.37	43.40
+Linares de la Sierra	-6.62	37.88
+Lizartza	-2.03	43.10
+Liérganes	-3.75	43.35
+Llambilles	2.85	41.92
+Llanera	-5.88	43.43
+Llinars del Vallès	2.40	41.63
+Lliçà de Vall	2.24	41.59
+Llívia	1.98	42.46
+Lobios	-8.09	41.87
+Losacio	-6.04	41.71
+Madremanya	2.97	41.98
+Maials	0.50	41.37
+Markina-Xemein	-2.50	43.27
+Masarac	2.97	42.35
+Massanes	2.65	41.77
+Maçanet de Cabrenys	2.75	42.39
+Maçanet de la Selva	2.73	41.78
+Mañón	-7.73	43.65
+Melide	-8.01	42.91
+Melque de Cercos	-4.47	41.05
+Mendexa	-2.48	43.35
+Meranges	1.79	42.45
+Mieres	2.64	42.12
+Mogarraz	-6.05	40.49
+Mont-ral	1.10	41.28
+Monteagudo	-1.68	41.97
+Montecorto	-5.30	36.82
+Montejo de la Sierra	-3.53	41.06
+Montesquiu	2.22	42.12
+Moriles	-4.61	37.44
+Muntanyola	2.18	41.88
+Muxika	-2.69	43.29
+Nalec	1.12	41.55
+Nava	-5.51	43.36
+Navarredonda de Gredos	-5.13	40.36
+Navarredondilla	-4.82	40.45
+Navarrete	-2.56	42.43
+Nestares	-2.62	42.27
+Noia	-8.89	42.79
+Novés	-4.27	40.05
+Oia	-8.87	42.00
+Oitz	-1.68	43.12
+Olvan	1.90	42.07
+Ordizia	-2.18	43.05
+Orexa	-2.01	43.09
+Ormaiztegi	-2.26	43.04
+Ortigosa	-2.71	42.18
+Orís	2.22	42.06
+Oteiza	-1.95	42.62
+Otxandio	-2.65	43.03
+Paderne	-8.17	43.29
+Palafolls	2.75	41.67
+Palazuelos de Muñó	-3.99	42.20
+Palencia de Negrilla	-5.60	41.09
+Palol de Revardit	2.80	42.07
+Pardos	-1.93	40.95
+Parlavà	3.03	42.02
+Pascualcobo	-5.28	40.66
+Pechina	-2.44	36.92
+Penelles	0.97	41.75
+Peralada	3.01	42.31
+Piñor	-8.00	42.50
+Planoles	2.10	42.32
+Plentzia	-2.95	43.41
+Pol	-7.33	43.15
+Ponte Caldelas	-8.50	42.39
+Pontils	1.39	41.48
+Porqueira	-7.85	42.02
+Porqueres	2.74	42.12
+Porto	-6.90	42.17
+Portomarín	-7.62	42.81
+Prades	0.99	41.31
+Prado	-5.42	41.92
+Prats de Lluçanès	2.03	42.02
+Pravia	-6.11	43.49
+Puebla de Don Fadrique	-2.44	37.96
+Pueblonuevo de Miramontes	-5.38	40.06
+Puig-reig	1.88	41.97
+Punxín	-8.01	42.37
+Pías	-7.00	42.08
+Rayaces	-4.71	41.92
+Requejo	-6.74	42.03
+Riells i Viabrea	2.52	41.78
+Riu de Cerdanya	1.83	42.35
+Riudarenes	2.72	41.82
+Riudecanyes	0.97	41.13
+Rivilla de Barajas	-4.99	40.90
+Roales	-5.77	41.55
+Robregordo	-3.59	41.11
+Rois	-8.71	42.76
+Rozas de Puerto Real	-4.48	40.32
+Saldes	1.73	42.23
+San Felices	-2.03	41.94
+San Isidro	-0.84	38.17
+San José del Valle	-5.80	36.61
+San Julián de Muskiz	-3.10	43.33
+San Martín de Valderaduey	-5.47	41.81
+San Nicolás del Puerto	-5.65	38.00
+San Sadurniño	-8.07	43.53
+San Salvador	-5.09	41.62
+San Tirso de Abres	-7.14	43.41
+San Vicente de Alcántara	-7.14	39.36
+Sancedo	-6.63	42.67
+Sansol	-2.27	42.55
+Sant Andreu Salou	2.83	41.87
+Sant Aniol de Finestres	2.59	42.09
+Sant Boi de Lluçanès	2.15	42.05
+Sant Feliu Sasserra	2.03	41.95
+Sant Feliu de Codines	2.17	41.70
+Sant Feliu de Pallerols	2.51	42.08
+Sant Fruitós de Bages	1.87	41.75
+Sant Gregori	2.73	41.98
+Sant Guim de Freixenet	1.42	41.66
+Sant Hilari Sacalm	2.52	41.88
+Sant Iscle de Vallalta	2.57	41.62
+Sant Jaume dels Domenys	1.57	41.30
+Sant Joan	3.04	39.60
+Sant Joan de Mollet	2.95	42.05
+Sant Jordi Desvalls	2.95	42.07
+Sant Julià de Ramis	2.85	42.03
+Sant Julià de Vilatorta	2.32	41.92
+Sant Llorenç d'Hortons	1.83	41.47
+Sant Llorenç de la Muga	2.79	42.32
+Sant Llorenç des Cardassar	3.28	39.61
+Sant Martí Vell	2.93	42.02
+Sant Martí de Tous	1.52	41.55
+Sant Miquel de Campmajor	2.68	42.13
+Sant Miquel de Fluvià	2.99	42.17
+Sant Mori	2.99	42.16
+Sant Pere Pescador	3.08	42.19
+Sant Pere de Vilamajor	2.38	41.68
+Sant Quirze Safaja	2.15	41.73
+Santa Ana la Real	-6.72	37.86
+Santa Bárbara de Casa	-7.19	37.80
+Santa Coloma de Queralt	1.38	41.53
+Santa Maria del Camí	2.77	39.65
+Santa Olalla del Cala	-6.22	37.90
+Santiago de Alcántara	-7.24	39.61
+Santiso	-8.05	42.87
+Santpedor	1.85	41.78
+Sedella	-4.03	36.86
+Senan	1.09	41.47
+Senterada	0.94	42.33
+Serrato	-4.98	36.89
+Sidamon	0.83	41.63
+Siles	-2.58	38.39
+Sobrado	-6.85	42.52
+Somosierra	-3.58	41.13
+Sondika	-2.92	43.30
+Sopeira	0.75	42.32
+Sora	2.16	42.11
+Sunbilla	-1.67	43.17
+Sunyer	0.59	41.52
+Taberno	-2.08	37.47
+Talayuelas	-1.28	39.85
+Terrades	2.84	42.31
+Tivissa	0.73	41.03
+Tiétar	-5.48	40.03
+Torrebesses	0.60	41.43
+Toses	2.02	42.32
+Trabadelo	-6.88	42.65
+Trabazos	-6.49	41.75
+Trasierra	-6.00	38.18
+Tresviso	-4.67	43.26
+Ubide	-2.69	43.02
+Ullastret	3.07	42.00
+Urretxu	-2.32	43.09
+Urús	1.85	42.35
+Valdelarco	-6.68	37.95
+Valdemanco del Esteras	-4.83	38.94
+Valderrubio	-3.82	37.23
+Vall de Gallinera	-0.24	38.82
+Vallbona de les Monges	1.09	41.53
+Vallcebre	1.82	42.20
+Vallfogona de Riucorb	1.24	41.56
+Vallromanes	2.30	41.53
+Vega del Codorno	-1.91	40.42
+Viana	-2.37	42.52
+Vidreres	2.78	41.78
+Vila-sacra	3.02	42.27
+Vilada	1.93	42.14
+Viladasens	2.93	42.08
+Viladecavalls	1.95	41.55
+Vilalba dels Arcs	0.42	41.12
+Vilamarín	-7.89	42.46
+Vilanova d'Escornalbou	0.93	41.12
+Vilariño de Conso	-7.18	42.17
+Vilarnaz	-7.86	42.40
+Villanova	0.46	42.55
+Villanueva de Mesía	-4.01	37.21
+Villarta de los Montes	-4.79	39.21
+Villaselán	-5.05	42.56
+Vilobí d'Onyar	2.75	41.88
+Vilobí del Penedès	1.65	41.38
+Vimianzo	-9.03	43.11
+Viñas	-6.47	41.77
+Xove	-7.51	43.69
+Zaldibar	-2.53	43.17
+Zaldibia	-2.15	43.04
+Zas	-8.92	43.10
+Zegama	-2.29	42.98
+Zerain	-2.27	43.01
+Zestoa	-2.26	43.24
+Ziordia	-2.23	42.87
+Zizurkil	-2.07	43.20
+Zufre	-6.33	37.83
+el Catllar	1.32	41.17
+el Cogul	0.68	41.47
+el Masroig	0.73	41.13
+el Pla del Penedès	1.72	41.42
+el Poal	0.87	41.68
+el Pont de Bar	1.61	42.37
+l'Ametlla de Mar	0.80	40.90
+la Bisbal del Penedès	1.48	41.28
+la Cellera de Ter	2.62	41.97
+la Fatarella	0.48	41.17
+la Granja d'Escarp	0.37	41.42
+la Jonquera	2.87	42.42
+la Pobla de Massaluca	0.35	41.18
+la Tallada d'Empordà	3.06	42.08
+les Llosses	2.12	42.15

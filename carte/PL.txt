@@ -1,0 +1,2800 @@
+Warszawa	21.01	52.23	Warsaw Varsovie
+Łódź	19.47	51.77
+Kraków	19.94	50.06	Cracovie
+Wrocław	17.03	51.10
+Poznań	16.93	52.41
+Gdańsk	18.65	54.35	Dantzig
+Szczecin	14.55	53.43
+Bydgoszcz	18.01	53.12
+Lublin	22.57	51.25
+Katowice	19.03	50.26
+Białystok	23.16	53.13
+Gdynia	18.53	54.52
+Częstochowa	19.12	50.80
+Sosnowiec	19.10	50.29
+Radom	21.15	51.40
+Mokotów	21.03	52.19
+Toruń	18.60	53.01
+Kielce	20.63	50.87
+Gliwice	18.68	50.30
+Zabrze	18.79	50.32
+Bytom	18.93	50.35
+Praga Południe	21.09	52.24
+Bielsko-Biala	19.05	49.82
+Olsztyn	20.49	53.78
+Rzeszów	22.00	50.04
+Ursynów	21.05	52.15
+Ruda Śląska	18.86	50.26
+Wola	20.99	52.24
+Rybnik	18.54	50.10
+Bielany	20.94	52.29
+Śródmieście	21.02	52.23
+Dąbrowa Górnicza	19.20	50.33
+Tychy	18.97	50.14
+Opole	17.93	50.67
+Elbląg	19.41	54.15
+Płock	19.71	52.55
+Wałbrzych	16.28	50.77
+Gorzów Wielkopolski	15.23	52.74
+Targówek	21.05	52.29
+Włocławek	19.07	52.65
+Zielona Góra	15.51	51.94
+Tarnów	20.99	50.01
+Chorzów	18.97	50.31
+Kalisz	18.09	51.76
+Koszalin	16.17	54.19
+Legnica	16.16	51.21
+Bemowo	20.91	52.25
+Grudziądz	18.75	53.48
+Słupsk	17.03	54.46
+Jaworzno	19.27	50.21
+Jastrzębie Zdrój	18.57	49.96
+Ochota	20.99	52.22
+Praga Północ	21.03	52.25
+Białołeka	20.97	52.32
+Jelenia Góra	15.73	50.90
+Nowy Sącz	20.70	49.62
+Konin	18.25	52.22
+Piotrków Trybunalski	19.70	51.41
+Inowrocław	18.26	52.80
+Lubin	16.20	51.40
+Siedlce	22.29	52.17
+Piła	16.74	53.15
+Mysłowice	19.17	50.21
+Ostrowiec Świętokrzyski	21.39	50.93
+Siemianowice Śląskie	19.03	50.33
+Ostrów Wielkopolski	17.81	51.66
+Stargard	15.05	53.34
+Pabianice	19.35	51.66
+Gniezno	17.58	52.53
+Fordon	18.17	53.15
+Suwałki	22.93	54.11
+Głogów	16.08	51.66
+Chełm	23.47	51.14
+Tomaszów Mazowiecki	20.01	51.53
+Przemyśl	22.77	49.78
+Stalowa Wola	22.05	50.58
+Zamość	23.25	50.72
+Kędzierzyn-Koźle	18.23	50.35
+Łomża	22.06	53.18
+Leszno	16.57	51.84
+Żory	18.70	50.05
+Bełchatów	19.36	51.37
+Wawer	21.18	52.20
+Mielec	21.42	50.29
+Tarnowskie Góry	18.86	50.45
+Świdnica	16.49	50.84
+Tczew	18.78	54.09
+Piekary Śląskie	18.93	50.38
+Racibórz	18.22	50.09
+Będzin	19.13	50.33
+Zgierz	19.41	51.86
+Biała Podlaska	23.12	52.03
+Ełk	22.36	53.83
+Świętochłowice	18.92	50.30
+Pruszków	20.81	52.17
+Ostrołęka	21.58	53.09
+Starachowice	21.07	51.04
+Zawiercie	19.42	50.49
+Żoliborz	20.99	52.27
+Legionowo	20.93	52.40
+Tarnobrzeg	21.68	50.57
+Puławy	21.97	51.42
+Wodzisław Śląski	18.47	50.00
+Skarżysko-Kamienna	20.87	51.11
+Radomsko	19.44	51.07
+Skierniewice	20.16	51.95
+Kutno	19.36	52.23
+Starogard Gdański	18.53	53.96
+Krosno	21.77	49.69
+Dębica	21.41	50.05
+Ursus	20.88	52.20
+Nysa	17.33	50.47
+Wejherowo	18.24	54.61
+Ciechanów	20.62	52.88
+Rumia	18.39	54.57
+Zduńska Wola	18.94	51.60
+Sieradz	18.73	51.60
+Kołobrzeg	15.58	54.18
+Otwock	21.26	52.11
+Żyrardów	20.45	52.05
+Oświęcim	19.21	50.03
+Świnoujście	14.25	53.91
+Bolesławiec	15.57	51.26
+Nowa Sól	15.72	51.80
+Sopot	18.56	54.44
+Jarosław	22.68	50.02
+Świdnik	22.70	51.22
+Chrzanów	19.40	50.14
+Knurów	18.65	50.22
+Sanok	22.21	49.56
+Chojnice	17.56	53.70
+Mikołów	18.90	50.17
+Żary	15.14	51.64
+Malbork	19.03	54.04
+Szczecinek	16.70	53.71
+Sochaczew	20.24	52.23
+Brzeg	17.47	50.86
+Jasło	21.47	49.75
+Olkusz	19.57	50.28
+Kwidzyn	18.93	53.72
+Mińsk Mazowiecki	21.57	52.18
+Oleśnica	17.39	51.21
+Wołomin	21.24	52.34
+Piaseczno	21.02	52.08
+Włochy	20.95	52.18
+Kraśnik	22.23	50.92
+Cieszyn	18.63	49.75
+Lębork	17.75	54.54
+Czechowice-Dziedzice	19.00	49.91
+Police	14.57	53.55
+Czeladź	19.08	50.32
+Dzierżoniów	16.65	50.73
+Nowy Targ	20.03	49.48
+Ostróda	19.96	53.70
+Myszków	19.32	50.58
+Zgorzelec	15.01	51.15
+Iława	19.57	53.60
+Żywiec	19.19	49.69
+Oława	17.29	50.95
+Bielawa	16.62	50.69
+Łuków	22.38	51.93
+Śrem	17.02	52.09
+Giżycko	21.76	54.04
+Łowicz	19.95	52.11
+Augustów	22.98	53.84
+Turek	18.50	52.02
+Mława	20.38	53.11
+Krotoszyn	17.44	51.70
+Bochnia	20.43	49.97
+Swarzędz	17.09	52.41
+Czerwionka-Leszczyny	18.68	50.15
+Września	17.57	52.33
+Gorlice	21.16	49.66
+Gierłoż	21.50	54.08
+Kętrzyn	21.38	54.08
+Kłodzko	16.66	50.43
+Nowy Dwór Mazowiecki	20.72	52.43
+Zakopane	19.95	49.30
+Brodnica	19.40	53.26
+Biłgoraj	22.72	50.54
+Grodzisk Mazowiecki	20.63	52.10
+Wyszków	21.46	52.59
+Bielsk Podlaski	23.19	52.77
+Luboń	16.89	52.35
+Żagań	15.31	51.62
+Szczytno	20.99	53.56
+Kluczbork	18.22	50.97
+Wałcz	16.47	53.28
+Świecie	18.45	53.41
+Jarocin	17.50	51.97
+Bartoszyce	20.81	54.25
+Pszczyna	18.95	49.98
+Sandomierz	21.75	50.68
+Nowa Ruda	16.50	50.58
+Wągrowiec	17.20	52.81
+Wieluń	18.57	51.22
+Białogard	15.99	54.01
+Lubliniec	18.68	50.67
+Kościan	16.65	52.09
+Jawor	16.19	51.05
+Skawina	19.83	49.98
+Pruszcz Gdański	18.64	54.26
+Koło	18.64	52.20
+Ząbki	21.11	52.29
+Kościerzyna	17.98	54.12
+Prudnik	17.57	50.32
+Piastów	20.84	52.18
+Świebodzice	16.32	50.86
+Marki	21.10	52.32
+Zambrów	22.24	52.99
+Lubartów	22.61	51.46
+Grajewo	22.46	53.65
+Ostrów Mazowiecka	21.90	52.80
+Opoczno	20.28	51.38
+Goleniów	14.83	53.56
+Lubań	15.29	51.12
+Płońsk	20.38	52.62
+Hajnówka	23.58	52.74
+Łaziska Górne	18.84	50.15
+Mrągowo	21.31	53.86
+Andrychów	19.34	49.85
+Rembertów	21.16	52.26
+Rydułtowy	18.42	50.06
+Środa Wielkopolska	17.28	52.23
+Świebodzin	15.53	52.25
+Kamienna Góra	16.03	50.78
+Łęczna	22.88	51.30
+Polkowice	16.07	51.50
+Rawicz	16.86	51.61
+Gryfino	14.49	53.25
+Działdowo	20.17	53.24
+Gostyń	17.01	51.88
+Końskie	20.41	51.19
+Ozorków	19.29	51.96
+Chełmno	18.43	53.35
+Aleksandrów Łódzki	19.30	51.82
+Tomaszów Lubelski	23.42	50.45
+Strzelce Opolskie	18.30	50.51
+Wesoła	21.22	52.25
+Pionki	21.45	51.48
+Chodzież	16.92	53.00
+Bieruń	19.09	50.09
+Nakło nad Notecią	17.60	53.14
+Krasnystaw	23.17	50.98
+Kęty	19.22	49.88
+Wadowice	19.49	49.88
+Pisz	21.81	53.63
+Sokółka	23.50	53.41
+Pułtusk	21.08	52.70
+Pyskowice	18.63	50.40
+Gostynin	19.46	52.43
+Sierpc	19.67	52.86
+Trzebinia	19.47	50.16
+Bogatynia	14.96	50.91
+Kozienice	21.55	51.58
+Wieliczka	20.06	49.99
+Międzyrzecz	15.58	52.44
+Hrubieszów	23.89	50.81
+Szamotuły	16.58	52.61
+Łask	19.13	51.59
+Orzesze	18.78	50.16
+Sulejówek	21.27	52.25
+Złotów	17.04	53.36
+Braniewo	19.82	54.38
+Krapkowice	17.97	50.48
+Łańcut	22.23	50.07
+Sokołów Podlaski	22.25	52.41
+Reda	18.35	54.61
+Kostrzyn nad Odrą	14.65	52.59
+Sulechów	15.63	52.08
+Oborniki	16.81	52.65
+Józefów	21.24	52.14
+Libiąż	19.32	50.10
+Dęblin	21.85	51.56
+Rawa Mazowiecka	20.25	51.76
+Myślenice	19.94	49.83
+Kobyłka	21.20	52.34
+Pleszew	17.79	51.90
+Słubice	14.56	52.35
+Zielonka	21.16	52.30
+Radlin	18.48	50.05
+Konstantynów Łódzki	19.33	51.75
+Radzionków	18.90	50.40
+Międzyrzec Podlaski	22.78	51.99
+Busko-Zdrój	20.72	50.47
+Strzegom	16.35	50.96
+Trzcianka	16.46	53.04
+Brzesko	20.61	49.97
+Jędrzejów	20.30	50.64
+Boguszów-Gorce	16.20	50.76
+Bytów	17.49	54.17
+Gryfice	15.20	53.92
+Przasnysz	20.88	53.02
+Nowogard	15.12	53.67
+Gubin	14.73	51.95
+Złotoryja	15.92	51.13
+Rypin	19.41	53.07
+Konstancin-Jeziorna	21.12	52.09
+Lidzbark Warmiński	20.58	54.13
+Łapy	22.88	52.99
+Namysłów	17.72	51.08
+Ząbkowice Śląskie	16.81	50.59
+Lędziny	19.13	50.14
+Ustka	16.86	54.58
+Staszów	21.17	50.56
+Świdwin	15.78	53.77
+Radzyń Podlaski	22.62	51.78
+Olecko	22.51	54.03
+Garwolin	21.61	51.90
+Przeworsk	22.49	50.06
+Milanówek	20.67	52.12
+Choszczno	15.42	53.17
+Ustroń	18.80	49.72
+Nisko	22.14	50.52
+Łęczyca	19.20	52.06
+Siemiatycze	22.86	52.43
+Chełmża	18.60	53.18
+Jelcz Laskowice	17.32	51.02
+Łomianki	20.89	52.33
+Ropczyce	21.61	50.05
+Nowy Tomyśl	16.13	52.32
+Solec Kujawski	18.23	53.08
+Głuchołazy	17.38	50.32
+Głowno	19.72	51.96
+Kartuzy	18.20	54.33
+Cieplice Śląskie Zdrój	15.68	50.87
+Lubsko	14.97	51.78
+Władysławowo	18.40	54.79
+Grójec	20.87	51.86
+Lipno	19.18	52.84
+Kępno	17.99	51.28
+Skoczów	18.79	49.80
+Człuchów	17.36	53.67
+Morąg	19.93	53.92
+Nidzica	20.43	53.36
+Limanowa	20.42	49.71
+Słupca	17.87	52.29
+Wschowa	16.32	51.81
+Ostrzeszów	17.93	51.43
+Darłowo	16.41	54.42
+Barlinek	15.22	52.99
+Chojnów	15.94	51.27
+Wilanów	21.09	52.16
+Pszów	18.39	50.04
+Żnin	17.72	52.85
+Leżajsk	22.42	50.26
+Wąbrzeźno	18.95	53.28
+Grodzisk Wielkopolski	16.37	52.23
+Dębno	14.70	52.74
+Gołdap	22.30	54.31
+Głubczyce	17.83	50.20
+Wolsztyn	16.12	52.12
+Tuchola	17.86	53.59
+Sławno	16.68	54.36
+Zdzieszowice	18.12	50.42
+Koluszki	19.82	51.74
+Złocieniec	16.01	53.53
+Kłobuck	18.94	50.90
+Włodawa	23.55	51.55
+Rabka-Zdrój	19.97	49.61
+Golub-Dobrzyń	19.05	53.11
+Pyrzyce	14.89	53.15
+Szprotawa	15.54	51.57
+Brzeg Dolny	16.71	51.27
+Góra	16.53	51.67
+Lubaczów	23.12	50.16
+Węgrów	22.02	52.40
+Mogilno	17.96	52.66
+Wolin	14.61	53.84
+Strzelin	17.06	50.78
+Mosina	16.85	52.25
+Brwinów	20.72	52.14
+Aleksandrów Kujawski	18.69	52.88
+Brzeziny	19.75	51.80
+Wołów	16.64	51.34
+Krynica-Zdrój	20.96	49.42
+Pasłęk	19.66	54.06
+Trzebnica	17.06	51.31
+Błonie	20.62	52.20
+Krosno Odrzańskie	15.10	52.05
+Milicz	17.27	51.53
+Szydłowiec	20.86	51.23
+Myślibórz	14.87	52.92
+Kozy	19.15	49.85
+Węgorzewo	21.74	54.22
+Kowary	15.84	50.79
+Janów Lubelski	22.41	50.71
+Pińczów	20.53	50.52
+Brzeszcze	19.15	49.98
+Miechów	20.03	50.36
+Czarnków	16.56	52.90
+Nowa Dęba	21.75	50.43
+Wronki	16.38	52.71
+Puck	18.41	54.72
+Wisła	18.86	49.66
+Dąbrowa Tarnowska	20.99	50.17
+Drawsko Pomorskie	15.81	53.53
+Warka	21.19	51.78
+Nowe Miasto Lubawskie	19.60	53.42
+Międzychód	15.90	52.60
+Koronowo	17.94	53.31
+Miastko	16.98	54.00
+Bukowno	19.46	50.26
+Rogoźno	16.99	52.75
+Ciechocinek	18.80	52.88
+Syców	17.72	51.31
+Góra Kalwaria	21.22	51.98
+Włoszczowa	19.97	50.85
+Kolno	21.93	53.41
+Łobez	15.62	53.64
+Mońki	22.80	53.40
+Drezdenko	15.83	52.84
+Dobre Miasto	20.40	53.99
+Kolbuszowa	21.78	50.24
+Bystrzyca Kłodzka	16.64	50.30
+Biskupiec	20.96	53.86
+Trzebiatów	15.26	54.06
+Karczew	21.25	52.08
+Parczew	22.90	51.64
+Olesno	18.42	50.88
+Kudowa-Zdrój	16.24	50.44
+Sulęcin	15.12	52.44
+Poniatowa	22.13	51.18
+Skwierzyna	15.51	52.60
+Wielki Kack	18.49	54.47
+Murowana Goślina	17.01	52.57
+Krzeszowice	19.63	50.14
+Maków Mazowiecki	21.10	52.86
+Strzelce Krajeńskie	15.53	52.88
+Ozimek	18.21	50.68
+Pawłowice	18.72	49.96
+Blachownia	18.96	50.78
+Nadarzyn	20.81	52.09
+Nowy Dwór Gdański	19.12	54.21
+Sucha Beskidzka	19.59	49.74
+Sztum	19.03	53.92
+Kożuchów	15.59	51.75
+Lwówek Śląski	15.59	51.11
+Ryki	21.93	51.63
+Ustrzyki Dolne	22.59	49.43
+Czarna Białostocka	23.28	53.31
+Kruszwica	18.33	52.68
+Wasilków	23.21	53.20
+Orneta	20.13	54.11
+Pieszyce	16.58	50.71
+Czersk	17.98	53.80
+Niepołomice	20.22	50.04
+Ziębice	17.04	50.60
+Wojkowice	19.04	50.37
+Lubawa	19.75	53.50
+Sępólno Krajeńskie	17.53	53.45
+Szubin	17.74	53.01
+Wysokie Mazowieckie	22.52	52.92
+Suchedniów	20.83	51.05
+Janikowo	18.11	52.75
+Wolbrom	19.76	50.38
+Puszczykowo	16.85	52.29
+Chełmek	19.25	50.10
+Kamień Pomorski	14.77	53.97
+Żuromin	19.91	53.07
+Żychlin	19.63	52.24
+Opalenica	16.41	52.31
+Kostrzyn	17.23	52.40
+Stary Sącz	20.63	49.56
+Środa Śląska	16.60	51.16
+Radzymin	21.18	52.42
+Opole Lubelskie	21.97	51.15
+Strzyżów	21.79	49.87
+Poręba	19.34	50.49
+Wieruszów	18.16	51.29
+Połczyn-Zdrój	16.10	53.76
+Pobiedziska	17.29	52.48
+Kalety	18.89	50.56
+Grodków	17.38	50.70
+Wola	19.12	50.02
+Prabuty	19.21	53.76
+Jastrowie	16.82	53.42
+Oborniki Śląskie	16.91	51.30
+Zawadzkie	18.48	50.61
+Pelplin	18.70	53.93
+Ożarów Mazowiecki	20.80	52.21
+Chocianów	15.90	51.42
+Lidzbark	19.83	53.26
+Połaniec	21.28	50.43
+Praszka	18.45	51.05
+Paczków	17.01	50.46
+Imielin	19.19	50.15
+Zwoleń	21.59	51.36
+Gorzyce	21.84	50.67
+Zelów	19.22	51.46
+Osiek	19.26	49.95
+Poddębice	18.96	51.89
+Trzemeszno	17.82	52.56
+Brzozów	22.02	49.70
+Witkowo	17.77	52.44
+Pniewy	16.26	52.51
+Barcin	17.95	52.87
+Olsztynek	20.28	53.58
+Mszana Dolna	20.08	49.67
+Tłuszcz	21.44	52.43
+Nasielsk	20.81	52.59
+Chojna	14.43	52.96
+Białobrzegi	20.95	51.65
+Barczewo	20.69	53.83
+Gniewkowo	18.41	52.89
+Łosice	22.72	52.21
+Kórnik	17.09	52.25
+Zbąszyń	15.93	52.25
+Łazy	19.39	50.43
+Tuszyn	19.53	51.61
+Raszyn	20.92	52.16
+Sędziszów Małopolski	21.70	50.07
+Sierakowice	17.89	54.35
+Żarów	16.49	50.94
+Bolszewo	18.18	54.62
+Luzino	18.11	54.57
+Szklarska Poręba	15.52	50.83
+Polanica-Zdrój	16.51	50.40
+Bełżyce	22.28	51.17
+Skarszewy	18.44	54.07
+Czaplinek	16.23	53.56
+Łodygowice	19.14	49.73
+Sobótka	16.74	50.90
+Sławków	19.39	50.30
+Głuszyca	16.37	50.69
+Rakszawa	22.24	50.16
+Gryfów Śląski	15.42	51.03
+Twardogóra	17.47	51.36
+Niemodlin	17.62	50.64
+Witnica	14.90	52.67
+Opatów	21.43	50.80
+Sędziszów	20.06	50.57
+Rudnik nad Sanem	22.25	50.44
+Gniew	18.82	53.84
+Piława Górna	16.74	50.68
+Pajęczno	19.00	51.14
+Jaworze	18.95	49.79
+Kłodawa	18.91	52.25
+Tuchów	21.05	49.89
+Koźmin Wielkopolski	17.45	51.83
+Sianów	16.29	54.23
+Jabłonna	20.92	52.38
+Żmigród	16.91	51.47
+Piechowice	15.60	50.85
+Wilkowice	19.09	49.76
+Żukowo	18.36	54.34
+Rzepin	14.83	52.35
+Przemków	15.79	51.53
+Łochów	21.68	52.53
+Lubawka	16.00	50.70
+Sułkowice	19.80	49.84
+Sulejów	19.89	51.35
+Goczałkowice Zdrój	18.97	49.94
+Koniecpol	19.69	50.77
+Kietrz	18.00	50.08
+Krzyż Wielkopolski	16.01	52.88
+Ksawerów	19.40	51.68
+Mszczonów	20.52	51.97
+Nowa Sarzyna	22.34	50.32
+Działoszyn	18.87	51.12
+Wołczyn	18.05	51.02
+Zawoja	19.54	49.64
+Stronie Śląskie	16.87	50.30
+Przysucha	20.63	51.36
+Dobczyce	20.09	49.88
+Proszowice	20.29	50.19
+Lądek-Zdrój	16.88	50.34
+Nowe	18.73	53.65
+Buk	16.52	52.36
+Korczyna	21.81	49.72
+Sieraków	16.08	52.65
+Gogolin	18.02	50.49
+Wieleń	16.17	52.89
+Dynów	22.23	49.82
+Dąbrowa Białostocka	23.35	53.65
+Czarne	16.94	53.68
+Szczawnica	20.48	49.42
+Lewin Brzeski	17.62	50.75
+Terespol	23.62	52.08
+Orzysz	21.95	53.81
+Grybów	20.95	49.62
+Białe Błota	17.92	53.10
+Więcbork	17.49	53.35
+Strzelno	18.17	52.63
+Stąporków	20.57	51.14
+Klucze	19.56	50.34
+Sejny	23.35	54.11
+Ścinawa	16.43	51.42
+Plewiska	16.81	52.37
+Szczyrk	19.03	49.72
+Brenna	18.90	49.73
+Karlino	15.88	54.04
+Boguchwała	21.95	49.98
+Grudki	23.67	53.09
+Pieńsk	15.05	51.25
+Piwniczna-Zdrój	20.71	49.44
+Pakość	18.09	52.80
+Radziejów	18.53	52.62
+Głogówek	17.86	50.35
+Maków Podhalański	19.68	49.73
+Lipsko	21.65	51.16
+Lesko	22.33	49.47
+Kazimierza Wielka	20.49	50.27
+Chełm Śląski	19.20	50.11
+Jedlicze	21.65	49.72
+Stęszew	16.70	52.28
+Susz	19.34	53.72
+Szczawno-Zdrój	16.26	50.80
+Czaniec	19.25	49.85
+Śmigiel	16.53	52.01
+Dzierzgoń	19.35	53.92
+Chocznia	19.45	49.87
+Międzyzdroje	14.45	53.93
+Kuźnia Raciborska	18.31	50.20
+Radymno	22.82	49.95
+Głogów Małopolski	21.96	50.15
+Choroszcz	22.99	53.14
+Czerwonak	16.98	52.46
+Kąty Wrocławskie	16.77	51.03
+Siewierz	19.23	50.47
+Lesznowola	20.93	52.09
+Jeżowe	22.13	50.37
+Bolków	16.10	50.92
+Bychawa	22.53	51.02
+Ornontowice	18.75	50.19
+Gościcino	18.15	54.60
+Stryszawa	19.52	49.71
+Wyrzysk	17.27	53.15
+Szczebrzeszyn	22.98	50.69
+Debrzno	17.24	53.54
+Jaworzyna Śląska	16.43	50.91
+Szczytna	16.45	50.41
+Reszel	21.15	54.05
+Małkinia Górna	22.03	52.69
+Jordanów	19.83	49.65
+Oleszyce	23.03	50.17
+Otmuchów	17.17	50.47
+Markłowice	18.52	50.02
+Żołynia	22.31	50.16
+Komorniki	16.81	52.34
+Strzałkowo	17.82	52.31
+Komorów	20.82	52.15
+Zagórz	22.27	49.51
+Iłża	21.24	51.16
+Nowogród Bobrzański	15.24	51.80
+Janowiec Wielkopolski	17.49	52.76
+Mysłakowice	15.78	50.84
+Czempiń	16.76	52.14
+Zbąszynek	15.82	52.24
+Bierutów	17.55	51.12
+Jedlina-Zdrój	16.35	50.72
+Zebrzydowice	18.61	49.88
+Ludwin	22.91	51.35
+Piotrków Kujawski	18.50	52.55
+Muszyna	20.90	49.36
+Wieprz	19.36	49.89
+Krzemieniewo	16.83	51.86
+Karpacz	15.76	50.78
+Jadowniki	20.64	49.96
+Nowe Skalmierzyce	17.99	51.71
+Odolanów	17.67	51.57
+Ciechanowiec	22.50	52.68
+Górowo Iławeckie	20.49	54.29
+Pcim	19.97	49.75
+Istebna	18.91	49.56
+Łaskarzew	21.59	51.79
+Duszniki-Zdrój	16.39	50.40
+Jasienica	18.92	49.81
+Budzyń	16.99	52.89
+Sułkowice	19.36	49.82
+Zator	19.44	50.00
+Czarny Bór	16.13	50.77
+Jabłonka	19.69	49.48
+Rędziny	19.22	50.86
+Olszyna	15.37	51.07
+Brusy	17.72	53.88
+Ruciane-Nida	21.54	53.64
+Kcynia	17.49	52.99
+Kobiór	18.93	50.06
+Żurawica	22.79	49.82
+Bulowice	19.29	49.88
+Ożarów	21.67	50.89
+Zabierzów	19.80	50.11
+Raciąż	20.12	52.78
+Pisarzowice	19.15	49.88
+Leśna	15.26	51.02
+Krośniewice	19.17	52.26
+Słopnice	20.34	49.68
+Śliwice	18.17	53.71
+Biecz	21.26	49.74
+Radziechowy	19.13	49.65
+Pilzno	21.29	49.98
+Supraśl	23.34	53.21
+Brześć Kujawski	18.90	52.61
+Korsze	21.14	54.17
+Dobrzeń Wielki	17.85	50.77
+Gdów	20.20	49.91
+Kobylnica	17.00	54.44
+Zduny	17.38	51.65
+Świeradów-Zdrój	15.34	50.91
+Wożniki	19.06	50.59
+Józefosław	21.05	52.10
+Mieroszów	16.19	50.67
+Krzepice	18.73	50.97
+Rejowiec Fabryczny	23.25	51.11
+Koszęcin	18.84	50.63
+Ogrodzieniec	19.52	50.45
+Ligota	18.95	49.90
+Łabiszyn	17.92	52.95
+Milówka	19.09	49.56
+Kalwaria Zebrzydowska	19.68	49.87
+Poraj	19.22	50.68
+Bestwina	19.06	49.90
+Bytom Odrzański	15.82	51.73
+Nowy Staw	19.01	54.14
+Jasień	15.01	51.75
+Golina	18.09	52.24
+Cięcina	19.14	49.60
+Suchy Las	16.88	52.47
+Bobolice	16.59	53.96
+Zawidów	15.06	51.03
+Żarki	19.36	50.63
+Lipowa	19.09	49.68
+Resko	15.41	53.77
+Borne Sulinowo	16.53	53.58
+Mrocza	17.60	53.24
+Słomniki	20.08	50.24
+Pietrzykowice	19.16	49.70
+Humniska	22.05	49.68
+Tułowice	17.65	50.60
+Kazimierz Biskupi	18.17	52.31
+Pilawa	21.53	51.96
+Siechnice	17.15	51.03
+Gilowice	19.31	49.71
+Szamocin	17.13	53.03
+Chęciny	20.46	50.80
+Żabno	20.89	50.13
+Siepraw	19.96	49.91
+Tarnowo Podgórne	16.66	52.47
+Węgierska Górka	19.12	49.61
+Kleczew	18.18	52.37
+Kadzidło	21.46	53.23
+Biały Dunajec	20.01	49.37
+Kamieniec Ząbkowicki	16.88	50.53
+Nałęczów	22.22	51.29
+Sułoszowa	19.73	50.27
+Czerwieńsk	15.42	52.01
+Suszec	18.79	50.03
+Babimost	15.83	52.16
+Szczucin	21.07	50.31
+Lipiany	14.97	53.00
+Mirsk	15.39	50.97
+Hel	18.80	54.60
+Skaryszew	21.25	51.31
+Raba Wyżna	19.88	49.57
+Kalisz Pomorski	15.91	53.30
+Buczkowice	19.07	49.73
+Jodłowa	21.28	49.87
+Lipnica Wielka	19.64	49.47
+Markowa	22.33	50.03
+Rybie	20.94	52.15
+Jeleśnia	19.33	49.64
+Giedlarowa	22.41	50.23
+Płoty	15.27	53.80
+Żelechów	21.90	51.81
+Iłowa	15.20	51.50
+Kowalewo Pomorskie	18.90	53.15
+Krobia	16.98	51.77
+Gąbin	19.74	52.40
+Pszczółki	18.70	54.17
+Goleszów	18.74	49.74
+Sława	16.07	51.88
+Nowogrodziec	15.40	51.20
+Biała Piska	22.06	53.61
+Serock	21.07	52.51
+Dobrodzień	18.45	50.73
+Celestynów	21.39	52.06
+Baniocha	21.14	52.02
+Cmolas	21.74	50.30
+Osiek nad Notecią	17.29	53.12
+Płaza	19.46	50.10
+Przeciszów	19.38	50.01
+Wielopole Skrzyńskie	21.61	49.95
+Sokołów Małopolski	22.12	50.23
+Skoki	17.16	52.67
+Witaszyce	17.56	51.94
+Ropa	21.04	49.59
+Drzewica	20.48	51.45
+Wierzbica	21.08	51.25
+Strzebiń	18.90	50.62
+Wojcieszów	15.92	50.95
+Osielsko	18.08	53.19
+Chmielnik	20.75	50.61
+Jastarnia	18.68	54.70
+Świerklany Górne	18.59	50.03
+Tarczyn	20.83	51.98
+Hyżne	22.18	49.92
+Kościelisko	19.89	49.29
+Niedrzwica Duża	22.39	51.11
+Spytkowice	19.51	50.00
+Jankowice Rybnickie	18.55	50.04
+Małogoszcz	20.26	50.81
+Bystra	19.06	49.76
+Pęczniew	18.72	51.80
+Ujście	16.73	53.05
+Borzęcin	20.71	50.07
+Targanice	19.32	49.81
+Nowe Miasto nad Pilicą	20.58	51.62
+Porąbka	19.22	49.82
+Mikołajki	21.57	53.80
+Podkowa Leśna	20.73	52.12
+Szczekociny	19.82	50.63
+Okonek	16.85	53.54
+Nakło	18.91	50.44
+Brańsk	22.84	52.74
+Opatówek	18.22	51.74
+Polanka Wielka	19.33	49.99
+Tarnów Opolski	18.08	50.58
+Wola Żarczycka	22.25	50.29
+Żarki	19.35	50.08
+Świerklaniec	18.94	50.44
+Lubomia	18.31	50.04
+Chybie	18.83	49.90
+Andrespol	19.64	51.73
+Przedbórz	19.87	51.09
+Barwice	16.36	53.74
+Kępice	16.89	54.24
+Jejkowice	18.47	50.11
+Gierałtowice	18.73	50.22
+Łeba	17.56	54.76
+Prochowice	16.37	51.27
+Ośno Lubuskie	14.88	52.45
+Roczyny	19.32	49.85
+Besko	21.95	49.59
+Czemierniki	22.64	51.67
+Jugów	16.52	50.63
+Kiełczów	17.18	51.14
+Krościenko Wyżne	21.83	49.68
+Radgoszcz	21.11	50.21
+Rytro	20.67	49.49
+Pruchnik	22.52	49.91
+Jedlnia-Letnisko	21.34	51.43
+Byczyna	18.21	51.11
+Jabłonowo Pomorskie	19.16	53.39
+Skrzyszów	21.06	49.99
+Kargowa	15.86	52.07
+Nowa Wieś	19.22	49.91
+Skała	19.85	50.23
+Toszek	18.52	50.45
+Michałowo	23.61	53.03
+Małomice	15.45	51.56
+Sompolno	18.50	52.39
+Krajenka	16.99	53.30
+Tworóg	18.72	50.53
+Czarny Dunajec	19.85	49.44
+Kosina	22.33	50.07
+Koniaków	18.95	49.55
+Rymanów	21.87	49.58
+Gołkowice	18.51	49.91
+Skórcz	18.53	53.79
+Mieszkowice	14.49	52.79
+Miłosław	17.49	52.20
+Mszana	18.53	49.97
+Górki Wielkie	18.83	49.78
+Szczuczyn	22.29	53.56
+Halinów	21.36	52.23
+Mnich	18.81	49.89
+Skępe	19.36	52.87
+Wieprz	19.18	49.65
+Lubicz Górny	18.77	53.03
+Wojnicz	20.84	49.96
+Poronin	20.00	49.34
+Chrzanów	22.60	50.77
+Blizne	21.97	49.75
+Jemielnica	18.38	50.55
+Krasne	22.09	50.06
+Krościenko nad Dunajcem	20.43	49.44
+Kłaj	20.30	49.99
+Kowal	19.15	52.53
+Unisław	18.39	53.21
+Kazimierz Dolny	21.96	51.32
+Kock	22.44	51.64
+Chmielnik	22.15	49.97
+Kobiernice	19.22	49.85
+Pogwizdów	18.60	49.80
+Rybarzowice	19.10	49.73
+Złoczew	18.60	51.42
+Rajcza	19.11	49.51
+Tenczynek	19.61	50.12
+Skrzyszów	18.49	49.95
+Świerklany Dolne	18.58	50.02
+Strumień	18.77	49.92
+Kotlin	17.65	51.92
+Wierzawice	22.45	50.24
+Mazańcowice	18.98	49.86
+Brzóza Królewska	22.33	50.24
+Radoszyce	20.26	51.07
+Warta	18.62	51.71
+Łososina Dolna	20.63	49.75
+Żernica	18.62	50.25
+Gozdnica	15.10	51.44
+Tarnogród	22.74	50.36
+Tyczyn	22.03	49.96
+Spytkowice	19.83	49.58
+Jeziorany	20.75	53.98
+Kolonowskie	18.38	50.65
+Gołańcz	17.30	52.94
+Wieliszew	20.97	52.45
+Tuliszków	18.30	52.08
+Haczów	21.90	49.66
+Rzgów	19.49	51.66
+Mrozy	21.80	52.17
+Alwernia	19.54	50.06
+Przecław	14.47	53.37
+Bełk	18.72	50.13
+Nekla	17.41	52.36
+Zakroczym	20.61	52.43
+Lubraniec	18.83	52.54
+Nędza	18.31	50.16
+Piasek	18.95	50.01
+Gromnik	20.96	49.84
+Rakoniewice	16.27	52.14
+Piecki	21.34	53.76
+Gorzkowice	19.60	51.22
+Wyry	18.90	50.13
+Moszczenica	21.09	49.74
+Szczerców	19.11	51.33
+Stryków	19.61	51.90
+Zwierzyniec	22.98	50.61
+Cisiec	19.11	49.59
+Garbatka-Letnisko	21.61	51.48
+Kończyce Małe	18.63	49.86
+Łasin	19.09	53.52
+Gostyń	18.88	50.11
+Chociwel	15.33	53.47
+Zblewo	18.32	53.93
+Dobrzyca	17.60	51.87
+Inwałd	19.39	49.86
+Leszno	20.59	52.26
+Nieporęt	21.03	52.43
+Kaźmierz	16.58	52.51
+Biała Rawska	20.47	51.81
+Maszewo	15.06	53.50
+Czarna Woda	18.10	53.84
+Łużna	21.05	49.71
+Dębnica Kaszubska	17.16	54.38
+Bielany Wrocławskie	16.97	51.04
+Bojszowy	19.10	50.06
+Łobżenica	17.26	53.26
+Przyszowice	18.75	50.25
+Pyzdry	17.69	52.17
+Henryków	17.01	50.65
+Kraczkowa	22.17	50.04
+Lubień	19.98	49.72
+Sidzina	19.71	49.59
+Ćmielów	21.51	50.89
+Kańczuga	22.41	49.98
+Zagórzyce	21.68	50.02
+Ślesin	18.31	52.37
+Dobiegniew	15.75	52.97
+Miejska Górka	16.96	51.66
+Niemce	22.64	51.36
+Włoszakowice	16.36	51.93
+Piaski	17.07	51.88
+Międzybrodzie Bialskie	19.20	49.79
+Syrynia	18.35	50.02
+Aleksandrów	22.89	50.47
+Laskowa	20.45	49.76
+Kobylin	17.23	51.72
+Czyżowice	18.40	49.98
+Żabnica	19.16	49.58
+Glinojeck	20.29	52.82
+Baborów	17.99	50.16
+Szynwałd	21.12	49.97
+Niemcza	16.84	50.72
+Jaworzynka	18.87	49.54
+Czarnowąsy	17.90	50.73
+Rzyki	19.40	49.81
+Dobra	20.25	49.72
+Domaradz	21.95	49.79
+Kamienica	20.35	49.58
+Malczyce	16.49	51.22
+Stara Wieś	22.00	49.72
+Tokarnia	19.87	49.73
+Zalesie Górne	21.04	52.03
+Zabrzeg	18.94	49.92
+Piszczac	23.38	51.98
+Turza Śląska	18.44	49.97
+Trzebownisko	22.04	50.08
+Kunów	21.28	50.96
+Krasnobród	23.21	50.55
+Kurzętnik	19.58	53.40
+Kaczyce	18.59	49.83
+Izabelin	20.82	52.30
+Werbkowice	23.76	50.75
+Lisia Góra	21.04	50.08
+Bobowa	20.95	49.71
+Kolbudy	18.47	54.27
+Węgorzyno	15.56	53.54
+Chróścice	17.81	50.78
+Grabownica Starzeńska	22.08	49.66
+Grębów	21.87	50.57
+Kozłowo	20.29	53.31
+Kołbiel	21.48	52.06
+Mysiadło	21.02	52.10
+Osielec	19.78	49.68
+Przygodzice	17.82	51.59
+Smętowo Graniczne	18.69	53.75
+Słońsk	14.81	52.56
+Wawrzeńczyce	20.32	50.11
+Wierzchosławice	20.86	50.02
+Zaklików	22.10	50.76
+Świlcza	21.90	50.07
+Radomyśl Wielki	21.28	50.20
+Recz	15.55	53.26
+Ryn	21.55	53.94
+Węgliniec	15.23	51.29
+Sztutowo	19.18	54.33
+Zubrzyca Górna	19.65	49.56
+Margonin	17.09	52.97
+Myszyniec	21.35	53.38
+Kaniów	19.05	49.94
+Zagórów	17.90	52.17
+Zagórze	19.40	50.09
+Straszyn	18.58	54.27
+Rogów	18.35	49.99
+Bojanowo	16.75	51.71
+Polanów	16.69	54.12
+Kałuszyn	21.81	52.21
+Osina	15.01	53.60
+Odrzykoń	21.74	49.74
+Wielbark	20.95	53.40
+Lwówek	16.18	52.45
+Drobin	19.99	52.74
+Zielonki	19.92	50.12
+Jasień	20.57	49.97
+Daleszyce	20.81	50.80
+Uniejów	18.79	51.97
+Bobrowniki	18.99	50.38
+Kamionka Wielka	20.82	49.57
+Złoty Stok	16.88	50.44
+Albigowa	22.22	50.01
+Grojec	19.24	49.98
+Pilchowice	18.56	50.22
+Ryjewo	18.96	53.84
+Kaczory	16.88	53.10
+Dziwnów	14.77	54.03
+Konopiska	19.01	50.73
+Bystra	19.78	49.65
+Czudec	21.84	49.94
+Stróża	19.92	49.80
+Zembrzyce	19.60	49.78
+Łagiewniki	16.84	50.79
+Leśnica	18.19	50.43
+Trawniki	23.00	51.14
+Łącko	20.44	49.56
+Gaszowice	18.43	50.11
+Lubasz	16.52	52.85
+Kamieńsk	19.50	51.20
+Łęgowo	18.64	54.23
+Poniec	16.81	51.76
+Dopiewo	16.68	52.36
+Cegłów	21.74	52.15
+Osięciny	18.72	52.63
+Pieniężno	20.13	54.24
+Jankowice	18.99	50.00
+Sonina	22.27	50.06
+Sulmierzyce	17.53	51.61
+Przechlewo	17.25	53.80
+Nowe Miasteczko	15.73	51.69
+Jawornik	19.89	49.86
+Wilamowice	19.15	49.92
+Pełczyce	15.30	53.04
+Chorzele	20.90	53.26
+Kamesznica	19.02	49.56
+Kurów	22.19	51.39
+Kłomnice	19.36	50.92
+Ryglice	21.14	49.88
+Brzeźnica	21.48	50.10
+Głogoczów	19.87	49.89
+Iłowo -Osada	20.29	53.17
+Kasina Wielka	20.14	49.73
+Komprachcice	17.83	50.64
+Medyka	22.92	49.81
+Pysznica	22.13	50.57
+Radziszów	19.82	49.94
+Tworków	18.24	50.01
+Łambinowice	17.56	50.54
+Łętownia	19.87	49.70
+Frydrychowice	19.42	49.90
+Smolec	16.88	51.07
+Boronów	18.91	50.67
+Radłów	20.85	50.08
+Wąsosz	16.69	51.56
+Wyszogród	20.19	52.39
+Izbica Kujawska	18.76	52.42
+Rudy	18.45	50.19
+Międzylesie	16.67	50.15
+Bardo	16.74	50.51
+Walim	16.44	50.70
+Knyszyn	22.92	53.31
+Rogoźnik	19.04	50.39
+Czernikowo	18.94	52.95
+Nowy Wiśnicz	20.46	49.91
+Wola Filipowska	19.58	50.13
+Dębe Wielkie	21.44	52.20
+Wąchock	21.01	51.07
+Kwilcz	16.09	52.56
+Książ Wielkopolski	17.24	52.06
+Wysoka	17.08	53.18
+Bełżec	23.44	50.38
+Stoczek Łukowski	21.97	51.96
+Wręczyca Wielka	18.92	50.85
+Psary	19.12	50.38
+Golczewo	14.98	53.82
+Pogórska Wola	21.16	50.02
+Bukowina Tatrzańska	20.11	49.34
+Horyniec-Zdrój	23.36	50.19
+Kamień	22.14	50.34
+Krynki	23.77	53.26
+Lubicz Dolny	18.75	53.03
+Nawojowa	20.74	49.57
+Skarżysko Kościelne	20.91	51.14
+Tolkmicko	19.53	54.32
+Tymbark	20.33	49.73
+Iwkowa	20.59	49.82
+Michałowice	20.88	52.17
+Rzeszotary	19.97	49.95
+Rydzyna	16.67	51.79
+Miłakowo	20.07	54.01
+Prószków	17.87	50.58
+Chwaszczyno	18.42	54.44
+Mierzęcice	19.13	50.45
+Milejów	22.92	51.23
+Majdan Królewski	21.75	50.38
+Piekoszów	20.46	50.88
+Białowieża	23.87	52.70
+Czyżew	22.31	52.80
+Krzemienica	22.18	50.06
+Chełmiec	20.66	49.63
+Cybinka	14.80	52.19
+Janów Podlaski	23.21	52.19
+Annopol	21.86	50.89
+Kłecko	17.43	52.63
+Sławatycze	23.55	51.76
+Niechobrz	21.88	49.99
+Rudnik	19.85	49.85
+Czeremcha	23.35	52.52
+Święciechowa	16.50	51.86
+Gościno	15.65	54.05
+Piaski	22.85	51.14
+Długołęka	17.19	51.18
+Różan	21.39	52.89
+Mirosławiec	16.09	53.34
+Czerniejewo	17.49	52.43
+Biała	17.66	50.39
+Mogilany	19.89	49.94
+Ryczów	19.55	49.98
+Łukowa	22.94	50.37
+Białośliwie	17.13	53.10
+Bielsk	19.80	52.67
+Długie	22.04	49.58
+Siennica	21.62	52.09
+Skawica	19.62	49.68
+Brzostek	21.41	49.88
+Krupski Młyn	18.62	50.57
+Wolbórz	19.83	51.50
+Banino	18.41	54.39
+Mszana Górna	20.10	49.66
+Koszyce Wielkie	20.95	49.98
+Brody	19.70	49.87
+Moszczenica	19.72	51.50
+Łęknica	14.74	51.54
+Przytkowice	19.69	49.92
+Rybno	19.93	53.38
+Dziergowice	18.29	50.24
+Góra	19.10	49.98
+Zarzecze	22.20	50.53
+Białka	19.67	49.69
+Prostki	22.43	53.70
+Ludwikowice Kłodzkie	16.46	50.62
+Pasym	20.79	53.65
+Koszarawa	19.40	49.64
+Lipnica Mała	19.63	49.52
+Koprzywnica	21.58	50.59
+Frombork	19.68	54.36
+Miedzno	18.98	50.97
+Borek Wielkopolski	17.24	51.92
+Osie	18.34	53.60
+Wola Batorska	20.27	50.05
+Juszczyn	19.69	49.69
+Tychowo	16.26	53.93
+Grzechynia	19.65	49.71
+Kotuń	22.07	52.18
+Bolesław	19.48	50.30
+Bralin	17.90	51.29
+Damasławek	17.50	52.84
+Dobre	18.58	52.68
+Duczki	21.29	52.36
+Gardeja	18.95	53.61
+Karsin	17.92	53.91
+Mieścisko	17.33	52.74
+Miękinia	16.74	51.19
+Niebieszczany	22.16	49.50
+Nienadowa	22.43	49.83
+Poręba Spytkowska	20.55	49.94
+Rokietnica	22.64	49.90
+Rzezawa	20.52	49.99
+Teresin	20.42	52.20
+Połomia	18.55	49.99
+Wilkołaz	22.35	51.01
+Osiedle-Nowiny	20.54	50.82
+Zaborze	19.24	50.02
+Koziegłowy	19.16	50.60
+Czarna	21.26	50.07
+Świerzawa	15.90	51.01
+Niedźwiada	21.52	49.99
+Torzym	15.08	52.31
+Trzcińsko Zdrój	14.61	52.96
+Lipsk	23.40	53.73
+Bisztynek	20.90	54.09
+Książenice	18.60	50.16
+Mogielnica	20.72	51.69
+Niegowonice	19.42	50.39
+Zabłudów	23.34	53.01
+Wydminy	22.03	53.98
+Ołpiny	21.20	49.81
+Pruchna	18.68	49.87
+Radwanice	17.11	51.05
+Kobylanka	21.22	49.67
+Gorzyce	18.40	49.96
+Drawno	15.76	53.22
+Herby	18.89	50.75
+Józefów	23.05	50.48
+Stawiski	22.15	53.38
+Radków	16.40	50.50
+Pielgrzymowice	18.65	49.91
+Budzów	19.67	49.78
+Doruchów	18.08	51.42
+Lubenia	21.93	49.93
+Ludźmierz	19.98	49.47
+Popielów	17.74	50.83
+Przytoczna	15.68	52.58
+Trzcinica	21.42	49.74
+Wysoka	22.26	50.04
+Złotniki Kujawskie	18.15	52.90
+Podwilk	19.74	49.55
+Ciężkowice	20.97	49.79
+Ujsoły	19.14	49.48
+Maniowy	20.26	49.46
+Dobroszyce	17.34	51.27
+Człopa	16.12	53.09
+Rychwał	18.17	52.07
+Dobrzany	15.43	53.36
+Międzybórz	17.67	51.40
+Siedliska	21.00	49.87
+Łyse	21.56	53.36
+Zbrosławice	18.75	50.42
+Gnojnik	20.61	49.89
+Żarki-Letnisko	19.28	50.62
+Kamień Krajeński	17.52	53.53
+Łaszczów	23.73	50.53
+Waksmund	20.08	49.48
+Wiązów	17.20	50.81
+Żelistrzewo	18.42	54.68
+Dobra	15.31	53.59
+Miłomłyn	19.84	53.76
+Szepietowo	22.54	52.87
+Trzciel	15.87	52.37
+Olsztyn	19.27	50.75
+Raczki	22.78	53.99
+Żurowa	21.17	49.83
+Miedziana Góra	20.55	50.94
+Piekielnik	19.77	49.48
+Mrzezino	18.43	54.65
+Bieńkówka	19.77	49.78
+Branice	17.79	50.05
+Dywity	20.48	53.84
+Gorzów Śląski	18.42	51.03
+Niechanowo	17.68	52.47
+Padew Narodowa	21.50	50.44
+Pruszcz	18.20	53.33
+Trzciana	21.84	50.07
+Wola Radziszowska	19.79	49.91
+Paniówki	18.78	50.23
+Przystajń	18.69	50.88
+Lubichowo	18.40	53.85
+Dobrzyń nad Wisłą	19.32	52.64
+Kaliska	18.22	53.91
+Czchów	20.68	49.84
+Stanowice	18.67	50.13
+Godziszów	22.50	50.75
+Zalas	19.62	50.08
+Pietrowice Wielkie	18.09	50.08
+Połajewo	16.73	52.80
+Szerzyny	21.25	49.81
+Bachowice	19.49	49.96
+Filipów	22.62	54.18
+Kisielice	19.26	53.61
+Jerzmanowice	19.75	50.21
+Bodzentyn	20.96	50.94
+Obrzycko	16.53	52.70
+Godziszka	19.08	49.71
+Grodzisko Górne	22.44	50.19
+Łukowica	20.48	49.61
+Wysoka Głogowska	22.02	50.16
+Suchowola	23.11	53.58
+Biały Bór	16.84	53.90
+Kowale Oleckie	22.42	54.16
+Końskowola	22.05	51.41
+Nowa Wieś Wielka	18.09	52.97
+Ostrów Lubelski	22.85	51.49
+Somonino	18.20	54.28
+Jedwabne	22.30	53.29
+Prusice	16.96	51.37
+Białka Tatrzańska	20.11	49.39
+Białobrzegi	22.32	50.10
+Bystrzyca	17.40	50.96
+Golcowa	22.03	49.77
+Lipka	17.25	53.50
+Raniżów	21.97	50.26
+Sobolew	21.66	51.74
+Stanisławów	21.55	52.29
+Stężyca	17.96	54.21
+Szaflary	20.03	49.43
+Trzemeśnia	20.02	49.83
+Zaniemyśl	17.16	52.16
+Wysoka Strzyżowska	21.74	49.83
+Klecza Dolna	19.54	49.88
+Nowa Wieś Lęborska	17.73	54.56
+Tomice	19.48	49.90
+Mielno	16.06	54.26
+Sieniawa	22.61	50.18
+Sawin	23.43	51.27
+Bujaków	19.19	49.85
+Hażlach	18.65	49.81
+Łękawica	19.26	49.72
+Lipinki	21.29	49.67
+Gromadka	15.76	51.36
+Krzanowice	18.12	50.02
+Szczerbice	18.45	50.09
+Trąbki	21.60	51.95
+Tyszowce	23.70	50.62
+Witkowice	19.28	49.91
+Stanisław Dolny	19.65	49.90
+Błaszki	18.43	51.65
+Osieczna	16.68	51.90
+Piątek	19.48	52.07
+Błażowa	22.10	49.89
+Staroźreby	19.99	52.63
+Lelów	19.63	50.68
+Rogowo	17.65	52.72
+Żerków	17.56	52.07
+Dukla	21.68	49.56
+Świątniki Górne	19.95	49.93
+Lachowice	19.47	49.72
+Zagórnik	19.38	49.84
+Rejowiec	23.28	51.09
+Zalewo	19.61	53.85
+Koczała	17.07	53.90
+Pierściec	18.81	49.83
+Słubice	19.94	52.37
+Stryszów	19.62	49.83
+Adamów	22.26	51.74
+Bojano	18.38	54.47
+Brzezinka	19.19	50.04
+Czernica	18.40	50.08
+Duszniki	16.41	52.45
+Janowice Wielkie	15.92	50.88
+Jasienica Rosielna	21.94	49.75
+Lanckorona	19.72	49.84
+Mirzec	21.06	51.13
+Naprawa	19.88	49.65
+Ochotnica Dolna	20.34	49.53
+Radwanice	15.95	51.57
+Stare Kurowo	15.68	52.86
+Walce	18.00	50.37
+Wola Krzysztoporska	19.58	51.34
+Żórawina	17.04	50.98
+Narol	23.33	50.35
+Kobierzyce	16.94	50.97
+Leśna	19.13	49.67
+Przeginia	19.69	50.24
+Drogomyśl	18.76	49.87
+Filipowice	19.57	50.16
+Kosów Lacki	22.15	52.60
+Gorzyczki	18.40	49.95
+Nowogród	21.88	53.23
+Rząska	19.85	50.10
+Myślachowice	19.48	50.19
+Ustronie Morskie	15.76	54.22
+Raszków	17.73	51.72
+Straszydle	21.98	49.90
+Gorzyce Wielkie	17.73	51.64
+Drohiczyn	22.66	52.40
+Lipusz	17.78	54.10
+Stepnica	14.63	53.65
+Wilcza	18.60	50.19
+Garbów	22.33	51.36
+Trzebunia	19.85	49.79
+Izdebnik	19.77	49.87
+Wesoła	22.10	49.80
+Truskolasy	18.83	50.87
+Sępopol	21.01	54.27
+Warlubie	18.63	53.59
+Jabłonna	22.59	51.09
+Granowo	16.53	52.22
+Osiek	21.44	50.52
+Dolice	15.20	53.19
+Długosiodło	21.59	52.76
+Ochaby	18.77	49.84
+Brzeziny	20.57	50.77
+Pogorzela	17.23	51.82
+Sulików	15.07	51.08
+Szadek	18.98	51.69
+Sławoborze	15.71	53.89
+Krzyżanowice	18.27	49.98
+Rozbórz	22.55	50.06
+Dąbie	18.82	52.09
+Ińsko	15.55	53.44
+Nieszawa	18.90	52.83
+Bliżyn	20.76	51.11
+Dębowiec	21.46	49.68
+Gniechowice	16.83	50.99
+Gołuchów	17.93	51.85
+Husów	22.29	49.98
+Jasienica	21.41	52.41
+Kleszczów	19.30	51.22
+Klimontów	21.46	50.66
+Kobyla Góra	17.84	51.38
+Koleczkowo	18.34	54.49
+Lubowidz	19.85	53.12
+Maciejowice	21.55	51.69
+Miejsce Piastowe	21.79	49.63
+Miętne	21.57	51.92
+Miłkowice	16.07	51.26
+Nowe Miasto	20.63	52.66
+Nurzec-Stacja	23.09	52.46
+Odrzywół	20.56	51.52
+Otrębusy	20.76	52.13
+Przybyszówka	21.93	50.05
+Ryczywół	16.83	52.81
+Sadki	17.45	53.16
+Sanniki	19.87	52.33
+Strzegowo	20.29	52.89
+Studzionka	18.77	49.96
+Tylicz	21.02	49.40
+Wierzchlas	18.67	51.20
+Wilczyce	17.15	51.13
+Wilków	15.93	51.09
+Wohyń	22.79	51.76
+Święta Katarzyna	17.11	51.03
+Świętajno	21.22	53.57
+Pilica	19.66	50.47
+Radocza	19.47	49.92
+Sadlinki	18.87	53.67
+Ostroróg	16.45	52.63
+Podłęże	20.17	50.01
+Stegna	19.11	54.33
+Ślemień	19.37	49.72
+Kowale	18.56	54.31
+Międzylesie	15.38	52.14
+Kamieniec Wrocławski	17.18	51.07
+Banie	14.66	53.10
+Grabów nad Prosną	18.12	51.51
+Sokolniki	21.81	50.64
+Kaszów	19.72	50.04
+Goniadz	22.74	53.49
+Libertów	19.89	49.97
+Główczyce	17.37	54.62
+Sochocin	20.47	52.69
+Kochanowice	18.75	50.71
+Miechów Charsznica	19.95	50.40
+Orzech	18.92	50.43
+Subkowy	18.77	54.00
+Gniewino	18.02	54.72
+Korfantów	17.60	50.49
+Zebrzydowice	19.67	49.89
+Lipnica Wielka	20.87	49.70
+Cieszanów	23.13	50.25
+Ostrowy nad Okszą	19.05	50.98
+Radzyń Chełmiński	18.94	53.39
+Izbica	23.15	50.89
+Bieżuń	19.89	52.96
+Sieniawa	19.93	49.54
+Biskupiec	19.35	53.50
+Niedomice	20.90	50.11
+Czarków	18.91	50.02
+Lubniewice	15.25	52.52
+Godów	18.48	49.92
+Tuczno	16.15	53.19
+Łapczyca	20.38	49.96
+Grzęska	22.45	50.08
+Golina	17.48	51.91
+Garcz	18.10	54.35
+Jutrosin	17.17	51.65
+Tykocin	22.77	53.21
+Modliborzyce	22.33	50.75
+Chodecz	19.03	52.41
+Podegrodzie	20.59	49.58
+Biszcza	22.65	50.40
+Bieliny	20.94	50.85
+Brzyska	21.39	49.82
+Gomunice	19.49	51.17
+Kodeń	23.60	51.91
+Krzczonów	19.92	49.74
+Krzyszkowice	19.92	49.88
+Okocim	20.60	49.95
+Rokietnica	16.75	52.51
+Stężyca	21.77	51.58
+Wiśniowa	20.12	49.79
+Górno	22.14	50.28
+Gorliczyna	22.49	50.09
+Brok	21.86	52.70
+Kiszkowo	17.27	52.59
+Dobieszowice	19.01	50.40
+Świnna	19.25	49.66
+Pleśna	20.95	49.93
+Siemiechów	20.91	49.85
+Wleń	15.67	51.02
+Regulice	19.53	50.08
+Mniów	20.48	51.01
+Lyski	18.39	50.12
+Wrząsowice	19.95	49.96
+Iwonicz-Zdrój	21.79	49.56
+Wieszowa	18.76	50.38
+Lisków	18.40	51.83
+Poręba Wielka	19.28	50.01
+Kwaczała	19.49	50.06
+Zawichost	21.85	50.81
+Pogórze	18.84	49.80
+Skarbimierz Osiedle	17.42	50.85
+Kończyce Wielkie	18.64	49.84
+Mordy	22.52	52.21
+Zbuczyn	22.44	52.09
+Stare Pole	19.21	54.06
+Toporzysko	19.80	49.62
+Mikstat	17.97	51.53
+Lubomierz	20.20	49.61
+Mosty	18.50	54.61
+Laszki	22.90	50.02
+Pszczew	15.78	52.48
+Wiśniowa	21.66	49.87
+Pecna	16.80	52.18
+Przędzel	22.22	50.49
+Jodłówka	22.47	49.89
+Rytwiany	21.21	50.53
+Kluszkowce	20.30	49.45
+Bolęcin	19.48	50.12
+Lubomierz	15.51	51.01
+Młynary	19.72	54.19
+Wielowieś	18.62	50.51
+Łobodno	18.99	50.93
+Baboszewo	20.26	52.68
+Cieszków	17.36	51.63
+Gostycyn	17.81	53.49
+Górki	22.04	49.64
+Jednorożec	21.05	53.14
+Jeżów Sudecki	15.74	50.94
+Kamionka	22.46	51.47
+Koźminek	18.34	51.80
+Krośnice	17.36	51.48
+Lipinki Łużyckie	15.00	51.64
+Lubycza Królewska	23.52	50.34
+Luszowice	19.40	50.17
+Oleśnica	21.06	50.45
+Ostrów	22.79	49.97
+Ostrówek	21.37	52.39
+Pawłosiów	22.65	50.00
+Piątnica	22.10	53.20
+Połomia	21.89	49.90
+Reńska Wieś	18.13	50.32
+Rozdrażew	17.50	51.78
+Rzekuń	21.62	53.05
+Siedlisko	15.81	51.77
+Siekierczyn	15.19	51.12
+Sietesz	22.35	49.99
+Stare Juchy	22.17	53.92
+Urzejowice	22.46	50.01
+Wińsko	16.61	51.47
+Wólka Niedźwiedzka	22.19	50.24
+Przyborów	19.39	49.62
+Sarnów	19.15	50.37
+Mrozy	20.37	52.02
+Skalmierzyce	17.96	51.70
+Dębowiec	18.72	49.81
+Strzyżowice	19.08	50.39
+Rotmanka	18.60	54.27
+Przedecz	18.90	52.33
+Pępowo	17.13	51.77
+Józefów	20.70	52.19
+Binarowa	21.23	49.76
+Koszyce	20.94	49.97
+Dziemiany	17.77	54.01
+Kłodawa	15.21	52.79
+Przyborów	20.66	50.03
+Nowe Brzesko	20.38	50.13
+Jeżewo	18.49	53.51
+Michów	22.31	51.53
+Kuźnica	23.65	53.51
+Brody	21.22	51.02
+Chróścina	17.37	50.62
+Rączna	19.77	50.01
+Wielichowo	16.35	52.12
+Panki	18.75	50.88
+Rajgród	22.71	53.73
+Rudniki	19.25	50.88
+Zagnańsk	20.66	50.98
+Krosno	16.83	52.22
+Dwikozy	21.79	50.74
+Ciasna	18.61	50.75
+Szczurowa	20.64	50.12
+Trzebinia	19.22	49.65
+Rudawa	19.71	50.12
+Liszki	19.77	50.04
+Cekcyn	18.01	53.57
+Janowice	19.09	49.88
+Olesno	20.93	50.20
+Czernichów	19.68	49.99
+Janków Przygodzki	17.79	51.60
+Kościelec	19.22	50.90
+Cisownica	18.76	49.72
+Stary Wiśnicz	20.49	49.93
+Mstów	19.29	50.83
+Sieraków Śląski	18.58	50.80
+Bukowsko	22.06	49.48
+Chocz	17.87	51.98
+Grodzisko Dolne	22.46	50.16
+Jaroszowice	19.52	49.86
+Jedlińsk	21.12	51.51
+Korzenna	20.84	49.69
+Kramsk	18.42	52.26
+Lisewo	18.69	53.30
+Ostrówek	21.76	52.55
+Owczarnia	20.70	52.11
+Podgórzyn	15.68	50.83
+Przybiernów	14.79	53.76
+Siedliska	21.95	49.95
+Strzeleczki	17.86	50.46
+Szczepanów	16.61	51.20
+Ujazd	19.92	51.60
+Wapno	17.48	52.91
+Wiązownica	22.71	50.08
+Zabierzów Bocheński	20.32	50.07
+Łomazy	23.18	51.90
+Łęki Górne	21.17	49.97
+Kroczyce	19.57	50.56
+Olza	18.34	49.95
+Chałupki	18.32	49.93
+Juszczyna	19.22	49.63
+Bojanowo Stare	16.58	51.99
+Sośnicowice	18.53	50.27
+Boguty-Pianki	22.42	52.72
+Zubrzyca Dolna	19.67	49.53
+Łaziska	18.45	49.94
+Cewice	17.73	54.44
+Ułęż	22.11	51.59
+Kuryłówka	22.47	50.30
+Przywidz	18.32	54.20
+Baranów	22.14	51.56
+Mrzeżyno	15.29	54.14
+Targowisko	20.29	49.98
+Łabunie	23.37	50.66
+Kalej	18.98	50.84
+Sopotnia Wielka	19.28	49.57
+Łagów	15.30	52.33
+Skomlin	18.39	51.17
+Trzebieszów	22.56	51.99
+Grzegorzew	18.73	52.20
+Solec Nad Wisłą	21.77	51.14
+Chruszczobród	19.33	50.41
+Rozprza	19.65	51.30
+Drawsko	16.03	52.85
+Szemud	18.22	54.49
+Wola Uhruska	23.63	51.32
+Ujazd	18.35	50.39
+Nowa Góra	19.59	50.17
+Moryń	14.39	52.86
+Rudziniec	18.41	50.35
+Krzywiń	16.82	51.96
+Łagów	21.08	50.78
+Dobre	21.68	52.32
+Zagrodno	15.87	51.19
+Władysławów	18.48	52.10
+Skrwilno	19.62	53.02
+Cedynia	14.20	52.88
+Frydman	20.23	49.45
+Tyniec Mały	16.92	51.02
+Łopuszka Wielka	22.39	49.93
+Brudzew	18.60	52.10
+Zakrzewo	17.15	53.41
+Rudna	16.26	51.51
+Krzeszów	19.49	49.76
+Łubniany	18.00	50.79
+Malanów	18.39	51.95
+Rycerka Górna	19.02	49.44
+Wola Dębińska	20.69	49.98
+Dębno	20.72	49.97
+Bozkow	16.58	50.51
+Brody-Parcele	20.75	52.48
+Czarna	22.18	50.11
+Dydnia	22.17	49.69
+Długomiłowice	18.15	50.28
+Gronowo Elbląskie	19.31	54.09
+Gruta	18.96	53.45
+Kraszewice	18.22	51.52
+Lipnik	20.08	49.79
+Maków	20.05	51.95
+Markuszów	22.26	51.37
+Michałowice	19.98	50.16
+Mokobody	22.11	52.27
+Niedzica	20.30	49.41
+Nowosielce	22.41	50.06
+Osieczany	19.98	49.84
+Pisarzowice	15.23	51.14
+Przemęt	16.30	52.01
+Raciążek	18.81	52.86
+Racławice Śląskie	17.78	50.31
+Rzozów	19.80	49.95
+Rząśnik	21.37	52.71
+Secemin	19.84	50.77
+Skawinki	19.71	49.82
+Swiętajno	22.32	54.00
+Wojsławice	23.55	50.92
+Wąsosz	22.32	53.52
+Łosiów	17.57	50.79
+Przecław	21.48	50.19
+Pokrówka	23.46	51.09
+Rzeczyca	20.29	51.60
+Wilkowice	16.53	51.89
+Zarzecze	22.54	49.99
+Łączany	19.58	49.98
+Miedźna	19.05	49.98
+Chrościna	17.82	50.67
+Babice	19.20	50.06
+Chmielno	18.10	54.33
+Brzozie	19.60	53.33
+Murów	17.95	50.86
+Morawica	20.62	50.75
+Rzeczenica	17.11	53.76
+Stawiszyn	18.11	51.92
+Rogalinek	16.90	52.25
+Niwiska	21.63	50.22
+Radostowice	18.88	50.00
+Wisznice	23.21	51.79
+Czermin	21.33	50.34
+Jastrzębia	20.88	49.80
+Pewel Ślemieńska	19.33	49.69
+Stare Miasto	22.43	50.29
+Gać	22.36	50.03
+Orzechówka	21.95	49.73
+Dygowo	15.72	54.13
+Pewel Wielka	19.37	49.67
+Stopnica	20.94	50.44
+Ochla	15.47	51.88
+Nowe Miasto nad Wartą	17.41	52.09
+Zgłobień	21.85	50.01
+Bestwinka	19.07	49.93
+Wierzchowo	16.10	53.46
+Gidle	19.47	50.96
+Racławice	19.68	50.19
+Górzyca	14.66	52.49
+Paprotnia	20.42	52.21
+Wierzchucino	18.00	54.79
+Zakliczyn	20.81	49.86
+Ożarowice	19.04	50.46
+Marciszów	16.02	50.84
+Masłów	20.72	50.90
+Dolsk	17.06	51.98
+Krzeszów	16.07	50.73
+Lutoryż	21.91	49.97
+Łęczyce	17.86	54.59
+Kostomłoty Drugie	20.57	50.93
+Ulanów	22.26	50.49
+Bystra	21.09	49.66
+Harbutowice	19.78	49.81
+Bąków	18.71	49.89
+Bolechowice	19.79	50.15
+Węgrzce Wielkie	20.11	50.01
+Puńców	18.66	49.72
+Łopuszna	20.13	49.47
+Czarna Góra	20.13	49.38
+Babiak	18.67	52.35
+Banie Mazurskie	22.04	54.25
+Baranów	18.00	51.26
+Białaczów	20.30	51.30
+Bolesławiec	18.19	51.20
+Boćki	23.04	52.65
+Chmielowice	17.87	50.65
+Chodel	22.13	51.11
+Ciechów	16.57	51.13
+Dmosin	19.76	51.92
+Dębno	22.52	50.20
+Gaworzyce	15.88	51.63
+Grudusk	20.62	53.06
+Grębocice	16.17	51.60
+Górno	20.83	50.85
+Głuchów	22.27	50.08
+Handzlówka	22.22	50.00
+Jabłonna Lacka	22.44	52.48
+Jasienica	19.84	49.82
+Jonkowo	20.31	53.83
+Kikół	19.12	52.91
+Konieczkowa	21.93	49.84
+Kramarzówka	22.50	49.86
+Krzywaczka	19.83	49.89
+Lutomiersk	19.21	51.75
+Mokrsko	18.49	51.18
+Ostrów	21.59	50.10
+Policzna	21.63	51.46
+Rogów	19.89	51.82
+Rusiec	18.99	51.32
+Rzeczyca	22.75	51.96
+Stare Miasto	18.21	52.18
+Sulęczyno	17.77	54.23
+Słupno	21.16	52.38
+Tuplice	14.83	51.68
+Wysoka	19.60	49.91
+Wólka Pełkińska	22.62	50.10
+Wólka Podleśna	22.11	50.12
+Zamch	23.03	50.32
+Zębowice	18.34	50.76
+Łęki Dolne	21.25	49.97
+Ślesin	17.70	53.17
+Śniadowo	21.99	53.04
+Świnice Warckie	18.92	52.04
+Żegocina	20.42	49.81
+Pawonków	18.58	50.69
+Ochojno	19.97	49.95
+Dołhobyczów	24.04	50.59
+Rokiciny	19.92	49.57
+Włosienica	19.32	50.02
+Cisek	18.20	50.28
+Michałów	23.60	50.55
+Tarnowiec	20.99	49.98
+Gwoźnica Górna	22.00	49.83
+Kobylnica	17.08	52.45
+Mircze	23.90	50.65
+Stara Kiszewa	18.17	53.99
+Niebocko	22.10	49.68
+Sękowa	21.20	49.62
+Rycerka Dolna	19.06	49.48
+Szczaniec	15.68	52.27
+Kamień	19.59	50.01
+Klikuszowa	19.98	49.52
+Baligród	22.29	49.33
+Dziekanów Leśny	20.85	52.35
+Suchań	15.33	53.28
+Stawiguda	20.40	53.66
+Krzczonów	22.71	51.01
+Trzciana	20.37	49.84
+Fajsławice	22.96	51.10
+Kamienica Polska	19.12	50.67
+Gałków Mały	19.71	51.73
+Skołyszyn	21.34	49.75
+Krzeczów	20.49	49.99
+Wólka Tanewska	22.26	50.50
+Borowa	21.35	50.39
+Dobra	18.62	51.92
+Sokoły	22.70	52.99
+Stare Bogaczowice	16.19	50.85
+Łętownia	22.23	50.32
+Trablice	21.13	51.35
+Rajsko	19.19	50.01
+Truskaw	20.78	52.30
+Konstantynów	23.09	52.21
+Słupia pod Kępnem	18.04	51.24
+Olszówka	20.03	49.61
+Czaszyn	22.22	49.45
+Lututów	18.43	51.37
+Nakło	18.12	50.58
+Paszowice	16.15	51.01
+Polska Cerekiew	18.13	50.23
+Psary	19.53	50.17
+Żerniki Wrocławskie	17.06	51.03
+Baranów Sandomierski	21.54	50.50
+Wielka Wieś	20.97	51.07
+Daszewice	16.96	52.30
+Nowa Słupia	21.09	50.86
+Mosty	14.96	53.55
+Wiskitki	20.39	52.09
+Rozogi	21.36	53.49
+Mikołajki Pomorskie	19.17	53.85
+Potęgowo	17.49	54.48
+Frampol	22.67	50.67
+Kleszczele	23.33	52.57
+Małdyty	19.74	53.92
+Obrowo	18.88	52.97
+Mętków	19.38	50.05
+Sośnica	22.87	49.90
+Leńcze	19.74	49.90
+Trąbki Wielkie	18.54	54.17
+Nowy Żmigród	21.52	49.60
+Sączów	19.03	50.44
+Linia	17.93	54.45
+Mirocin	22.56	50.04
+Osiek	19.60	50.24
+Sułów	17.17	51.50
+Gozdowo	19.69	52.72
+Łapsze Niżne	20.24	49.40
+Latowicz	21.81	52.03
+Maszkienice	20.69	49.99
+Dzikowiec	21.84	50.27
+Dąbrowa Chełmińska	18.31	53.18
+Dąbrówno	20.04	53.43
+Gowarczów	20.44	51.28
+Grodziec	18.06	52.04
+Gąsawa	17.76	52.77
+Jeżów	19.97	51.81
+Jodłówka	20.55	49.99
+Klenica	15.78	51.99
+Konotop	15.90	51.93
+Kotla	16.04	51.75
+Krośnica	20.34	49.45
+Krzeszyce	15.01	52.58
+Krzywda	22.20	51.80
+Krzyżowa	19.34	49.59
+Krzęcin	19.74	49.94
+Miedzna	22.09	52.47
+Narew	23.52	52.91
+Niedźwiedź	20.08	49.62
+Pogorzyce	19.42	50.10
+Pokój	17.84	50.90
+Poraż	22.23	49.49
+Pątnów	18.62	51.14
+Radziłów	22.41	53.41
+Rudka	22.73	52.72
+Rzepedź	22.11	49.37
+Skomielna Czarna	19.84	49.73
+Skoroszyce	17.38	50.60
+Skulsk	18.33	52.48
+Srokowo	21.52	54.21
+Stubno	22.96	49.90
+Sulmierzyce	19.20	51.18
+Trzebiel	14.82	51.63
+Uherce Mineralne	22.40	49.46
+Wierzchosławice	18.36	52.87
+Wola Rębkowska	21.56	51.90
+Zakrzówek	22.38	50.95
+Świdnica	15.39	51.89
+Żyraków	21.40	50.09
+Żyrzyn	22.09	51.50
+Klimontów	20.32	50.23
+Zapolice	18.88	51.54
+Jaraczewo	17.30	51.97
+Kiełpin	20.86	52.36
+Dźwierzuty	20.96	53.70
+Lubsza	17.52	50.92
+Orle	18.17	54.64
+Szlichtyngowa	16.24	51.71
+Bierawa	18.24	50.28
+Babice	19.45	50.07
+Złota	20.69	49.88
+Kokotów	20.08	50.01
+Tuchomie	17.34	54.12
+Borowno	19.27	50.93
+Mała Wieś	20.10	52.46
+Kryspinów	19.80	50.04
+Sąspów	19.77	50.23
+Górzno	19.64	53.20
+Gorenice	19.62	50.21
+Łąck	19.61	52.47
+Kryry	18.81	50.02
+Grzmiąca	16.44	53.84
+Grzybowo	15.49	54.16
+Potok Górny	22.56	50.38
+Krynica Morska	19.44	54.38
+Nidek	19.32	49.90
+Rudniki	19.43	50.52
+Szarów	20.27	50.00
+Kępie Żaleszańskie	21.88	50.64
+Sól	19.04	49.49
+Wołowice	19.73	49.99
+Dzięgielów	18.70	49.72
+Maszewo Duże	19.63	52.58
+Baranowo	16.79	52.44
+Tryńcza	22.55	50.16
+Rzepiennik Strzyżewski	21.04	49.81
+Dzików Stary	22.93	50.25
+Pozezdrze	21.86	54.14
+Kuków	19.48	49.73
+Starokrzepice	18.65	50.95
+Michałów-Reginów	20.97	52.42
+Rudna Wielka	21.95	50.09
+Boleszkowice	14.57	52.72
+Kołaczyce	21.43	49.81
+Zabłocie	18.78	49.90
+Skierbieszów	23.36	50.85
+Gorzyce	22.58	50.13
+Wielka Wieś	20.82	49.94
+Choczewo	17.89	54.74
+Smęgorzów	21.00	50.23
+Psary	18.97	50.61
+Ostroszowice	16.64	50.65
+Legnickie Pole	16.24	51.14
+Bledzew	15.41	52.52
+Bodzanów	20.03	52.50
+Czarnocin	19.68	51.59
+Czarnożyły	18.56	51.29
+Dąbrowice	19.08	52.31
+Grabów	19.00	52.13
+Iwaniska	21.28	50.73
+Jarocin	22.32	50.56
+Jasionów	21.98	49.66
+Kamienica	16.95	50.45
+Komarówka Podlaska	22.94	51.80
+Krasnopol	23.20	54.12
+Krasnosielc	21.16	53.03
+Lipnica	21.89	50.29
+Mędrzechów	20.95	50.28
+Nowe Sioło	23.16	50.23
+Nozdrzec	22.20	49.77
+Ostrowite	19.29	53.07
+Pawłowiczki	18.05	50.25
+Rogów	20.43	51.20
+Rokiciny-Kolonia	19.78	51.66
+Rutki-Kossaki	22.44	53.09
+Rychtal	17.85	51.15
+Ryczywół	21.42	51.69
+Sośnie	17.63	51.47
+Stanisławice	20.35	49.99
+Starowa Góra	19.48	51.69
+Susiec	23.20	50.42
+Sypniewo	16.61	53.47
+Sypniewo	17.33	53.37
+Tarnówka	16.85	53.34
+Trzciana	21.34	50.31
+Waganiec	18.88	52.80
+Widawa	18.94	51.44
+Widuchowa	14.39	53.13
+Wizna	22.38	53.20
+Wola Jachowa	20.86	50.85
+Wymiarki	15.08	51.51
+Zwierzyń	15.57	52.83
+Łajski	20.95	52.43
+Łubowo	16.39	53.59
+Dalachów	18.58	51.08
+Jastrząb	19.18	50.67
+Lubień Kujawski	19.16	52.41
+Skalbmierz	20.40	50.32
+Młodzieszyn	20.20	52.30
+Przodkowo	18.29	54.38
+Brzeźnica	19.62	49.96
+Lisewo Malborskie	18.83	54.10
+Janowice	20.86	49.89
+Zamarski	18.67	49.78
+Łopuszno	20.25	50.95
+Głuszyca Górna	16.38	50.67
+Ostrowsko	20.10	49.48
+Bobowo	18.56	53.88
+Gronowo Górne	19.46	54.14
+Łąka Prudnicka	17.53	50.31
+Borzęta	19.98	49.86
+Stare Babice	20.83	52.26
+Modlnica	19.86	50.13
+Ulhówek	23.80	50.45
+Cerkwica	15.11	54.01
+Grojec	19.56	50.09
+Przeworno	17.17	50.69
+Kaniów	20.66	50.99
+Czapury	16.91	52.32
+Żabia Wola	20.69	52.03
+Porąbka Uszewska	20.69	49.94
+Stara Kamienica	15.57	50.92
+Gierałtowice	19.39	49.94
+Jabłoń	23.09	51.73
+Baranowo	21.30	53.18
+Żelazków	18.17	51.85
+Brojce	15.36	53.96
+Włodowice	19.45	50.56
+Borucin	18.16	50.01
+Żurawiczki	22.50	50.01
+Wysoka	19.35	50.43
+Czarnochowice	20.07	50.00
+Kamyk	19.03	50.90
+Dębów	22.44	50.04
+Pantalowice	22.44	49.95
+Damnica	17.27	54.50
+Malec	19.25	49.92
+Gąsocin	20.71	52.74
+Ponikiew	19.47	49.83
+Racławice	22.17	50.51
+Zbytków	18.73	49.92
+Kołczygłowy	17.23	54.24
+Miękinia	19.61	50.16
+Starcza	19.04	50.66
+Brzączowice	20.04	49.87
+Michałów	23.02	50.74
+Przyrów	19.53	50.80
+Choroń	19.26	50.68
+Osjaków	18.79	51.29
+Pogrzebień	18.30	50.07
+Gilowice	19.10	50.00
+Opatów	18.82	50.96
+Woźniki	19.49	49.94
+Mników	19.73	50.06
+Bukowiec	18.24	53.43
+Dobroń	19.25	51.64
+Orchowo	18.02	52.51
+Puńsk	23.18	54.25
+Białobrzegi	21.05	52.44
+Adamówka	22.70	50.26
+Wierzbna	22.60	50.03
+Babica	21.87	49.93
+Balice	19.79	50.09
+Bobrowniki	20.02	52.06
+Bojadła	15.81	51.95
+Bojanów	21.95	50.43
+Borek	20.53	50.02
+Brenno	16.21	51.92
+Brzóza Stadnicka	22.28	50.20
+Bytnica	15.17	52.15
+Chrząstowice	18.07	50.67
+Cielmice	19.02	50.09
+Ciepłowody	16.91	50.67
+Cyców	23.14	51.30
+Czerwińsk Nad Wisłą	20.31	52.40
+Dobrzyniewo Duże	23.01	53.20
+Drzycim	18.31	53.51
+Galewice	18.26	51.34
+Jadów	21.63	52.48
+Jawornik	21.89	49.85
+Kup	17.88	50.81
+Lewin Kłodzki	16.29	50.41
+Leśnica	20.06	49.40
+Lipce Reymontowskie	19.94	51.90
+Lniano	18.21	53.53
+Mirków	17.17	51.16
+Nowe Lipiny	21.27	52.36
+Nowe Warpno	14.29	53.72
+Nowosielce-Gniewosz	22.07	49.57
+Opatów	18.15	51.21
+Orońsko	20.99	51.31
+Ostrowy	19.17	52.30
+Otyń	15.71	51.85
+Pamiątkowo	16.68	52.55
+Pawlikowice	20.05	49.95
+Piekary	19.80	50.02
+Przyborów	15.77	51.80
+Pławno	19.46	50.98
+Radowo Małe	15.45	53.67
+Rogóźno	22.37	50.07
+Sadowne	21.85	52.64
+Siedlec	16.00	52.14
+Skorogoszcz	17.68	50.76
+Sokolniki	18.33	51.31
+Sosnówka	15.72	50.82
+Stanowice	16.37	50.93
+Stronie	19.67	49.83
+Szlachta	18.11	53.77
+Szreńsk	20.12	53.01
+Tarnowiec	21.58	49.73
+Trąbki	20.14	49.96
+Wijewo	16.19	51.92
+Wilczyn	18.16	52.49
+Zarzecze	19.70	50.37
+Złota	20.59	50.38
+Łukowa	20.98	50.09
+Cynków	19.12	50.56
+Wilczogóra	18.17	52.47
+Lubomino	20.24	54.07
+Sarnaki	22.89	52.32
+Bojszowy Nowe	19.05	50.05
+Korbielów	19.35	49.57
+Gruszów Wielki	21.03	50.19
+Czernica	17.25	51.05
+Radzanowo	19.89	52.57
+Poręba	20.02	49.80
+Wola Zabierzowska	20.33	50.07
+Lipno	16.57	51.92
+Stanisławów Pierwszy	21.05	52.37
+Dziadowa Kłoda	17.71	51.24
+Raków	21.05	50.67
+Uście Gorlickie	21.14	49.52
+Brzeźnica	20.49	49.96
+Zalesie	22.53	50.01
+Sucha	20.95	51.62
+Rusocice	19.61	50.00
+Miasteczko Krajeńskie	17.00	53.10
+Dziećmorowice	16.35	50.77
+Stary Targ	19.17	53.92
+Witanowice	19.53	49.92
+Bażanowice	18.70	49.74
+Grabowo Kościerskie	18.15	54.17
+Sanka	19.65	50.07
+Tłuchowo	19.47	52.75
+Trzcinica	18.00	51.17
+Przecieszyn	19.17	49.98
+Tereszpol	22.88	50.58
+Księżomierz	21.99	50.91
+Rogóźno	23.39	50.46
+Bierzwnik	15.66	53.04
+Rudziczka	18.76	50.04
+Siedleczka	22.38	49.96
+Brzeźnio	18.62	51.49
+Dubiecko	22.39	49.83
+Manasterz	22.35	49.94
+Modlniczka	19.86	50.12
+Księżpol	22.74	50.42
+Śmiłowo	16.92	53.14
+Sieradza	20.93	50.13
+Purda	20.71	53.71
+Gniazdów	19.11	50.60
+Pacanów	21.04	50.40
+Michałów	20.46	50.50
+Zakrzów	19.65	49.83
+Witonia	19.30	52.15
+Bieniewice	20.56	52.18
+Wielka Wieś	19.84	50.16
+Żabieniec	21.05	52.06
+Jedwabno	20.73	53.53
+Krasocin	20.12	50.89
+Pogórze	18.48	54.56
+Jawornik Polski	22.29	49.89
+Zarzecze	19.18	49.72
+Czułów	19.70	50.06
+Horodło	24.04	50.89
+Jodłówka-Wałki	21.13	50.05
+Olszanica	15.80	51.21
+Słupiec	21.19	50.33
+Wola Sernicka	22.68	51.45
+Osiek	16.23	51.37
+Moszczanka	17.49	50.30
+Piskorowice	22.53	50.24
+Sułów	22.36	50.91
+Jagiełła	22.57	50.09
+Miłoradz	18.92	54.01
+Gnieżdżewo	18.38	54.75
+Czarna Dąbrówka	17.56	54.36
+Granica	20.80	52.13
+Rymań	15.53	53.94
+Brańszczyk	21.59	52.63
+Jasieniec	20.94	51.82
+Guzów	20.34	52.12
+Olszana	20.52	49.57
+Nowe Grocholice	20.91	52.16
+Milanów	22.89	51.70
+Lipie	18.80	51.01
+Broniszewice	17.82	51.97
+Dąbrowa	17.94	52.75
+Potok Złoty	19.43	50.71
+Zarszyn	22.01	49.58
+Barciany	21.35	54.22
+Bogdaniec	15.07	52.69
+Brąszewice	18.45	51.50
+Budzów	16.71	50.59
+Burzenin	18.83	51.46
+Chwałowice	21.89	50.77
+Czajków	18.33	51.49
+Deszczno	15.32	52.67
+Domaszowice	17.89	51.04
+Dąbrowa	17.75	50.68
+Fałków	20.11	51.14
+Gielniów	20.48	51.40
+Izbicko	18.16	50.57
+Jabłonka	22.12	49.69
+Jenin	15.10	52.70
+Konary	17.04	51.66
+Kruklanki	21.92	54.09
+Kunice	16.25	51.22
+Lublewo Gdańskie	18.50	54.28
+Milejczyce	23.13	52.52
+Mrozów	16.79	51.19
+Olszanica	22.44	49.48
+Orla	23.33	52.71
+Palcza	19.74	49.80
+Parysów	21.68	51.98
+Pawłów	21.12	50.96
+Przedmieście Dubieckie	22.37	49.84
+Przytoczno	22.27	51.62
+Ratowice	17.27	51.03
+Rozwadza	18.10	50.43
+Rąbino	15.94	53.87
+Siemkowice	18.90	51.20
+Sieniawa	15.38	52.36
+Skrzydlna	20.19	49.75
+Stoszowice	16.74	50.60
+Strachocina	22.09	49.61
+Strzelce Wielkie	19.15	51.14
+Sułkowice	21.09	51.92
+Szumowo	22.08	52.92
+Wadowice Górne	21.30	50.26
+Walichnowy	18.38	51.30
+Wodzisław	20.19	50.52
+Wojcieszków	22.32	51.77
+Węglówka	20.09	49.73
+Zbójna	21.79	53.24
+Zmiennica	21.97	49.68
+Złotniki	16.84	52.49
+Łabowa	20.85	49.53
+Łubnice	18.29	51.16
+Łysomice	18.62	53.09
+Łyszkowice	19.91	51.99
+Błędów	20.70	51.78
+Kamieniec	16.46	52.17
+Szydłów	21.01	50.59
+Bełsznica	18.36	49.98
+Łagów	15.04	51.16
+Rokitno Szlacheckie	19.43	50.43
+Bębło	19.79	50.18
+Biskupice Radłowskie	20.86	50.12
+Januszkowice	18.14	50.39
+Zdziechowice Drugie	22.11	50.78
+Czerwonka	20.90	53.92
+Sieniawa Żarska	15.06	51.64
+Chlewiska	20.77	51.24
+Łęki	21.66	49.81
+Sosnowice	19.72	49.94
+Słotowa	21.29	49.95
+Lasek	19.98	49.51
+Pobierowo	14.93	54.06
+Kielanówka	21.93	50.03
+Wielgie	19.26	52.74
+Lelkowo	20.22	54.32
+Sieniawa	21.93	49.57
+Świekatowo	18.10	53.42
+Jabłonica Polska	21.90	49.70
+Ruda-Huta	23.59	51.24
+Górażdże	18.01	50.53
+Bierdzany	18.16	50.82
+Brody	14.77	51.79
+Gietrzwałd	20.24	53.75
+Kortowo	20.46	53.76
+Chyżne	19.67	49.43
+Chłapowo	18.37	54.80
+Jastrzębia Góra	18.31	54.83
+Raszczyce	18.30	50.12
+Osiek	18.81	52.93
+Strzelno	18.33	54.79
+Bieliny	22.30	50.44
+Pakosław	17.06	51.61
+Serokomla	22.33	51.70
+Większyce	18.10	50.34
+Hornówek	20.81	52.29
+Ostrężnica	19.57	50.19
+Grzybowa Góra	20.96	51.13
+Liniewo	18.23	54.08
+Mały Płock	22.03	53.30
+Brdów	18.73	52.35
+Brójce	15.67	52.32
+Goraj	22.67	50.72
+Wierzbno	17.18	50.94
+Dziewin	20.45	50.08
+Komarów-Osada	23.48	50.63
+Dubienka	23.89	51.05
+Raszowa	18.18	50.40
+Wąwolnica	22.15	51.29
+Działoszyce	20.35	50.37
+Turze Pole	22.00	49.66
+Laliki	19.01	49.53
+Turobin	22.74	50.82
+Krzyżowice	18.67	49.99
+Giebułtów	19.88	50.15
+Nowy Korczyn	20.81	50.30
+Józefów nad Wisłą	21.83	51.04
+Twardawa	17.99	50.34
+Czerniewice	19.09	52.51
+Podebłocie	21.74	51.64
+Czastary	18.32	51.26
+Kowala	21.07	51.33
+Krzeczowice	22.46	49.99
+Rudna Mała	21.96	50.10
+Sidzina	17.45	50.57
+Czernichów	19.21	49.75
+Kozłów	20.02	50.48
+Frydek	19.07	50.00
+Parchowo	17.67	54.21
+Psary	17.03	51.19
+Hańsk	23.40	51.41
+Ostaszewo	18.95	54.21
+Stanisław Górny	19.63	49.91
+Uciechów	16.68	50.75
+Pierzchnica	20.75	50.70
+Sieroszewice	17.97	51.63
+Sulbiny Górne	21.63	51.87
+Bęczarka	19.87	49.88
+Lecka	22.01	49.88
+Ożarów	18.51	51.14
+Bronów	18.92	49.88
+Lubiewo	18.03	53.47
+Osiek	18.49	53.72
+Radomin	19.19	53.09
+Jastrzębia	21.24	51.50
+Węgry	18.02	50.74
+Cedry Wielkie	18.85	54.25
+Brodła	19.59	50.04
+Zaborze	18.80	49.87
+Jadowniki Mokre	20.73	50.17
+Domaszowice	20.68	50.87
+Urszulin	23.19	51.39
+Mykanów	19.20	50.92
+Jabłonna	16.21	52.21
+Bircza	22.48	49.69
+Cielądz	20.34	51.72
+Dłutów	19.39	51.56
+Firlej	22.51	51.56
+Głuchów	20.08	51.78
+Janowiec	21.89	51.32
+Jordanów Śląski	16.87	50.86
+Kolsko	15.96	51.96
+Krasne	20.97	52.92
+Orły	22.80	49.87
+Powidz	17.92	52.41
+Siennica Różana	23.32	51.00
+Strawczyn	20.42	50.94
+Tarnawatka	23.40	50.53
+Wilga	21.38	51.85
+Zaleszany	21.89	50.65
+Łapanów	20.29	49.87
+Lubrza	15.44	52.30
+Suraż	22.96	52.95
+Mełgiew	22.78	51.23
+Potworów	20.72	51.51
+Przytyk	20.91	51.47
+Rachanie	23.55	50.54
+Lubrza	17.63	50.34
+Smołdzino	17.21	54.66
+Szastarka	22.32	50.86
+Batorz	22.49	50.85
+Udanin	16.45	51.04
+Bobrowniki	18.96	52.78
+Buczek	19.16	51.50
+Choceń	19.01	52.49
+Sośno	17.69	53.39
+Zatory	21.18	52.60
+Skórzec	22.13	52.11
+Karniewo	20.99	52.84
+Gościeradów	22.01	50.87
+Rogóźno	18.93	53.54
+Rewal	15.01	54.08
+Świedziebnia	19.55	53.15
+Zawidz	19.87	52.83
+Osieck	21.42	51.97
+Łubianka	18.48	53.14
+Łubowo	17.45	52.51
+Dobra	14.39	53.49
+Frysztak	21.61	49.84
+Klonowa	18.42	51.42
+Nagłowice	20.11	50.68
+Zabór	15.72	51.95
+Iwierzyce	21.75	50.03
+Brudzeń Duży	19.50	52.67
+Słupia	19.97	50.60
+Dzwola	22.57	50.70
+Pomiechówek	20.73	52.47
+Bogoria	21.26	50.65
+Bolimów	20.16	52.08
+Kiernozia	19.87	52.27
+Obryte	21.25	52.72
+Radzanów	20.09	52.94
+Grabowiec	23.55	50.82
+Godzianów	20.04	51.90
+Mieleszyn	17.50	52.67
+Chrzypsko Wielkie	16.23	52.63
+Goszczyn	20.85	51.73
+Klembów	21.33	52.41
+Nielisz	23.04	50.80
+Radecznica	22.83	50.75
+Trzebiechów	15.74	52.02
+Wojciechów	22.25	51.24
+Rudnik	18.19	50.13
+Marianowo	15.27	53.38
+Gózd	21.38	51.38
+Stromiec	21.09	51.65
+Domaniewice	19.80	52.01
+Borzytuchom	17.37	54.20
+Drelów	22.87	51.91
+Kościelec	18.57	52.17
+Leśna Podlaska	23.03	52.13
+Nieborów	20.07	52.08
+Solec-Zdrój	20.89	50.37
+Tyrawa Wołoska	22.37	49.58
+Wilków	17.66	51.10
+Urzędów	22.14	50.99
+Jastrząb	20.95	51.25
+Oksa	20.10	50.73
+Stoczek	21.90	52.54
+Kłoczew	21.96	51.72
+Bobrowice	15.09	51.95
+Dąbrowa Zielona	19.56	50.84
+Sońsk	20.70	52.78
+Budziszewice	19.94	51.67
+Komańcza	22.06	49.34
+Wielkie Oczy	23.16	50.02
+Bejsce	20.60	50.24
+Jarczów	23.59	50.42
+Nowy Duninów	19.48	52.58
+Lipowiec Kościelny	20.18	53.10
+Sobków	20.45	50.70
+Wiśniew	22.29	52.07
+Świecie nad Osą	19.10	53.44
+Żarnów	20.17	51.25
+Harasiuki	22.47	50.48
+Obsza	22.96	50.32
+Wyśmierzyce	20.81	51.62
+Przewóz	14.95	51.48
+Zbójno	19.16	53.01
+Rybczewice	22.85	51.03
+Sędziejowice	19.03	51.51
+Suchy Dąb	18.77	54.21
+Lutocin	19.77	52.98
+Chodów	19.01	52.25
+Polańczyk	22.42	49.37
+Wilczyce	21.66	50.75
+Repki	22.39	52.39
+Goszczanów	18.51	51.79
+Goworowo	21.56	52.90
+Puchaczów	22.97	51.31
+Studzienice	17.58	54.09
+Sterdyń	22.29	52.58
+Słupia	19.97	51.86
+Ceranów	22.23	52.63
+Lubanie	18.92	52.75
+Krzykosy	17.37	52.11
+Radomyśl	21.94	50.68
+Wąpielsk	19.28	53.14
+Karczmiska	21.98	51.23
+Kluki	19.24	51.34
+Lubiszyn	14.95	52.78
+Sicienko	17.80	53.20
+Inowłódz	20.22	51.53
+Czarna	22.66	49.33
+Kęsowo	17.72	53.56
+Lądek	17.93	52.21
+Słupno	19.84	52.51
+Tarłów	21.71	51.00
+Żółkiewka	22.83	50.91
+Czermin	17.75	51.95
+Chorkówka	21.67	49.65
+Stupsk	20.44	53.02
+Krokowa	18.16	54.78
+Jeziorzany	22.28	51.60
+Santok	15.41	52.74
+Łączna	20.80	51.00
+Ciechocin	18.93	53.06
+Perzów	17.81	51.28
+Karnice	15.05	54.03
+Ciepielów	21.57	51.25
+Przelewice	15.08	53.10
+Korczew	22.61	52.35
+Nur	22.32	52.67
+Niedźwiada	22.69	51.54
+Kołaczkowo	17.62	52.22
+Rusinów	20.59	51.44
+Dębowa Łąka	19.10	53.26
+Kosakowo	18.48	54.59
+Kozubszczyzna	22.43	51.22
+Lutowiska	22.69	49.25
+Ojrzeń	20.54	52.77
+Sienno	21.48	51.09
+Szydłowo	16.61	53.16
+Kornowac	18.33	50.07
+Miączyn	23.50	50.74
+Korytnica	21.85	52.41
+Krzęcin	15.49	53.08
+Lipnica	17.41	54.00
+Rokitno	23.30	52.12
+Strzelce	19.41	52.31
+Trzebielino	17.09	54.20
+Bałtów	21.54	51.02
+Krzeszów	22.34	50.40
+Borki	22.52	51.72
+Czerniewice	20.16	51.65
+Łęka Opatowska	18.11	51.21
+Kampinos	20.46	52.27
+Brodnica	16.89	52.14
+Gnojno	20.85	50.60
+Abramów	22.32	51.46
+Kobylanka	14.87	53.34
+Sitno	23.36	50.75
+Kamiennik	17.15	50.57
+Wolanów	20.98	51.38
+Boniewo	18.89	52.47
+Czerwin	21.76	52.95
+Gołymin-Ośrodek	20.87	52.81
+Jastków	22.44	51.30
+Sobienie Jeziory	21.30	51.93
+Turośń Kościelna	23.06	53.01
+Wojaszówka	21.67	49.78
+Rokiciny	19.80	51.65
+Spiczyn	22.75	51.34
+Warnice	14.99	53.25
+Wartkowice	19.00	51.98
+Iłów	20.03	52.34
+Ręczno	19.85	51.19
+Troszyn	21.73	53.03
+Wieniawa	20.79	51.36
+Trojanów	21.81	51.69
+Lubochnia	20.05	51.61
+Zławieś Wielka	18.33	53.10
+Osiek Jasielski	21.49	49.64
+Wiślica	20.67	50.35
+Sosnowica	23.09	51.52
+Rzeczniów	21.44	51.13
+Parzęczew	19.21	51.95
+Świercze	20.76	52.67
+Przesmyki	22.58	52.27
+Świerzno	14.97	53.96
+Rościszewo	19.77	52.90
+Dzierzgowo	20.66	53.15
+Fabianki	19.11	52.72
+Borkowice	20.68	51.32
+Wietrzychowice	20.77	50.19
+Strzyżowice	22.44	51.05
+Górzno	21.71	51.85
+Bedlno	19.58	52.21
+Gierzwałd	20.09	53.54
+Stary Zamość	23.17	50.82
+Lgota Wielka	19.33	51.15
+Łanięta	19.28	52.36
+Miastków Kościelny	21.83	51.88
+Opinogóra Górna	20.72	52.91
+Osiek Mały	18.60	52.28
+Wodynie	21.96	52.04
+Zakrzew	22.59	50.89
+Rzgów Pierwszy	18.05	52.15
+Bielawy	19.66	52.08
+Szczutowo	19.57	52.94
+Tczów	21.45	51.33
+Stara Dąbrowa	15.14	53.42
+Biała	19.65	52.61
+Ruda Maleniecka	20.22	51.15
+Rybno	20.10	52.24
+Telatyn	23.84	50.53
+Wysokie	22.67	50.91
+Daszyna	19.18	52.16
+Fredropol	22.75	49.70
+Krzywcza	22.55	49.80
+Sadowie	21.37	50.85
+Tomaszkowice	20.10	49.98
+Niebylec	21.90	49.86
+Suchożebry	22.25	52.26
+Gizałki	17.77	52.04
+Ostrowite	18.04	52.38
+Siemień	22.77	51.63
+Kleszczewo	17.17	52.33
+Szydłowo	20.45	53.08
+Tuczępy	20.99	50.52
+Sadkowice	20.51	51.73
+Krynice	23.38	50.59
+Łopiennik Górny	23.02	51.04
+Bielice	14.73	53.20
+Jeziora Wielkie	18.27	52.53
+Winnica	20.94	52.64
+Przyłęk	21.75	51.31
+Kuślin	16.32	52.36
+Jakubów	21.68	52.22
+Bartniczka	19.60	53.25
+Będków	19.75	51.59
+Dominowo	17.36	52.29
+Radziejowice	20.55	52.01
+Płużnica	18.78	53.30
+Rudnik	22.97	50.88
+Baćkowice	21.23	50.79
+Rogowo	19.38	52.98
+Nowodwór	22.10	51.64
+Dąbrówka	21.30	52.48
+Drużbice	19.39	51.46
+Paradyż	20.11	51.31
+Klwów	20.64	51.53
+Mniszków	20.04	51.37
+Regimin	20.55	52.94
+Krzynowłoga Mała	20.79	53.16
+Przykona	18.61	51.98
+Sosnówka	23.34	51.75
+Stare Czarnowo	14.78	53.28
+Łaziska	21.88	51.14
+Obrazów	21.65	50.69
+Dorohusk	23.80	51.15
+Pokrzywnica	21.02	52.62
+Potok Wielki	22.22	50.79
+Krempna	21.50	49.51
+Pakosławice	17.37	50.54
+Puszcza Mariańska	20.35	51.98
+Zadzim	18.85	51.78
+Podedwórze	23.20	51.69
+Świerczów	17.76	50.96
+Nowe Ostrowy	19.19	52.30
+Blizanów	18.01	51.90
+Czernice Borowe	20.72	53.03
+Jaśliska	21.81	49.44
+Sypniewo	21.31	53.01
+Samborzec	21.65	50.65
+Dębowa Kłoda	23.01	51.59
+Żelechlinek	20.03	51.71
+Wiśniewo	20.35	53.06
+Miedzichowo	15.96	52.38
+Cisna	22.33	49.21
+Kazanów	21.47	51.28
+Maszewo	14.91	52.07
+Sułów	22.96	50.77
+Waśniów	21.22	50.90
+Wielka Nieszawka	18.51	53.00
+Czarnia	21.20	53.36
+Kije	20.57	50.61
+Nowogródek Pomorski	15.03	52.91
+Łoniów	21.53	50.56
+Łęki Szlacheckie	19.80	51.19
+Brzuze	19.26	53.05
+Topólka	18.71	52.50
+Kraśniczyn	23.35	50.93
+Olszanka	17.48	50.80
+Dzierzążnia	20.23	52.63
+Bobrowo	19.27	53.29
+Krasiczyn	22.65	49.78
+Olszówka	18.86	52.19
+Bytoń	18.60	52.56
+Baruchowo	19.26	52.49
+Siemiątkowo	20.03	52.88
+Gręboszów	20.78	50.25
+Skąpe	15.46	52.15
+Dąbie	15.15	52.01
+Kawęczyn	18.53	51.91
+Poświętne	20.36	51.53
+Czarnocin	20.52	50.34
+Dalików	19.12	51.88
+Kołbaskowo	14.44	53.34
+Opatowiec	20.72	50.24
+Prażmów	20.95	51.94
+Załuski	20.53	52.51
+Borowie	21.77	51.95
+Brochów	20.26	52.32
+Chynów	21.08	51.90
+Lipnik	21.49	50.73
+Kocierzew Południowy	20.02	52.22
+Trzydnik Duży	22.13	50.85
+Borzechów	22.28	51.09
+Grabica	19.53	51.48
+Strachówka	21.64	52.43
+Brójce	19.65	51.66
+Kończyce	22.15	50.43
+Sławno	20.14	51.39
+Serniki	22.66	51.44
+Wierzbinek	18.51	52.44
+Sabnie	22.31	52.50
+Płoniawy-Bramura	21.07	52.98
+Wierzbno	21.86	52.31
+Góra Świętej Małgorzaty	19.32	52.06
+Radzanów	20.86	51.56
+Uścimów Stary	22.96	51.47
+Grębków	21.91	52.27
+Regnów	20.39	51.75
+Wróblew	18.61	51.61
+Zakrzew	21.00	51.44
+Wieczfnia Kościelna	20.48	53.20
+Promna	20.96	51.68
+Wojciechowice	21.59	50.84
+Chrostkowo	19.25	52.94
+Kuczbork-Osada	20.05	53.09
+Mochowo	19.56	52.77
+Łubnice	21.15	50.41
+Domanice	22.18	52.04
+Imielno	20.45	50.59
+Krzyżanów	19.46	52.18
+Rzewnie	21.34	52.84
+Poświętne	21.42	52.33
+Smyków	20.40	51.04
+Słupia	20.14	51.01
+Chąśno	19.94	52.20
+Szelków	21.22	52.83
+Oporów	19.56	52.26
+Ostrówek	22.61	51.58
+Stara Błotnica	20.97	51.55
+Chotcza	21.78	51.24
+Joniec	20.58	52.60
+Bulkowo	20.12	52.54
+Gorzków	23.01	50.95
+Jakubowice Murowane	22.63	51.27
+Wodzierady	19.15	51.72
+Gzy	20.94	52.74
+Młynarze	21.41	52.95
+Naruszewo	20.35	52.53
+Pacyna	19.71	52.30
+Wilków	21.88	51.26
+Aleksandrów	19.99	51.27
+Kowiesy	20.42	51.89
+Paprotnia	22.47	52.30
+Bielany	22.25	52.34
+Czerwonka	21.21	52.89
+Kawęczyn Nowy	20.25	51.89
+Belsk Duży	20.81	51.83
+Bodzechów	21.44	50.91
+Dziadkowice	22.92	52.56
+Dzierzkowice	22.07	50.96
+Janów	23.23	53.47
+Jemielno	16.54	51.52
+Kozielice	14.82	53.11
+Krzymów	18.43	52.19
+Książki	19.07	53.33
+Lipkowo	22.56	54.00
+Liw	21.97	52.38
+Mirów	21.03	51.20
+Perlejewo	22.56	52.57
+Pniewy	20.75	51.91
+Popów	18.93	51.04
+Rossosz	23.14	51.86
+Rutki	22.43	53.10
+Tuczna	23.43	51.88
+Wyszki	22.98	52.84
+Zalesie	23.36	52.04

@@ -1,0 +1,2158 @@
+Wien	16.37	48.21	Vienna Vienne
+Graz	15.45	47.07
+Linz	14.29	48.31
+Salzburg	13.04	47.80	Salzbourg
+Innsbruck	11.39	47.26
+Klagenfurt am Wörthersee	14.31	46.62
+Villach	13.86	46.61
+Dornbirn	9.74	47.41
+Wiener Neustadt	16.23	47.80
+Steyr	14.42	48.04
+Feldkirch	9.60	47.23
+Bregenz	9.75	47.50
+Baden	16.23	48.01
+Lustenau	9.66	47.43
+Sankt Pölten	15.63	48.20
+Mödling	16.29	48.09
+Wels	14.03	48.17
+Hohenems	9.68	47.37
+Stockerau	16.22	48.38
+Straßgang	15.40	47.03
+Klosterneuburg	16.33	48.31
+Amstetten	14.87	48.12
+Telfs	11.07	47.31
+Perchtoldsdorf	16.27	48.12
+Krems an der Donau	15.61	48.41
+Wörgl	12.06	47.49
+Schwaz	11.71	47.35
+Bludenz	9.82	47.15
+Hard	9.68	47.48
+Hall in Tirol	11.52	47.28
+Gmunden	13.80	47.92
+Korneuburg	16.33	48.35
+Spittal an der Drau	13.50	46.80
+Tulln	16.06	48.33
+Schwechat	16.47	48.13
+Ried im Innkreis	13.49	48.21
+Brunn am Gebirge	16.28	48.11
+Rankweil	9.64	47.27
+Lienz	12.77	46.83
+Knittelfeld	14.82	47.22
+Götzis	9.63	47.33
+Neunkirchen	16.08	47.72
+Gänserndorf	16.72	48.34
+Traun	14.24	48.22
+Sankt Veit an der Glan	14.36	46.77
+Imst	10.74	47.25
+Lauterach	9.73	47.48
+Strasshof an der Nordbahn	16.67	48.32
+Laakirchen	13.82	47.98
+Kufstein	12.17	47.58
+Enns	14.48	48.21
+Purkersdorf	16.18	48.21
+Gerasdorf bei Wien	16.47	48.29
+Sankt Johann in Tirol	12.42	47.52
+Viktring	14.27	46.59
+Wiener Neudorf	16.31	48.08
+Voitsberg	15.15	47.04
+Sankt Valentin	14.52	48.17
+Weiz	15.62	47.22
+Eisenstadt	16.52	47.85
+Rum	11.45	47.28
+Guntramsdorf	16.31	48.05
+Bruck an der Mur	15.28	47.42
+Neu-Guntramsdorf	16.32	48.06
+Berndorf	16.11	47.95
+Attnang-Puchheim	13.72	48.01
+Maria Enzersdorf	16.28	48.10
+Saalfelden am Steinernen Meer	12.85	47.43
+Deutsch-Wagram	16.57	48.30
+Leibnitz	15.54	46.78
+Judenburg	14.67	47.17
+Wolfurt	9.75	47.47
+Deutschlandsberg	15.22	46.82
+Finkenstein am Faaker See	13.93	46.58
+Marchtrenk	14.11	48.19
+Kitzbühel	12.39	47.45
+Leoben	15.09	47.38
+Neusiedl am See	16.84	47.95
+Zirl	11.24	47.27
+Langenzersdorf	16.36	48.30
+Höchst	9.64	47.46
+Wattens	11.59	47.29
+Seiersberg	15.40	47.00
+Trofaiach	15.01	47.43
+Landeck	10.57	47.14
+Zell am See	12.80	47.32
+Vorchdorf	13.92	48.00
+Bad Vöslau	16.21	47.97
+Bischofshofen	13.22	47.42
+Haid	14.25	48.20
+Kottingbrunn	16.23	47.95
+Freistadt	14.50	48.51
+Ternitz	16.04	47.72
+Oberwart	16.21	47.29
+Hallein	13.10	47.68
+Jenbach	11.77	47.39
+Absam	11.51	47.30
+Vösendorf	16.34	48.12
+Sankt Martin	14.27	48.23
+Bruck an der Leitha	16.77	48.02
+Hollabrunn	16.08	48.55
+Gratkorn	15.35	47.13
+Völs	11.33	47.25
+Reutte	10.72	47.48
+Altach	9.65	47.35
+Groß-Enzersdorf	16.55	48.20
+Traiskirchen	16.29	48.01
+Liezen	14.23	47.57
+Kremsmünster	14.13	48.05
+Mattersburg	16.40	47.73
+Hainburg an der Donau	16.95	48.15
+Wilhelmsburg	15.61	48.11
+Mattighofen	13.15	48.11
+Hafendorf	15.32	47.46
+Gallneukirchen	14.42	48.35
+Mistelbach	16.58	48.57
+Frastanz	9.63	47.22
+Gleisdorf	15.71	47.11
+Hörbranz	9.75	47.55
+Fürstenfeld	16.08	47.05
+Neuhofen an der Krems	14.23	48.14
+Pressbaum	16.08	48.18
+Lichtenegg	14.00	48.15
+Pöllau	15.83	47.30
+Mürzzuschlag	15.67	47.61
+Kirchbichl	12.10	47.52
+Micheldorf in Oberösterreich	14.13	47.88
+Breitenfurt bei Wien	16.15	48.13
+Perg	14.63	48.25
+Oberndorf bei Salzburg	12.93	47.95
+Wimpassing	13.98	48.17
+Lochau	9.75	47.53
+Hart	14.26	48.27
+Deuchendorf	15.32	47.47
+Horn	15.66	48.66
+Pinkafeld	16.12	47.37
+Mühlau	11.40	47.28
+Neuzeug	14.33	48.05
+Himberg	16.43	48.08
+Wölfnitz	14.26	46.67
+Bad Hall	14.21	48.04
+Haag	14.27	48.27
+Kirchberg in Tirol	12.32	47.45
+Ebreichsdorf	16.41	47.96
+Kindberg	15.45	47.50
+Kalsdorf bei Graz	15.48	46.97
+Axams	11.28	47.23
+Leopoldsdorf	16.39	48.12
+Sollenau	16.25	47.90
+Hart bei Graz	15.52	47.04
+Gablitz	16.15	48.23
+Nüziders	9.80	47.17
+Henndorf am Wallersee	13.18	47.90
+Schärding	13.44	48.45
+Leobersdorf	16.22	47.93
+Bürmoos	12.92	47.98
+Feldbach	15.89	46.95
+Pottschach	16.01	47.70
+Eggendorf	16.32	47.86
+Laa an der Thaya	16.38	48.72
+Langenlois	15.67	48.47
+Neustift im Stubaital	11.32	47.12
+Gloggnitz	15.94	47.67
+Sankt Johann im Pongau	13.20	47.35
+Parndorf	16.86	48.00
+Gmünd	14.98	48.77
+Leonding	14.25	48.28
+Völkermarkt	14.63	46.66
+Oberwaltersdorf	16.32	47.98
+Längenfeld	10.97	47.07
+Möllersdorf	16.31	48.03
+Koblach	9.60	47.33
+Vasoldsberg	15.56	47.02
+Neudörfl	16.30	47.80
+Grieskirchen	13.83	48.23
+Pottendorf	16.38	47.90
+Kirchdorf an der Krems	14.12	47.91
+Altmünster	13.76	47.90
+Zeltweg	14.75	47.18
+Neumarkt am Wallersee	13.23	47.95
+Mils bei Solbad Hall	11.53	47.28
+Köflach	15.08	47.07
+Nenzing	9.71	47.18
+Kössen	12.41	47.67
+Ferlach	14.30	46.53
+Ybbs an der Donau	15.08	48.17
+Landskron	13.88	46.62
+Thalheim bei Wels	14.03	48.15
+Felixdorf	16.24	47.88
+Fieberbrunn	12.54	47.48
+Waidhofen an der Thaya	15.28	48.82
+Schwanenstadt	13.78	48.06
+Spielberg bei Knittelfeld	14.78	47.22
+Altenmarkt im Pongau	13.42	47.38
+Scheibbs	15.17	48.00
+Altheim	13.23	48.25
+Braunau am Inn	13.04	48.26
+Bärnbach	15.13	47.07
+Hartberg	15.97	47.28
+Wieselburg	15.13	48.13
+Ebensee	13.78	47.81
+Oberalm	13.10	47.70
+Wolkersdorf im Weinviertel	16.52	48.38
+Bisamberg	16.35	48.33
+Eferding	14.02	48.31
+Walding	14.16	48.35
+Puch bei Hallein	13.09	47.72
+Götzens	11.31	47.24
+Eisenerz	14.88	47.53
+Mäder	9.62	47.35
+Bad Schallerbach	13.92	48.23
+Sierning	14.31	48.04
+Bad Gastein	13.13	47.12
+Thaur	11.48	47.29
+Obertrum am See	13.08	47.94
+Schwarzach	9.76	47.45
+Seebach	13.87	46.62
+Sankt Stefan im Rosental	15.71	46.90
+Gainfarn	16.19	47.96
+Zwettl Stadt	15.17	48.61
+Gumpoldskirchen	16.28	48.05
+Schwertberg	14.58	48.27
+Fußach	9.66	47.48
+Gols	16.91	47.90
+Grossarl	13.20	47.23
+Grünburg	14.26	47.97
+Schruns	9.92	47.08
+Waidhofen an der Ybbs	14.77	47.96
+Vöcklabruck	13.66	48.00
+Melk	15.33	48.23
+Sankt Veit im Pongau	13.15	47.33
+Sankt Georgen an der Gusen	14.45	48.27
+Gunskirchen	13.95	48.13
+Kundl	11.98	47.47
+Strasswalchen	13.26	47.98
+Volders	11.57	47.28
+Grödig	13.04	47.74
+Mondsee	13.35	47.86
+Gratwein	15.32	47.12
+Taxach	13.07	47.73
+Mayrhofen	11.87	47.17
+Haidershofen	14.46	48.08
+Westendorf	12.21	47.43
+Stadl-Traun	13.86	48.08
+Trumau	16.34	47.99
+Söll	12.19	47.50
+Wals	12.97	47.78
+Neualm	13.09	47.69
+Seekirchen am Wallersee	13.13	47.90
+Inzing	11.20	47.27
+Hof bei Salzburg	13.21	47.82
+Pichling bei Köflach	15.07	47.05
+Murau	14.17	47.11
+Tribuswinkel	16.27	48.01
+Althofen	14.47	46.87
+Pöchlarn	15.20	48.20
+Schwarzach im Pongau	13.15	47.32
+Tamsweg	13.81	47.13
+Wördern	16.21	48.33
+Theresienfeld	16.23	47.85
+Hinterbrühl	16.25	48.09
+Gramatneusiedl	16.49	48.03
+Pfaffstätten	16.26	48.02
+Traisen	15.60	48.03
+Schladming	13.69	47.39
+Seefeld in Tirol	11.19	47.33
+Neufeld an der Leitha	16.38	47.87
+Seitenstetten Markt	14.65	48.03
+Voldöpp	11.88	47.44
+Ludesch	9.78	47.20
+Ternberg	14.36	47.95
+Burgfried	13.11	47.68
+Mauerbach	16.17	48.25
+Mannersdorf am Leithagebirge	16.60	47.97
+Münster	11.83	47.42
+Göfis	9.63	47.23
+Untere Fellach	13.83	46.63
+Kapfenberg	15.29	47.44
+Weyer	14.66	47.86
+Vomp	11.68	47.33
+Lambach	13.87	48.09
+Kaltenleutgeben	16.20	48.12
+Bürs	9.80	47.15
+Krumpendorf	14.22	46.63
+Mattsee	13.10	47.97
+Schrems	15.07	48.78
+Alberschwende	9.83	47.45
+Kierling	16.28	48.31
+Ober-Grafendorf	15.55	48.15
+Ottensheim	14.17	48.33
+Asten	14.42	48.22
+Weidling	16.31	48.29
+Sankt Florian	14.38	48.21
+Kaprun	12.76	47.27
+Lieboch	15.34	46.97
+Kittsee	17.06	48.09
+Zams	10.59	47.16
+Rannersdorf	16.46	48.13
+Doppl	14.25	48.25
+Leitring	15.56	46.78
+Seeboden	13.51	46.82
+Fernitz	15.50	46.97
+Langenwang	15.62	47.57
+Klaus	9.65	47.31
+Katzelsdorf	16.27	47.78
+Frohnleiten	15.32	47.27
+Eggenburg	15.82	48.64
+Ebergassing	16.52	48.05
+Loosdorf	15.40	48.20
+Krieglach	15.56	47.55
+Timelkam	13.61	48.00
+Rechnitz	16.44	47.30
+Ebbs	12.22	47.63
+Oedt	14.21	48.21
+Oberperfuss	11.25	47.24
+Fulpmes	11.35	47.15
+Priel	14.83	46.83
+Ennsdorf	14.50	48.21
+Fliess	10.62	47.12
+Gröbming	13.90	47.44
+Hornstein	16.44	47.88
+Sankt Dionysen	14.25	48.22
+Münchendorf	16.38	48.03
+Biedermannsdorf	16.35	48.08
+Steyregg	14.37	48.29
+Sankt Georgen im Attergau	13.48	47.94
+Lenzing	13.61	47.97
+Wienersdorf	16.29	48.01
+Elixhausen	13.07	47.87
+Siegendorf im Burgenland	16.54	47.78
+Bad Hofgastein	13.10	47.17
+Herzogenburg	15.69	48.28
+Siezenheim	12.99	47.82
+Pöttsching	16.37	47.80
+Fohnsdorf	14.68	47.20
+Hausmannstätten	15.51	46.99
+Mautern	15.58	48.39
+Reding	14.85	46.82
+Purbach am Neusiedler See	16.70	47.91
+Frauenkirchen	16.93	47.84
+Haselbach	13.06	48.25
+Andorf	13.57	48.37
+Pregarten	14.53	48.35
+Feldkirchen in Kärnten	14.10	46.72
+Unterwaltersdorf	16.42	47.95
+Ellmau	12.30	47.51
+Laxenburg	16.36	48.07
+Kematen in Tirol	11.27	47.25
+Strassengel	15.33	47.12
+Lassnitzhöhe	15.58	47.07
+Ramsau am Dachstein	13.66	47.42
+Leobendorf	16.32	48.38
+Forchtenstein	16.35	47.71
+Kirchdorf in Tirol	12.45	47.56
+Sankt Wolfgang im Salzkammergut	13.45	47.74
+Zistersdorf	16.76	48.54
+Deutschkreutz	16.63	47.60
+Seewalchen	13.58	47.95
+Bad Häring	12.12	47.51
+Bergheim	13.03	47.83
+Haag	14.57	48.11
+Pörtschach am Wörthersee	14.15	46.64
+Traismauer	15.73	48.35
+Dürnau	13.64	48.00
+Hohenau	16.90	48.60
+Niederndorf	12.22	47.65
+Lichtenwörth	16.30	47.83
+Bruckneudorf	16.78	48.02
+Güssing	16.32	47.06
+Steinach am Brenner	11.47	47.08
+Blindenmarkt	14.99	48.13
+Rohrbach bei Mattersburg	16.43	47.71
+Satteins	9.67	47.22
+Wiesen	16.34	47.74
+Mitterndorf an der Fischa	16.47	48.00
+Aldrans	11.45	47.25
+Puchberg am Schneeberg	15.91	47.79
+Weigelsdorf	16.40	47.95
+Puchenau	14.24	48.31
+Stegersbach	16.17	47.17
+Wildon	15.52	46.88
+Bad Erlach	16.21	47.73
+Hopfgarten im Brixental	12.16	47.45
+Brixen im Thale	12.25	47.45
+Euratsfeld	14.93	48.08
+Sankt Margarethen im Burgenland	16.61	47.80
+Vandans	9.87	47.10
+Kematen an der Ybbs	14.76	48.03
+Poysdorf	16.63	48.67
+Böheimkirchen	15.76	48.20
+Fügen	11.85	47.35
+Grossgmain	12.91	47.72
+Steinbrunn	16.42	47.83
+Grosspetersdorf	16.32	47.24
+Purgstall	15.13	48.06
+Pfunds	10.55	46.97
+Ehrwald	10.92	47.40
+Heidenreichstein	15.12	48.87
+Elsbethen	13.08	47.76
+Hirtenberg	16.18	47.93
+Wöllersdorf	16.17	47.87
+Andelsbuch	9.89	47.41
+Ebenfurth	16.37	47.88
+Alpbach	11.94	47.40
+Neukirchen	13.71	47.88
+Zell	12.15	47.58
+Buch in Tirol	11.75	47.37
+Eugendorf	13.13	47.87
+Gössendorf	15.49	47.00
+Silz	10.93	47.27
+Sulz	9.65	47.29
+Berndorf	15.27	47.42
+Niklasdorf	15.15	47.38
+Schwoich	12.14	47.55
+Pottenstein	16.09	47.96
+Radfeld	11.91	47.45
+Retz	15.95	48.76
+Matrei in Osttirol	12.53	47.00
+Weerberg	11.67	47.30
+Reiterndorf	13.63	47.70
+Haus im Ennstal	13.77	47.41
+Maurach	11.75	47.42
+Kritzendorf	16.30	48.33
+Sankt Lorenzen im Mürztal	15.37	47.48
+Igls	11.41	47.23
+Debant	12.82	46.83
+Hörtendorf	14.40	46.63
+Molln	14.26	47.89
+Kaindorf an der Sulm	15.54	46.79
+Rohrbach in Oberösterreich	13.99	48.57
+Haiming	10.88	47.25
+Weiden am See	16.87	47.93
+Thalgau	13.25	47.84
+Egg	9.90	47.43
+Sankt Martin	15.28	47.45
+Endach	12.16	47.57
+Radstadt	13.45	47.38
+Pasching	14.20	48.26
+Trieben	14.49	47.49
+Königstetten	16.14	48.30
+Schlins	9.70	47.20
+Oetz	10.90	47.20
+Windischgarsten	14.33	47.72
+Leopoldsdorf im Marchfelde	16.69	48.22
+Gralla	15.56	46.81
+Pottenbrunn	15.70	48.23
+Bludesch	9.73	47.20
+Illmitz	16.80	47.76
+Mauerkirchen	13.13	48.19
+Leutasch	11.14	47.37
+Lassee	16.82	48.22
+Schattendorf	16.51	47.71
+Wolfern	14.37	48.08
+Werndorf	15.49	46.92
+Jennersdorf	16.14	46.94
+Pernitz	15.96	47.90
+Bartholomäberg	9.90	47.08
+Gießhübl	16.23	48.10
+Velden am Wörthersee	14.04	46.61
+Freindorf	14.30	48.23
+Ranshofen	13.02	48.23
+Krumbach Markt	16.19	47.52
+Rietz	11.03	47.29
+Deutschfeistritz	15.34	47.20
+Markt Piesting	16.13	47.87
+Wagnitz	15.47	46.98
+Andau	17.03	47.77
+Garsten	14.41	48.02
+Mauer bei Amstetten	14.80	48.10
+Wagna	15.56	46.77
+Biberbach	14.71	48.03
+Mörbisch am See	16.67	47.75
+Thal	15.36	47.08
+Sistrans	11.45	47.23
+Zurndorf	17.00	47.98
+Meiningen	9.58	47.30
+Dietersdorf	14.67	47.20
+Mönchhof	16.94	47.88
+Ernsthofen	14.48	48.13
+Spillern	16.25	48.38
+Thüringen	9.77	47.20
+Bad Sauerbrunn	16.33	47.77
+Weistrach	14.58	48.05
+Pirka	15.38	47.00
+Rottenmann	14.35	47.52
+Sölden	11.00	46.97
+Schafwiesen	14.07	48.17
+Marchegg	16.91	48.26
+Unterpremstätten	15.40	46.96
+Tschagguns	9.90	47.08
+Oberndorf in Tirol	12.38	47.50
+Raaba	15.50	47.03
+Achenkirch	11.71	47.53
+Frankenmarkt	13.42	47.98
+Reith im Alpbachtal	11.88	47.42
+Schwadorf	16.58	48.07
+Hörsching	14.18	48.23
+Glanegg	13.00	47.75
+Ostermiething	12.83	48.05
+Oberndorf in der Ebene	15.69	48.27
+Fritzens	11.59	47.31
+Breitenbach am Inn	11.97	47.48
+Admont	14.46	47.58
+Viehhausen	12.98	47.78
+Podersdorf am See	16.84	47.85
+Maria Lanzendorf	16.42	48.10
+Gföhl	15.48	48.52
+Frankenburg	13.49	48.07
+Nassereith	10.83	47.32
+Bad Fischau	16.17	47.83
+Vöcklamarkt	13.48	48.00
+Lechaschau	10.71	47.49
+Kappl	10.38	47.07
+Bramberg am Wildkogel	12.34	47.27
+Rohrendorf bei Krems	15.66	48.42
+Absdorf	15.98	48.40
+Orth an der Donau	16.70	48.15
+Gaming	15.09	47.93
+Arnoldstein	13.71	46.55
+Burgfried	14.30	48.52
+Weiler	9.65	47.30
+Marz	16.42	47.72
+Grein	14.86	48.23
+Grünau im Almtal	13.96	47.85
+Trausdorf an der Wulka	16.56	47.81
+Piesendorf	12.72	47.29
+Sankt Michael im Lungau	13.63	47.10
+Oberau	12.05	47.44
+Grosshöflein	16.48	47.84
+Weissach	12.16	47.57
+Wenns	10.73	47.17
+Hausmening	14.81	48.07
+Sieghartskirchen	16.01	48.26
+Sankt Peter in der Au Markt	14.62	48.04
+Fisching	14.43	48.22
+Mühldorf bei Feldbach	15.91	46.94
+Mank	15.34	48.11
+Natters	11.37	47.23
+Oberpullendorf	16.50	47.50
+Waidring	12.57	47.58
+Enzersdorf an der Fischa	16.61	48.09
+Golling an der Salzach	13.17	47.60
+Wolfsbach	14.67	48.07
+Oberhausen	16.59	48.18
+Wallsee	14.72	48.17
+Bezau	9.90	47.38
+Riezlern	10.19	47.36
+Groß-Siegharts	15.40	48.79
+Bad Goisern	13.62	47.64
+Diemlach	15.27	47.44
+Unterlangkampfen	12.10	47.55
+Wallern an der Trattnach	13.95	48.23
+Schönkirchen-Reyersdorf	16.69	48.35
+Stattersdorf	15.63	48.18
+Wartberg	15.48	47.53
+Pitten	16.18	47.72
+Friesach	14.41	46.96
+Peggau	15.35	47.20
+Mannswörth	16.51	48.15
+Sommerein	16.65	47.98
+Ansfelden	14.29	48.21
+Kennelbach	9.77	47.48
+Wulkaprodersdorf	16.50	47.80
+Röthis	9.65	47.29
+Tux	11.73	47.16
+Bad Sankt Leonhard im Lavanttal	14.79	46.96
+Breitenbrunn	16.73	47.94
+Mitterdorf im Mürztal	15.52	47.53
+Aschach an der Donau	14.02	48.36
+Auersthal	16.64	48.37
+Stans	11.72	47.37
+Hainfeld	15.77	48.03
+Rust	16.67	47.80
+Bad Ischl	13.62	47.71
+Bergland	15.19	48.16
+Maishofen	12.80	47.37
+Gars am Kamp	15.65	48.59
+Steinabrückl	16.20	47.87
+Penz	14.48	48.03
+Halbturn	16.98	47.87
+Arzl im Pitztal	10.76	47.21
+Tarrenz	10.77	47.27
+Stainach	14.11	47.53
+Brixlegg	11.88	47.43
+Mittersill	12.48	47.28
+Lanzendorf	16.45	48.11
+Gallspach	13.81	48.21
+Stumm	11.89	47.29
+Kuchl	13.14	47.63
+Rinn	11.50	47.25
+Strassham	14.15	48.28
+Hagenbrunn	16.40	48.33
+Lamprechtshausen	12.95	47.99
+Münzkirchen	13.57	48.48
+Zeillern	14.81	48.13
+Au an der Traun	14.11	48.18
+Mieders	11.38	47.17
+Oberhofen im Inntal	11.08	47.30
+Schwarzenberg	9.85	47.41
+Radenthein	13.71	46.80
+Aschau im Zillertal	11.90	47.27
+Kleinedling	14.83	46.81
+Umhausen	10.93	47.14
+Ampass	11.46	47.26
+Gaißau	9.60	47.47
+Prutz	10.67	47.08
+Liesingtal	15.01	47.35
+Teesdorf	16.28	47.95
+Kirchberg am Wechsel	15.99	47.61
+Sankt Ulrich am Pillersee	12.57	47.53
+Aspang Markt	16.08	47.55
+Anif	13.07	47.75
+Großweikersdorf	15.98	48.47
+Donnerskirchen	16.65	47.89
+Georgenberg	13.15	47.63
+Eggersdorf bei Graz	15.60	47.12
+Adlwang	14.22	47.99
+Lunz am See	15.03	47.86
+Roppen	10.82	47.22
+Matzen	16.70	48.40
+Gosau	13.53	47.58
+Hönigsberg	15.65	47.58
+Sankt Leonhard	13.86	46.63
+Uttendorf	12.57	47.28
+Gschwandt	13.85	47.94
+Aigen im Mühlkreis	13.97	48.65
+Grambach	15.50	47.01
+Moosbrunn	16.45	48.02
+Schlierbach	14.12	47.94
+Nickelsdorf	17.07	47.94
+Ferschnitz	14.98	48.09
+Eben im Pongau	13.40	47.40
+Bad Deutsch-Altenburg	16.91	48.13
+St Anton am Arlberg	10.26	47.13
+Apetlon	16.83	47.74
+Zell am Ziller	11.88	47.23
+Saalbach	12.64	47.39
+Leonstein	14.23	47.90
+Pucking	14.19	48.19
+Dürnkrut	16.85	48.47
+Windhag	14.80	47.98
+Sankt Pantaleon	14.57	48.21
+Zwölfaxing	16.46	48.11
+Sankt Stefan	14.85	46.81
+Maria Lankowitz	15.07	47.06
+Oggau	16.67	47.83
+Hall bei Admont	14.46	47.59
+Untersiebenbrunn	16.73	48.25
+Sankt Paul im Levanttal	14.88	46.70
+Matzendorf	16.21	47.89
+Schwendau	11.86	47.20
+Plankenau	13.19	47.33
+Esch	13.09	47.84
+Ybbsitz	14.89	47.95
+Feistritz an der Drau	13.66	46.70
+Seyring	16.48	48.33
+Obersiebenbrunn	16.71	48.27
+Günselsdorf	16.26	47.94
+Kumberg	15.53	47.16
+Aschbach Markt	14.75	48.07
+Obersdorf	16.52	48.37
+Wallern im Burgenland	16.94	47.73
+Wolfsgraben	16.12	48.16
+Schönwies	10.66	47.20
+Gresten	15.03	47.99
+Sankt Andrä vor dem Hagenthale	16.21	48.32
+Reisenberg	16.52	47.99
+Haslach an der Mühl	14.04	48.58
+Rudersdorf	16.12	47.05
+Hagenberg im Mühlkreis	14.52	48.37
+Klausen-Leopoldsdorf	16.02	48.09
+Schörfling	13.60	47.95
+Aschach an der Steyr	14.34	48.01
+Neumarkt in Steiermark	14.43	47.07
+Rosental an der Kainach	15.12	47.05
+Stainz	15.27	46.89
+Fehring	16.01	46.94
+Neufurth	14.81	48.08
+Reith bei Kitzbühel	12.35	47.47
+Gaweinstal	16.59	48.48
+Hadersdorf am Kamp	15.72	48.45
+Ziersdorf	15.93	48.53
+Ratzersdorf an der Traisen	15.67	48.23
+Aschau	11.90	47.27
+Birkfeld	15.68	47.35
+Obernberg am Inn	13.33	48.32
+Kolsass	11.63	47.30
+Feldkirchen bei Graz	15.45	47.02
+Tullnerbach-Lawies	16.09	48.19
+Gaaden	16.20	48.05
+Traunkirchen	13.79	47.84
+Pamhagen	16.91	47.70
+Riedlingsdorf	16.13	47.35
+Schalchen	13.16	48.12
+Kronstorf	14.46	48.14
+Ramsau im Zillertal	11.88	47.20
+Wimpassing im Schwarzatale	16.03	47.70
+Muntlix	9.66	47.28
+Kematen an der Krems	14.19	48.11
+Jois	16.80	47.96
+Mariapfarr	13.75	47.15
+Mittelberg	10.17	47.35
+Glasenbach	13.08	47.77
+Furth bei Göttweig	15.61	48.37
+Losenstein	14.44	47.92
+Sillian	12.42	46.75
+Neulengbach	15.90	48.20
+Sautens	10.87	47.20
+Anthering	13.02	47.88
+Weitra	14.88	48.70
+Gramastetten	14.19	48.38
+Judendorf	15.35	47.12
+Maria Neustift	14.60	47.93
+Mutters	11.38	47.23
+Tiefgraben	13.31	47.87
+Jochberg	12.42	47.38
+Breitenau	16.14	47.73
+Niederalm	13.06	47.73
+Gamlitz	15.55	46.72
+Fels am Wagram	15.82	48.43
+Werfen	13.19	47.48
+Hittisau	9.96	47.46
+Lech	10.14	47.21
+Ufer	14.50	48.25
+Naarn im Machlande	14.61	48.23
+Haiden	13.57	47.72
+Luftenberg an der Donau	14.41	48.27
+Kirchschlag in der Buckligen Welt	16.28	47.50
+Prinzersdorf	15.52	48.20
+Sankt Lorenz	13.35	47.83
+Straß in Steiermark	15.62	46.73
+Hellmonsödt	14.30	48.43
+Kainbach	15.52	47.08
+Hof am Leithaberge	16.58	47.95
+Wimpassing an der Leitha	16.43	47.92
+Pischelsdorf in der Steiermark	15.81	47.17
+Nauders	10.50	46.89
+Hennersdorf	16.36	48.11
+Weer	11.64	47.30
+Harland	15.64	48.16
+Obdach	14.68	47.07
+Ernstbrunn	16.35	48.53
+Zell-Arzberg	14.79	47.95
+Hermagor	13.37	46.63
+Vils	10.63	47.55
+Tragwein	14.62	48.33
+Ötztal-Bahnhof	10.85	47.23
+Erpersdorf	15.92	48.34
+Mureck	15.77	46.71
+Neckenmarkt	16.55	47.60
+Kühnsdorf	14.64	46.62
+Fuschl am See	13.30	47.80
+Fürnitz	13.82	46.56
+Götzendorf an der Leitha	16.58	48.02
+Brückl	14.54	46.75
+Hartmannsdorf	15.84	47.05
+Bad Gleichenberg	15.91	46.88
+Kaltenbach	13.61	47.71
+Wiesmath	16.28	47.62
+Pettenbach	14.02	47.96
+Mariatal	11.87	47.45
+Mühldorf	13.95	47.90
+Sierndorf	16.17	48.43
+Nöstlbach	14.25	48.17
+Kötschach	13.01	46.68
+Stams	10.98	47.28
+Kemeten	16.15	47.25
+Berg	14.25	48.29
+Hausleiten	16.10	48.38
+Passail	15.52	47.28
+Pöls	14.58	47.22
+Sankt Marien	14.28	48.15
+Schlitters	11.84	47.38
+Grünbach am Schneeberg	15.99	47.80
+Groß-Engersdorf	16.57	48.36
+Peuerbach	13.77	48.35
+Waldprechting	13.12	47.90
+Alland	16.08	48.06
+Schönau an der Triesting	16.25	47.93
+Lingenau	9.92	47.45
+Sankt Gallenkirch	9.97	47.02
+Adnet	13.13	47.70
+Lengfelden	13.05	47.85
+Heiligenkreuz am Waasen	15.59	46.96
+Obermieming	10.98	47.30
+Sankt Oswald bei Freistadt	14.58	48.50
+Schweinbach	14.42	48.34
+Sulzberg	9.91	47.52
+Olbendorf	16.20	47.18
+Scheffau am Wilden Kaiser	12.25	47.53
+Schalchham	13.67	48.00
+Markersdorf an der Pielach	15.50	48.18
+Tattendorf	16.30	47.95
+Türnitz	15.49	47.93
+Sankt Leonhard am Forst	15.28	48.14
+Tristach	12.79	46.82
+Prottes	16.74	48.39
+Sankt Marein im Mürztal	15.37	47.47
+Wolfau	16.10	47.25
+Spital am Pyhrn	14.34	47.66
+Abtissendorf	15.46	47.00
+Raab	13.65	48.35
+Wagrain	13.67	48.01
+Hutten	15.99	48.18
+Tillmitsch	15.52	46.81
+Maria-Anzbach	15.93	48.19
+Breitenwang	10.73	47.49
+Eibiswald	15.25	46.69
+Munderfing	13.18	48.07
+Litschau	15.04	48.94
+Birgitz	11.30	47.24
+Angern an der March	16.83	48.38
+Langenlebarn-Oberaigen	16.11	48.33
+Achau	16.39	48.08
+Lengenfeld	15.60	48.47
+Langen	9.82	47.52
+Scharnitz	11.26	47.39
+Finkenstein	13.87	46.56
+Neukirchen am Großvenediger	12.28	47.25
+Grinzens	11.25	47.23
+Grins	10.51	47.14
+Müllendorf	16.46	47.84
+Bleiburg/Pliberk	14.80	46.59
+Strobl	13.48	47.72
+Vigaun	13.13	47.67
+Schützen am Gebirge	16.62	47.85
+Semriach	15.40	47.22
+Göllersdorf	16.12	48.49
+Dietach	14.42	48.09
+Stoob	16.48	47.53
+Alkoven	14.11	48.29
+Horitschon	16.55	47.59
+Allentsteig	15.33	48.70
+Wartberg an der Krems	14.12	47.99
+Sankt Ulrich bei Steyr	14.44	48.02
+Bad Zell	14.67	48.35
+Neumarkt im Hausruckkreis	13.73	48.27
+Zeiselmauer	16.18	48.33
+Hippach	11.87	47.20
+Sankt Andrä am Zicksee	16.94	47.78
+Reith bei Seefeld	11.20	47.30
+Bad Radkersburg	15.99	46.69
+Hatting	11.17	47.28
+Mitterberghütten	13.22	47.40
+Ried im Traunkreis	14.07	48.03
+Kremsdorf	14.26	48.20
+Schwanberg	15.21	46.76
+Gries am Brenner	11.48	47.04
+Uttendorf	13.12	48.16
+Rufling	14.22	48.28
+Sankt Magdalen	13.88	46.62
+Stetten	16.38	48.37
+Hirschegg	10.17	47.35
+Lembach im Mühlkreis	13.90	48.50
+Seeham	13.08	47.97
+Karlstetten	15.57	48.26
+Langenstein	14.48	48.25
+Viechtwang	13.96	47.92
+Bockfließ	16.60	48.36
+Hallwang	13.08	47.85
+Schwarzau am Steinfeld	16.17	47.73
+Sankt Aegyd am Neuwalde	15.57	47.85
+Medraz	11.34	47.14
+Ladendorf	16.48	48.53
+Pinggau	16.07	47.44
+Sankt Georgen am Ybbsfelde	14.95	48.13
+Steinfeld	13.25	46.76
+Strass	15.73	48.47
+Au	13.07	47.70
+Lannach	15.34	46.95
+Ebenthal	14.36	46.61
+Sellrain	11.22	47.22
+Gattendorf	16.98	48.02
+Brunn an der Schneebergbahn	16.16	47.82
+Hinterleiten	15.97	48.17
+Winklarn	14.85	48.09
+Vorau	15.89	47.41
+Langenrohr	16.01	48.30
+Mühlbach am Hochkönig	13.13	47.38
+Gmünd	13.53	46.91
+Obsteig	10.93	47.30
+Sankt Lambrecht	14.30	47.07
+Winden am See	16.75	47.95
+Gaspoltshofen	13.74	48.14
+Kaltenbach	11.87	47.28
+Grafenwörth	15.78	48.41
+Petzenkirchen	15.15	48.15
+Ried in der Riedmark	14.53	48.27
+Persenbeug	15.09	48.19
+Mellau	9.88	47.35
+Eching	12.89	47.97
+Waizenkirchen	13.86	48.33
+Hof	13.32	47.35
+Velm	16.43	48.03
+Mittertreffling	14.37	48.34
+Obergäu	13.18	47.59
+Katsdorf	14.47	48.32
+Markt Allhau	16.08	47.28
+Scharnstein	13.96	47.90
+Döbriach	13.66	46.78
+Flaurling	11.12	47.29
+Baumkirchen	11.57	47.30
+Berndorf bei Salzburg	13.06	48.00
+Stadl-Hausruck	13.85	48.08
+Winzendorf	16.11	47.81
+Dietachdorf	14.43	48.08
+Ried im Zillertal	11.87	47.30
+Weißkirchen in Steiermark	14.73	47.15
+Kirchberg am Wagram	15.90	48.43
+Neutillmitsch	15.53	46.82
+Trins	11.42	47.08
+Reichenau an der Rax	15.85	47.70
+Hohenweiler	9.78	47.58
+Kirchberg an der Pielach	15.43	48.03
+Königswiesen	14.84	48.40
+Sankt Andrä	14.82	46.77
+Spitz	15.41	48.37
+Hofkirchen im Traunkreis	14.38	48.14
+See	10.47	47.08
+Stinatz	16.13	47.20
+Vorderthiersee	12.10	47.58
+Mauterndorf	13.68	47.13
+Ried im Oberinntal	10.65	47.05
+Sattledt	14.05	48.07
+Straßburg-Stadt	14.33	46.89
+Mariazell	15.32	47.77
+Ertl	14.63	47.98
+Sieggraben	16.38	47.65
+Neudau	16.10	47.18
+Groß-Schweinbarth	16.63	48.41
+Petronell-Carnuntum	16.87	48.11
+Vitis	15.18	48.76
+Oberpremstätten	15.40	46.97
+Oslip	16.62	47.83
+Pinsdorf	13.77	47.93
+Zillingdorf	16.33	47.85
+Bad Pirawarth	16.60	48.45
+Niederschöckl	15.50	47.15
+Plainfeld	13.18	47.83
+Ortgraben	16.05	47.45
+Höflein	16.78	48.07
+Ischgl	10.29	47.01
+Sankt Ruprecht an der Raab	15.66	47.15
+Stallhofen	15.22	47.05
+Weissenbach am Lech	10.64	47.44
+Pichl	12.85	47.28
+Kilb	15.41	48.10
+Loipersbach im Burgenland	16.48	47.70
+Großlobming	14.80	47.18
+Zell an der Pram	13.63	48.32
+Laussa	14.45	47.95
+Angerberg	12.03	47.51
+Finkenberg	11.82	47.15
+Mötz	10.95	47.28
+Bergern	14.11	48.17
+Rosenau am Sonntagberg	14.74	48.01
+Strengen	10.46	47.13
+Krottendorf bei Ligist	15.22	47.02
+Launsdorf	14.45	46.77
+Neumarkt an der Ybbs	15.06	48.14
+Wartberg ob der Aist	14.51	48.35
+Pama	17.03	48.05
+Deutsch Kaltenbrunn	16.13	47.09
+Gries	14.85	46.83
+Utschtal	15.20	47.40
+Höfen	10.68	47.47
+Oehling	14.80	48.10
+Drassburg	16.49	47.75
+Rohrbach an der Gölsen	15.74	48.05
+Hochfilzen	12.62	47.47
+Taugl	13.20	47.65
+Hart	15.62	48.15
+Leithaprodersdorf	16.48	47.93
+Ilz	15.93	47.09
+Eggendorf	15.62	48.13
+Schachen bei Vorau	15.86	47.38
+Abtenau	13.35	47.56
+Mariahof	14.40	47.10
+Ampflwang	13.57	48.08
+Hof	13.32	47.87
+Himmelreich	12.98	47.80
+Tadten	16.98	47.77
+Greinsfurth	14.84	48.11
+Lofer	12.69	47.58
+Mautern in Steiermark	14.83	47.40
+Sigless	16.40	47.78
+Altlichtenberg	14.26	48.36
+Neubau	14.19	48.22
+Batschuns	9.67	47.28
+Litzelsdorf	16.17	47.21
+Pyhra	15.69	48.16
+Muckendorf an der Donau	16.16	48.33
+Neu-Feffernitz	13.68	46.69
+Göttelsberg	15.60	47.22
+Diesseits	13.44	48.29
+Grosssulz	15.49	46.95
+Möllbrücke	13.37	46.84
+Pill	11.68	47.32
+Gugging	16.25	48.31
+Albersdorf	15.70	47.12
+Klingenbach	16.54	47.75
+Bergham	14.23	48.28
+Wilfersdorf	16.63	48.58
+Lackenbach	16.47	47.59
+Neumarkt im Mühlkreis	14.48	48.43
+Prambachkirchen	13.90	48.32
+Wimsbach	13.90	48.07
+Altenfelden	13.97	48.49
+Frohsdorf	16.25	47.73
+Oeynhausen	16.29	47.99
+Abwinden	14.43	48.26
+Brandenberg	11.89	47.49
+Pillichsdorf	16.53	48.35
+Krumegg	15.63	47.02
+Reitberg	13.16	47.85
+Waldneukirchen	14.26	48.00
+Oberwölbling	15.59	48.32
+Gneixendorf	15.62	48.44
+Itter	12.13	47.47
+Kaindorf	15.91	47.23
+Ysper	15.06	48.29
+Proleb	15.13	47.40
+Rauris	12.99	47.23
+Farrach	14.73	47.18
+Margarethen am Moos	16.60	48.03
+Haag am Hausruck	13.64	48.18
+Weißenbach bei Liezen	14.22	47.57
+Zellerndorf	15.96	48.70
+Stuhlfelden	12.53	47.29
+Rohr im Kremstal	14.19	48.07
+Erpfendorf	12.47	47.58
+Hofstetten	15.51	48.10
+Pettneu	10.34	47.15
+Aurolzmünster	13.46	48.25
+Laab im Walde	16.17	48.15
+Ulrichskirchen	16.48	48.40
+Krumnussbaum	15.16	48.21
+Oberneukirchen	14.22	48.46
+Serfaus	10.60	47.04
+Langenegg	9.90	47.47
+Vogau	15.61	46.73
+Niederbreitenbach	12.08	47.53
+Weikendorf	16.77	48.34
+Hartheim	14.11	48.28
+Aurach	12.43	47.41
+Hitzendorf	15.30	47.03
+Hochtregist	15.13	47.10
+Schenkenfelden	14.36	48.50
+Sankt Jakob-Breitenau	15.43	47.39
+Großdorf	9.92	47.43
+Eberndorf	14.64	46.59
+Groß-Gerungs	14.96	48.57
+Ulrichsberg	13.91	48.67
+Hartkirchen	14.00	48.36
+Neusiedl an der Zaya	16.78	48.60
+Scheffau am Tennengebirge	13.22	47.59
+Ledenitzen	13.96	46.57
+Mitterhofen	12.80	47.38
+Virgen	12.46	47.00
+Ehrenhausen	15.59	46.72
+Sarleinsbach	13.90	48.55
+Sankt Margarethen an der Raab	15.75	47.05
+Sankt Gilgen	13.37	47.77
+Inzersdorf im Kremstal	14.08	47.93
+Sankt Martin im Mühlkreis	14.04	48.42
+Oberschützen	16.21	47.35
+Bodensdorf	13.97	46.69
+Ellbögen	11.45	47.17
+Großebersdorf	16.47	48.36
+Barwies	10.97	47.30
+Bizau	9.93	47.37
+Michelhausen	15.94	48.29
+Wilfleinsdorf	16.72	48.02
+Hinterglemm	12.60	47.38
+Parschlug	15.29	47.48
+Neusiedl	15.96	47.89
+Reichraming	14.45	47.88
+Pfaffenhofen	11.08	47.30
+Schönberg im Stubaital	11.42	47.18
+Rabensburg	16.90	48.65
+Grossraming	14.55	47.88
+Gutau	14.61	48.42
+Lans	11.43	47.24
+Gniebing	15.86	46.96
+Maria Saal	14.35	46.68
+Neutal	16.45	47.55
+Ohlsdorf	13.79	47.96
+Payerbach	15.86	47.69
+Treibach	14.47	46.87
+Habach	13.16	47.82
+Gaschurn	10.03	46.99
+Dölsach	12.85	46.83
+Enzersfeld	16.42	48.36
+Ruprechtshofen	15.28	48.14
+Tulfes	11.53	47.26
+Freidorf an der Laßnitz	15.25	46.82
+Riefensberg	9.96	47.50
+Sankt Peter-Freienstein	15.02	47.38
+Landegg	16.40	47.90
+Niederneukirchen	14.34	48.16
+St. Martin of Tennengebirge	13.38	47.47
+Neudorf bei Staatz	16.49	48.72
+Rain	14.39	46.61
+Sankt Leonhard	13.05	47.73
+Weisskirchen an der Traun	14.12	48.16
+Übelbach	15.24	47.23
+Edelschrott	15.05	47.02
+Fiecht	11.70	47.35
+Lermoos	10.88	47.40
+Kobersdorf	16.39	47.60
+Gailitz	13.70	46.56
+Ranggen	11.21	47.26
+Au	9.98	47.32
+Heiligenblut	12.84	47.04
+Schleedorf	13.15	47.95
+Tannheim	10.52	47.50
+Heiligeneich	15.89	48.30
+Weikersdorf am Steinfelde	16.14	47.81
+Eberstalzell	13.98	48.04
+Audorf	14.28	48.22
+Falkenburg	14.08	47.50
+Irrsdorf	13.28	47.97
+Ardagger Stift	14.83	48.15
+Reichenfels	14.74	47.01
+Oberhart	14.05	48.18
+Öblarn	13.99	47.46
+Lockenhaus	16.42	47.41
+Brunn	15.30	46.73
+Köstendorf	13.20	47.95
+Altenberg bei Linz	14.35	48.37
+Neuhofen an der Ybbs	14.85	48.06
+Seewalchen	13.13	47.90
+Wagram	14.23	48.24
+Hinterberg	15.07	47.36
+Sooss	16.22	47.98
+Walserfeld	12.98	47.79
+Faak am See	13.91	46.57
+Asparn an der Zaya	16.50	48.58
+Grafendorf bei Hartberg	15.99	47.34
+Pettnau	11.16	47.29
+Lehen	13.02	47.87
+Bad Waltersdorf	16.01	47.17
+Vordernberg	14.99	47.49
+Mitterndorf im Steirischen Salzkammergut	13.93	47.56
+Niederau	12.08	47.45
+Krumbach	9.94	47.48
+Münzbach	14.71	48.27
+Burgau	16.10	47.14
+Zwentendorf	15.91	48.35
+Neue Heimat	13.04	48.25
+Prellenkirchen	16.95	48.07
+Puchlkirchen am Trattberg	13.57	48.04
+Hetzendorf	14.68	47.18
+Hoheneich	15.03	48.77
+Kleinsöding	15.28	47.00
+Unternberg	13.74	47.11
+Stephanshart	14.82	48.15
+Steinfeld	13.63	47.71
+Maria Alm am Steinernen Meer	12.90	47.41
+Wolfsthal	17.00	48.13
+Schleinbach	16.48	48.42
+Klein Sankt Paul	14.54	46.84
+Maria Ellend	16.68	48.10
+Moosburg	14.17	46.66
+Doren	9.88	47.49
+Waiern	14.08	46.73
+Höf	15.49	47.13
+Natternbach	13.75	48.40
+Zagersdorf	16.51	47.76
+Sachsenburg	13.36	46.83
+Heimschuh	15.49	46.76
+Sankt Martin am Ybbsfelde	15.02	48.16
+Selzthal	14.31	47.55
+Sankt Stefan ob Leoben	14.98	47.32
+Stollhofen	15.76	48.35
+Spatenhof	15.36	46.96
+Aflenz Kurort	15.24	47.54
+Pulkau	15.86	48.70
+Roitham	13.82	48.02
+Plesching	14.34	48.32
+Feistritz im Rosental	14.17	46.52
+Senftenberg	15.54	48.45
+Bairisch Kölldorf	15.93	46.87
+Patsch	11.42	47.21
+Raffelstetten	14.40	48.24
+Schönering	14.16	48.30
+Bad Aussee	13.78	47.61
+Föderlach I	13.96	46.60
+Greifenburg	13.18	46.75
+Gleinstätten	15.37	46.75
+Offenhausen	13.83	48.15
+Spannberg	16.74	48.46
+Thumersbach	12.82	47.33
+Fiss	10.62	47.06
+Hirm	16.45	47.79
+Würflach	16.05	47.78
+Angath	12.07	47.51
+Katzelsdorf	16.11	48.28
+Kapfing	11.85	47.33
+Niederdorf	14.40	46.62
+Ausserbraz	9.90	47.15
+Haag	15.90	48.19
+Sammersdorf	14.17	48.18
+Ottnang am Hausruck	13.66	48.10
+Walchen	12.69	47.29
+Maria Rain	14.30	46.55
+Mehrnbach	13.44	48.21
+Allhartsberg	14.79	48.03
+Oberdorf im Burgenland	16.22	47.22
+Kraubath an der Mur	14.93	47.30
+Wolfsegg am Hausruck	13.67	48.11
+Innerbraz	9.92	47.15
+Rohrbach an der Lafnitz	16.00	47.38
+Eisbach	15.27	47.12
+Klein-Pöchlarn	15.22	48.22
+Flirsch	10.40	47.15
+Steinhaus	14.02	48.12
+Grafenstein	14.47	46.61
+Rainbach im Mühlkreis	14.47	48.56
+Innerschwand	13.40	47.83
+Kirchberg an der Raab	15.77	46.99
+Dalaas	9.99	47.12
+Sinabelkirchen	15.83	47.10
+Neuberg im Burgenland	16.26	47.17
+Scheifling	14.41	47.15
+Altlengbach	15.93	48.15
+Weppersdorf	16.43	47.58
+Jerzens	10.75	47.15
+Allerheiligen bei Wildon	15.55	46.91
+Sankt Michael in Obersteiermark	15.02	47.34
+Nußdorf am Haunsberg	13.01	47.96
+Grafenschachen	16.07	47.37
+Lafnitz	16.01	47.37
+Dorfgastein	13.10	47.24
+Trautmannsdorf an der Leitha	16.63	48.02
+Droß	15.58	48.46
+Matrei am Brenner	11.45	47.13
+Bernstein	16.25	47.40
+Rotenturm an der Pinka	16.25	47.25
+Grimmenstein	16.13	47.62
+Schoppernau	10.02	47.31
+Wiesing	11.80	47.40
+Polling in Tirol	11.15	47.28
+Steinakirchen am Forst	15.05	48.07
+Herrnbaumgarten	16.68	48.70
+Schwarzenbach	16.35	47.64
+Weissenbach an der Triesting	16.04	47.98
+Weißenkirchen in der Wachau	15.47	48.40
+Innervillgraten	12.37	46.81
+Wildermieming	11.02	47.32
+Au am Leithaberge	16.56	47.92
+Edlitz	16.14	47.60
+Ollersdorf im Burgenland	16.17	47.18
+Zillingtal	16.41	47.81
+Pöggstall	15.20	48.32
+Seebenstein	16.14	47.70
+Ebenthal	16.78	48.43
+Mürzhofen	15.38	47.48
+Lendorf	13.43	46.84
+Kohfidisch	16.36	47.17
+Turnau	15.34	47.56
+Maissau	15.83	48.57
+Reichenthal	14.38	48.54
+Groß Sankt Florian	15.32	46.82
+Mühldorf	13.35	46.86
+Strallegg	15.73	47.41
+Hohenruppersdorf	16.65	48.46
+Engelhartstetten	16.88	48.18
+Klein-Neusiedl	16.61	48.09
+Taxenbach	12.96	47.29
+Spital am Semmering	15.75	47.61
+Baierdorf-Umgebung	15.71	47.29
+Feldkirchen an der Donau	14.05	48.35
+Ritzing	16.50	47.61
+Eidenberg	14.23	48.39
+Großkrut	16.72	48.64
+Ungerdorf	15.67	47.08
+Güttenbach	16.29	47.16
+Schlüsslberg	13.87	48.22
+Paldau	15.80	46.94
+Großrußbach	16.42	48.47
+Paudorf	15.62	48.35
+Telfes im Stubai	11.37	47.17
+Millstatt	13.58	46.80
+Oberlienz	12.73	46.85
+Pflach	10.72	47.52
+Kammern im Liesingtal	14.90	47.39
+Drösing	16.90	48.54
+Schardenberg	13.50	48.52
+Guttaring	14.51	46.89
+Krimml	12.17	47.22
+Haus	13.77	47.41
+Fischbach	15.65	47.44
+Krottendorf	15.63	47.20
+Obervogau	15.58	46.74
+Zwettl an der Rodl	14.27	48.47
+Hochwolkersdorf	16.28	47.66
+Raiding	16.53	47.57
+Schiefling am See	14.10	46.60
+Feistritz am Wechsel	16.05	47.60
+Sankt Johann in der Haide	16.03	47.28
+Berg	17.04	48.10
+Preding	15.41	46.86
+Kirchbach in Steiermark	15.66	46.93
+Nestelbach bei Graz	15.61	47.06
+Schwarzenau	15.26	48.74
+Gurk	14.29	46.87
+Hausbrunn	16.83	48.63
+Anger	15.69	47.27
+Hohenberg	15.62	47.91
+Uderns	11.87	47.32
+Piringsdorf	16.42	47.45
+Rabenstein an der Pielach	15.47	48.07
+Stotzing	16.55	47.91
+Reichenau im Mühlkreis	14.35	48.46
+Arnfels	15.40	46.68
+Lanzenkirchen	16.22	47.74
+Strass im Zillertal	11.82	47.40
+Niedernsill	12.65	47.28
+Silbertal	9.98	47.09
+Markgrafneusiedl	16.63	48.27
+Sankt Martin bei Lofer	12.70	47.57
+Bernhardsthal	16.87	48.69
+Sankt Margarethen bei Knittelfeld	14.87	47.22
+Poggersdorf	14.45	46.65
+Flachau	13.39	47.34
+Stratzing	15.60	48.45
+Gnadenwald	11.57	47.32
+Ebersdorf	15.96	47.20
+Griffen	14.73	46.70
+Schwendt	12.39	47.63
+Gnas	15.83	46.87
+Kolsassberg	11.65	47.28
+Heiligenkreuz im Lafnitztal	16.26	46.99
+Sankt Radegund bei Graz	15.49	47.18
+Bocksdorf	16.18	47.14
+Schrattenberg	16.72	48.72
+Strassen	12.48	46.75
+Raabs an der Thaya	15.50	48.85
+Sankt Stefan ob Stainz	15.26	46.93
+Tulbing	16.12	48.29
+Guntersdorf	16.05	48.65
+Oberloisdorf	16.51	47.45
+Steinerkirchen an der Traun	13.96	48.08
+Haugsdorf	16.08	48.71
+Pertlstein	15.96	46.94
+Pfarrkirchen bei Bad Hall	14.20	48.03
+Weyregg	13.57	47.90
+Schnifis	9.73	47.22
+Ardning	14.36	47.59
+Hartl	15.92	47.18
+Irdning	14.10	47.51
+Wiesfleck	16.15	47.38
+Neustift an der Lafnitz	16.03	47.37
+Goldwörth	14.10	48.33
+Kleinarl	13.32	47.28
+Sankt Gallen	14.62	47.69
+Gerlos	12.03	47.22
+Hart im Zillertal	11.86	47.35
+Teufenbach	14.36	47.13
+Ottenschlag	15.22	48.42
+Sankt Ulrich am Waasen	15.53	46.93
+Ainet	12.69	46.87
+Ort im Innkreis	13.43	48.32
+Loipersdorf bei Fürstenfeld	16.10	47.00
+Echsenbach	15.22	48.72
+Imsterberg	10.70	47.21
+Wundschuh	15.45	46.93
+Södingberg	15.17	47.11
+Dobersberg	15.32	48.92
+Kalwang	14.75	47.43
+Taiskirchen im Innkreis	13.57	48.26
+Göpfritz an der Wild	15.40	48.72
+Altlichtenwarth	16.80	48.64
+Kirchstetten	15.82	48.18
+Altenmarkt bei Sankt Gallen	14.65	47.72
+Bildstein	9.77	47.45
+Walpersbach	16.23	47.72
+Fladnitz im Raabtal	15.79	46.99
+Galtür	10.18	46.97
+Hatzendorf	16.00	46.98
+Dienten am Hochkönig	13.00	47.38
+Filzmoos	13.52	47.43
+Sankt Andrä im Lungau	13.78	47.15
+Außervillgraten	12.43	46.79
+Enzenreith	15.95	47.67
+Trautmannsdorf in Oststeiermark	15.88	46.88
+Antau	16.48	47.77
+Gaflenz	14.72	47.90
+Kartitsch	12.50	46.73
+Neukirchen am Walde	13.78	48.41
+Pruggern	13.88	47.42
+Wolfsberg	14.84	46.84
+Liebenfels	14.29	46.74
+Nitscha	15.75	47.12
+Sebersdorf	15.99	47.19
+Leiben	15.27	48.25
+Edelstal	16.98	48.10
+Schweiggers	15.07	48.67
+Köttmannsdorf	14.23	46.56
+Rauchenwarth	16.53	48.08
+Sankt Peter am Ottersbach	15.76	46.80
+Bruck an der Großglocknerstraße	12.82	47.28
+Wattenberg	11.60	47.28
+Sankt Nikolai ob Draßling	15.65	46.81
+Wullersdorf	16.10	48.63
+Alberndorf in der Riedmark	14.41	48.41
+Pöttelsdorf	16.44	47.75
+Jabing	16.28	47.24
+Hainzenberg	11.90	47.22
+Zöbern	16.13	47.51
+Engerwitzdorf	14.44	48.35
+Markt Sankt Martin	16.43	47.56
+Sankt Josef (Weststeiermark)	15.34	46.91
+Kirchschlag bei Linz	14.28	48.41
+Sankt Margarethen im Lungau	13.70	47.08
+Sankt Veit an der Gölsen	15.67	48.04
+Söchau	16.02	47.03
+Stiwoll	15.22	47.10
+Emmersdorf an der Donau	15.34	48.24
+Königsdorf	16.17	47.00
+Sankt Michael im Burgenland	16.27	47.13
+Brand	9.74	47.10
+Gampern	13.55	47.99
+Kukmirn	16.21	47.08
+Fügenberg	11.84	47.35
+Walchsee	12.32	47.65
+Wörschach	14.15	47.55
+Erlauf	15.18	48.18
+Oberhaag	15.33	46.69
+Sankt Oswald bei Plankenwarth	15.28	47.09
+Sankt Anton im Montafon	9.87	47.12
+Weibern	13.70	48.18
+Allhaming	14.17	48.15
+Ligist	15.21	46.99
+Weinburg	15.53	48.11
+Pichl bei Wels	13.90	48.19
+Pernegg an der Mur	15.34	47.36
+Miesenbach	15.98	47.84
+Edelsbach bei Feldbach	15.84	46.99
+Regau	13.69	47.99
+Fraxern	9.67	47.31
+Buchkirchen	14.02	48.22
+Hadres	16.13	48.71
+Unterwart	16.23	47.25
+Leitersdorf im Raabtal	15.93	46.94
+Nöchling	14.98	48.22
+Dienersdorf	15.90	47.24
+Spielfeld	15.64	46.71
+Bad Tatzmannsdorf	16.23	47.33
+Stubenberg	15.80	47.24
+Eberstein	14.56	46.81
+Werfenweng	13.26	47.46
+Edelsgrub	15.60	47.03
+Winklern	12.87	46.87
+Nikitsch	16.66	47.54
+Waldzell	13.43	48.14
+Bad Kreuzen	14.81	48.27
+Willendorf am Steinfelde	16.06	47.79
+Unterfrauenhaid	16.50	47.57
+Micheldorf	14.42	46.92
+Dellach im Drautal	13.08	46.74
+Karrösten	10.77	47.23
+Paternion	13.64	46.71
+Röschitz	15.82	48.64
+Haringsee	16.79	48.19
+Raggal	9.84	47.21
+Stronsdorf	16.30	48.65
+Arbesbach	14.95	48.49
+Würmla	15.86	48.25
+Gallzein	11.77	47.37
+Stadtschlaining	16.28	47.32
+Übersbach	16.06	47.02
+Feld am See	13.75	46.78
+Hirnsdorf	15.83	47.19
+Oberndorf bei Schwanenstadt	13.76	48.06
+Hürm	15.41	48.16
+Weng im Innkreis	13.18	48.24
+Holzhausen	14.10	48.22
+Sankt Peter am Kammersberg	14.18	47.19
+Ehenbichl	10.70	47.47
+Pram	13.61	48.24
+Reuthe	9.89	47.37
+Baldramsdorf	13.45	46.80
+Ravelsbach	15.85	48.55
+Obervellach	13.20	46.94
+Jedenspeigen	16.87	48.50
+Ferndorf	13.63	46.74
+Kobenz	14.85	47.25
+Mogersdorf	16.23	46.95
+Leitzersdorf	16.25	48.42
+Dechantskirchen	16.02	47.42
+Unterlamm	16.06	46.98
+Riegersburg	15.93	47.00
+Wernstein am Inn	13.46	48.51
+Bischofstetten	15.47	48.12
+Oberndorf an der Melk	15.22	48.06
+Krensdorf	16.41	47.79
+Windhaag bei Perg	14.68	48.29
+Niederhollabrunn	16.30	48.43
+Großklein	15.44	46.74
+Atzenbrugg	15.91	48.29
+Sankt Veit am Vogau	15.64	46.74
+Ramsau	15.80	48.00
+Sigmundsherberg	15.75	48.68
+Raasdorf	16.57	48.25
+Altenmarkt bei Fürstenfeld	16.05	47.07
+Langschlag	14.88	48.57
+Utzenaich	13.46	48.28
+Zell am Moos	13.32	47.90
+Abfaltersbach	12.53	46.76
+Gossendorf	15.93	46.91
+Weitersfeld	15.81	48.78
+Übersaxen	9.67	47.25
+Biberwier	10.90	47.38
+Feistritz an der Gail	13.61	46.58
+Langau	15.72	48.83
+Kleinzell	15.74	47.98
+Sitzendorf an der Schmida	15.94	48.60
+Ranten	14.08	47.16
+Kaisersdorf	16.39	47.54
+Dellach	13.08	46.66
+Kaumberg	15.90	48.02
+Niederleis	16.40	48.55
+Asperhofen	15.93	48.25
+Tauplitz	14.01	47.56
+Feistritz bei Knittelfeld	14.89	47.27
+Lutzmannsburg	16.64	47.46
+Mooskirchen	15.28	46.98
+Pirching am Traubenberg	15.60	46.95
+Reichendorf	15.76	47.19
+Deutsch Jahrndorf	17.10	48.02
+Oberzeiring	14.48	47.25
+Pistorf	15.37	46.77
+Thaya	15.29	48.85
+Gries im Sellrain	11.16	47.20
+Karres	10.78	47.22
+Krakaudorf	14.02	47.18
+Pians	10.51	47.13
+Oberwang	13.43	47.87
+Mönichkirchen	16.03	47.51
+Hüttschlag	13.23	47.18
+Lackendorf	16.50	47.59
+Lend	13.05	47.30
+Viehhofen	12.73	47.37
+Pfons	11.46	47.14
+Potzneusiedl	16.95	48.05
+Raabau	15.91	46.96
+Ratschendorf	15.82	46.74
+Seckau	14.78	47.27
+Kopfing im Innkreis	13.66	48.44
+Rabenwald	15.90	47.40
+Strem	16.41	47.04
+Wettmannstätten	15.39	46.83
+Halbenrain	15.95	46.72
+Nikolsdorf	12.91	46.79
+Hauskirchen	16.77	48.60
+Klösterle	10.08	47.13
+Niederwölz	14.37	47.15
+Pilgersdorf	16.35	47.44
+Otterthal	15.93	47.62
+Bruck am Ziller	11.85	47.39
+Hundsheim	16.94	48.12
+Kautzen	15.24	48.93
+Mellach	15.52	46.93
+Puch bei Weiz	15.72	47.22
+Wang	15.03	48.05
+Gosdorf	15.79	46.73
+Gerersdorf	15.56	48.20
+Wernberg	13.93	46.62
+Gersdorf an der Feistritz	15.85	47.17
+Zederhaus	13.51	47.16
+Hieflau	14.75	47.61
+Eltendorf	16.20	47.01
+Stanz bei Landeck	10.55	47.15
+Rettenegg	15.78	47.53
+Hofstätten an der Raab	15.73	47.07
+Rohrberg	11.92	47.23
+Bad Gams	15.22	46.87
+Bürserberg	9.78	47.15
+Eschenau	15.57	48.05
+Mannersdorf an der Rabnitz	16.53	47.43
+Wartmannstetten	16.08	47.69
+Wald am Schoberpaß	14.68	47.45
+Weitensfeld	14.19	46.85
+Sankt Martin an der Raab	16.14	46.92
+Himmelberg	14.03	46.76
+Kleinsölk	13.94	47.39
+Fresach	13.69	46.72
+Unterstinkenbrunn	16.35	48.67
+Altenmarkt an der Triesting	16.00	48.02
+Faistenau	13.23	47.78
+Mils bei Imst	10.67	47.21
+Mailberg	16.18	48.67
+Leisach	12.75	46.81
+Leutschach	15.47	46.67
+Göstling an der Ybbs	14.94	47.81
+Stummerberg	11.92	47.28
+Hollenstein an der Ybbs	14.77	47.80
+Ramingstein	13.84	47.07
+Warth	16.12	47.65
+Wängle	10.69	47.49
+Kirnberg an der Mank	15.32	48.07
+Mischendorf	16.31	47.19
+Wolfsberg im Schwarzautal	15.66	46.84
+Sankt Margarethen an der Sierning	15.49	48.16
+Trattenbach	15.87	47.60
+Semmering	15.83	47.63
+Großmugl	16.23	48.50
+Nestelbach im Ilztal	15.87	47.08
+Bichlbach	10.79	47.42
+Stetteldorf am Wagram	16.02	48.41
+Harmannsdorf	16.37	48.40
+Forstau	13.56	47.38
+Sankt Georgen an der Stiefing	15.58	46.87
+Drasenhofen	16.65	48.75
+Häselgehr	10.50	47.32
+Möggers	9.82	47.57
+Stallhof	15.28	46.88
+Seibersdorf	16.52	47.96
+Heiterwang	10.75	47.45
+Vals	11.53	47.05
+Ladis	10.65	47.07
+Erl	12.18	47.68
+Markt Neuhodis	16.40	47.30
+Sankt Blasen	14.30	47.08
+Sankt Kathrein am Hauenstein	15.69	47.49
+Seggauberg	15.52	46.77
+Oberaich	15.22	47.40
+Sankt Bartholomä	15.26	47.05
+Kirchberg am Walde	15.09	48.72
+Strengberg	14.65	48.15
+Gams bei Hieflau	14.78	47.67
+Krakauhintermühlen	13.98	47.18
+Tobadill	10.51	47.13
+Metnitz	14.22	46.98
+Hirschbach	15.13	48.74
+Sankt Lorenzen am Wechsel	15.95	47.44
+Oberweg	14.63	47.15
+Rettenschöss	12.27	47.66
+Raning	15.82	46.85
+Sankt Lorenzen bei Knittelfeld	14.90	47.25
+Heiligenkreuz	16.12	48.06
+Herzogsdorf	14.11	48.43
+Steindorf am Ossiacher See	14.01	46.70
+Stall	13.04	46.89
+Arzberg	15.52	47.25
+Rastenfeld	15.33	48.57
+Kauns	10.69	47.08
+Empersdorf	15.60	47.00
+Rüstorf	13.79	48.04
+Eberschwang	13.56	48.16
+Pabneukirchen	14.82	48.32
+Wolfpassing	15.06	48.08
+Hohenau an der Raab	15.55	47.30
+Amlach	12.76	46.82
+Neuhaus am Klausenbach	16.03	46.87
+Sonntagberg	14.76	48.00
+Wörterberg	16.10	47.22
+Kirchbach	13.18	46.64
+Mettersdorf am Saßbach	15.71	46.81
+Martinsberg	15.15	48.38
+Großharras	16.25	48.66
+Bad Schönau	16.23	47.49
+Eckartsau	16.80	48.15
+Niederthalheim	13.77	48.10
+Traboch	14.99	47.38
+Eggern	15.15	48.91
+Reinsberg	15.07	47.99
+Windhaag bei Freistadt	14.56	48.59
+Rohr im Gebirge	15.74	47.89
+Hofamt Priel	15.08	48.20
+Loretto	16.52	47.92
+Neustift bei Güssing	16.26	47.02
+Schlaiten	12.65	46.88
+Geras	15.67	48.80
+Hernstein	16.11	47.89
+Gedersdorf	15.69	48.43
+Sankt Nikolai im Sölktal	14.05	47.32
+Rosegg	14.02	46.59
+Aibl	15.23	46.68
+Gerlosberg	11.93	47.22
+Sankt Peter im Sulmtal	15.25	46.75
+Wildalpen	14.98	47.65
+Floing	15.75	47.26
+Sankt Georgen an der Leys	15.23	48.03
+Schildorn	13.46	48.15
+Großsölk	13.97	47.42
+Schottwien	15.87	47.66
+Bachmanning	13.79	48.13
+Kainach bei Voitsberg	15.10	47.14
+Bad Blumau	16.05	47.12
+Niederöblarn	14.02	47.48
+Stein	16.09	47.00
+Atzbach	13.70	48.08
+Falkenstein	16.58	48.72
+Kasten bei Böheimkirchen	15.78	48.15
+Stanzach	10.57	47.38
+Koppl	13.16	47.81
+Gutenbrunn	15.12	48.37
+Hafnerbach	15.48	48.22
+Bierbaum am Auersbach	15.79	46.83
+Rohrau	16.85	48.07
+Pusterwald	14.38	47.31
+Studenzen	15.75	47.01
+Lilienfeld	15.60	48.01
+Oberdorf am Hochegg	15.72	46.98
+Greisdorf	15.22	46.93
+Moosdorf	12.99	48.04
+Zettling	15.43	46.95
+Obertilliach	12.61	46.71
+Thomasberg	16.13	47.57
+Edelstauden	15.62	46.98
+Schachendorf	16.43	47.27
+Altenburg	15.59	48.65
+Frankenfels	15.33	47.98
+Kapfenstein	15.97	46.89
+Gschnitz	11.35	47.04
+Keutschach am See	14.19	46.59
+Mariasdorf	16.23	47.37
+Michaelerberg	13.89	47.41
+Schöder	14.10	47.18
+Stadl an der Mur	13.97	47.08
+Schäffern	16.11	47.48
+Irschen	13.03	46.76
+Kapellen	15.63	47.65
+Ottenthal	16.58	48.76
+Diex	14.60	46.75
+Eichenberg	9.78	47.53
+Pattigham	13.48	48.16
+Unken	12.73	47.65
+Aigen im Ennstal	14.13	47.52
+Großriedenthal	15.87	48.48
+Aurach am Hongar	13.67	47.95
+Hollenthon	16.26	47.59
+Terfens	11.64	47.32
+Hollersbach im Pinzgau	12.42	47.28
+Holzgau	10.34	47.26
+Sankt Peter am Hart	13.10	48.25
+Düns	9.72	47.22
+Rattenberg	11.89	47.44
+Viktorsberg	9.67	47.30
+Hüttau	13.31	47.42
+Pack	14.98	46.98
+Pramet	13.49	48.14
+Wies	15.27	46.72
+Klaffer am Hochficht	13.88	48.70
+Scharndorf	16.80	48.09
+Waldegg	16.05	47.87
+Aistersheim	13.74	48.19
+Geboltskirchen	13.63	48.15
+Hannersdorf	16.38	47.23
+Attersee	13.54	47.92
+Elbigenalp	10.44	47.29
+Sankt Marein bei Neumarkt	14.43	47.07
+Sibratsgfäll	10.04	47.43
+Moschendorf	16.48	47.06
+Flattach	13.13	46.94
+Klöch	15.97	46.76
+Mühlgraben	16.04	46.89
+Oberwölz Stadt	14.28	47.20
+Sankt Johann bei Herberstein	15.80	47.20
+Taufkirchen an der Trattnach	13.75	48.25
+Merkendorf	15.90	46.86
+Aggsbach	15.40	48.29
+Kappel am Krappfeld	14.49	46.84
+Musau	10.67	47.53
+Sankt Corona am Wechsel	16.00	47.58
+Waidmannsfeld	15.98	47.87
+Grafenschlag	15.17	48.50
+Redlham	13.75	48.02
+Kaibing	15.83	47.20
+Rangersdorf	12.95	46.86
+Sallingberg	15.23	48.47
+Jaidhof	15.48	48.53
+Desselbrunn	13.77	48.02
+Michaelnbach	13.83	48.29
+Zellberg	11.85	47.23
+Deutsch Goritz	15.83	46.75
+Nesselwängle	10.62	47.48
+Perwang am Grabensee	13.08	48.01
+Wörth an der Lafnitz	16.08	47.21
+Breitenfeld an der Rittschein	15.95	47.03
+Eichberg	15.97	47.38
+Hof bei Straden	15.93	46.80
+Rohr im Burgenland	16.17	47.12
+Sankt Johann im Saggautal	15.40	46.70
+Leogang	12.76	47.44
+Sankt Peter ob Judenburg	14.59	47.18
+Gaubitsch	16.38	48.65
+Wald im Pinzgau	12.23	47.25
+Wagrain	13.30	47.34
+Wendling	13.67	48.23
+Allerheiligen im Mühlkreis	14.65	48.30
+Auersbach	15.87	47.02
+Waldenstein	15.01	48.73
+Palfau	14.80	47.70
+Weiten	15.26	48.30
+Eberau	16.46	47.11
+Kleinlobming	14.85	47.15
+Sankt Georgen ob Judenburg	14.50	47.21
+Dietersdorf am Gnasbach	15.81	46.81
+Muggendorf	15.94	47.91
+Retznei	15.57	46.73
+Deutsch Griffen	14.08	46.86
+Weinburg am Saßbach	15.72	46.75
+Obernberg am Brenner	11.42	47.02
+Weingraben	16.36	47.51
+Attendorf	15.34	47.00
+Mariastein	12.05	47.53
+Zerlach	15.65	46.95
+Veitsch	15.49	47.58
+Eisgarn	15.10	48.92
+Going	12.33	47.51
+Hackerberg	16.12	47.20
+Bärnkopf	15.00	48.39
+Gutenstein	15.89	47.88
+Jagerberg	15.74	46.85
+Berwang	10.75	47.41
+Gabersdorf	15.58	46.78
+Gnesau	13.96	46.78
+Rennweg am Katschberg	13.62	47.02
+Röns	9.70	47.22
+Kirchberg ob der Donau	13.94	48.44
+Blons	9.83	47.22
+Pernersdorf	16.02	48.70
+Eichfeld	15.77	46.73
+Gastern	15.22	48.89
+Labuch	15.67	47.07
+Mühldorf	15.35	48.37
+Grän	10.55	47.50
+Mannsdorf an der Donau	16.67	48.15
+Treglwang	14.59	47.47
+Weitersfelden	14.73	48.48
+Sankt Georgen ob Murau	14.10	47.10
+Hüttenberg	14.55	46.94
+Perlsdorf	15.81	46.91
+Ragnitz	15.59	46.84
+Inzenhof	16.32	47.02
+Ratsch an der Weinstraße	15.57	46.69
+Neukirchen an der Vöckla	13.54	48.04
+Rassach	15.27	46.86
+Tieschen	15.94	46.79
+Oberdrauburg	12.97	46.74
+Grabersdorf	15.82	46.84
+Arriach	13.85	46.73
+Lavamünd	14.95	46.64
+Sankt Lorenzen bei Scheifling	14.41	47.15
+Anras	12.56	46.77
+Hohentauern	14.48	47.43
+Randegg	14.97	48.01
+Elmen	10.54	47.34
+Maria Schmolln	13.22	48.14
+Dürnstein	15.52	48.40
+Glödnitz	14.12	46.87
+Lavant	12.84	46.80
+Raxendorf	15.28	48.34
+Sankt Gotthard im Mühlkreis	14.13	48.38
+Sankt Leonhard am Hornerwald	15.53	48.60
+Bad Traunstein	15.12	48.44
+Winklern bei Oberwölz	14.23	47.20
+Damüls	9.89	47.28
+Meggenhofen	13.80	48.18
+Unterfladnitz	15.67	47.18
+Altaussee	13.76	47.64
+Eppenstein	14.74	47.13
+Friedberg	16.05	47.43
+Rappottenstein	15.08	48.52
+Dorfbeuern	13.02	48.02
+Hainersdorf	15.94	47.12
+Perchau am Sattel	14.45	47.10
+Sankt Marein bei Knittelfeld	14.86	47.27
+Altmelon	14.97	48.46
+Brunn an der Wild	15.52	48.69
+Haunoldstein	15.45	48.20
+Windigsteig	15.28	48.77
+Bromberg	16.21	47.67
+Jungholz	10.45	47.57
+Kulm am Zirbitz	14.49	47.06
+Oepping	13.95	48.60
+Rachau	14.90	47.22
+Schrems bei Frohnleiten	15.36	47.28
+Statzendorf	15.64	48.31
+Bretstein	14.42	47.33
+Kohlberg	15.78	46.90
+Siegersdorf bei Herberstein	15.78	47.20
+Thomatal	13.75	47.07
+Blaindorf	15.87	47.17
+Gundersdorf	15.23	46.95
+Kapelln	15.76	48.26
+Glinzendorf	16.64	48.25
+Mühlen	14.51	47.03
+Lorüns	9.85	47.13
+Sankt Nikolai im Sausal	15.45	46.82
+Globasnitz	14.70	46.56
+Krakauschatten	13.97	47.18
+Schrattenthal	15.90	48.70
+Sankt Oswald ob Eibiswald	15.15	46.71
+Soboth	15.08	46.68
+Donnersbach	14.13	47.46
+Stallehr	9.85	47.13
+Bad Leonfelden	14.29	48.52
+Badersdorf	16.37	47.20
+Feistritz ob Bleiburg	14.77	46.55
+Gressenberg	15.12	46.80
+Tobaj	16.30	47.08
+Gallizien	14.52	46.55
+Straden	15.87	46.81
+Poppendorf	15.86	46.86
+Marbach an der Donau	15.15	48.22
+Schönbach	15.03	48.45
+Furth an der Triesting	15.97	47.97
+Schandorf	16.42	47.24
+Tweng	13.60	47.18
+Stainz bei Straden	15.89	46.82
+Pierbach	14.76	48.35
+Sankt Katharein an der Laming	15.16	47.47
+Stambach	15.93	47.33
+Handenberg	13.01	48.13
+Oberrettenbach	15.80	47.15
+Schnepfau	9.95	47.35
+Unterbergla	15.32	46.81
+Lichtenegg	16.20	47.60
+Preitenegg	14.93	46.94
+Thurn	12.77	46.85
+Sankt Ilgen	15.17	47.55
+Allerheiligen im Mürztal	15.40	47.47
+Sankt Margareten im Rosental	14.42	46.54
+Maria Taferl	15.16	48.23
+Prigglitz	15.93	47.70
+Sankt Aegidi	13.74	48.48
+Fendels	10.68	47.05
+Forchach	10.58	47.42
+Schwarzau im Schwarzautal	15.66	46.88
+Gnadendorf	16.40	48.62
+Salla	14.97	47.10
+Naas	15.59	47.25
+Trössing	15.82	46.82
+Untertauern	13.50	47.30
+Krumau am Kamp	15.45	48.59
+Krusdorf	15.86	46.84
+Maria Laach am Jauerling	15.34	48.30
+Stössing	15.81	48.12
+Steeg	10.29	47.24
+Kohlschwarz	15.12	47.12
+Stockenboi	13.52	46.73
+Hintersee	13.28	47.70
+Eichgraben	15.98	48.17
+Hopfgarten in Defereggen	12.54	46.92
+Mörtschach	12.92	46.92
+Gerolding	15.42	48.25
+Glanegg	14.20	46.72
+Vorderhornbach	10.54	47.37
+Heiligenbrunn	16.42	47.03
+Pötting	13.77	48.28
+Redleiten	13.47	48.08
+Dürnstein in der Steiermark	14.39	46.99
+Kirchschlag	15.22	48.39
+Haugschlag	15.05	48.98
+Weinzierl am Walde	15.43	48.43
+Untertilliach	12.68	46.70
+Thörl	15.22	47.52
+Japons	15.57	48.79
+Geistthal	15.17	47.17
+Oppenberg	14.27	47.48
+Zöblen	10.48	47.51
+Unterkohlstätten	16.32	47.38
+Mitterlabill	15.64	46.89
+Buchbach	15.98	47.70
+Kleinmürbisch	16.32	47.03
+Schröcken	10.09	47.26
+Unterperfuss	11.25	47.27
+Fornach	13.43	48.02
+Unterauersbach	15.77	46.87
+Heugraben	16.19	47.12
+Loich	15.40	48.00
+Apfelberg	14.83	47.20
+Zeutschach	14.37	47.07
+Stenzengreith	15.52	47.20
+Sankt Martin am Grimming	13.98	47.49
+Frannach	15.63	46.91
+Hohenthurn	13.66	46.56
+Waldhausen	15.26	48.52
+Aderklaa	16.53	48.28
+Pernegg	15.62	48.73
+Modriach	15.05	46.95
+Hollenegg	15.21	46.79
+Röthelstein	15.37	47.32
+Gallmannsegg	15.07	47.18
+Mölbling	14.43	46.85
+Ebenau	13.18	47.79
+Hengsberg	15.43	46.87
+Puchenstuben	15.29	47.93
+Altendorf	16.02	47.65
+Reingers	15.13	48.97
+Ungenach	13.61	48.05
+Zell am Pettenfirst	13.60	48.08
+Baumgarten bei Gnas	15.77	46.92
+Mortantsch	15.58	47.21
+Ruden	14.78	46.66
+Neukirchen bei Lambach	13.82	48.10
+Breitenfeld am Tannenriegel	15.63	46.85
+Lang	15.50	46.84
+Garanas	15.12	46.77
+Fallbach	16.42	48.65
+Flatschach	14.75	47.22
+Ludmannsdorf	14.13	46.54
+Mitterkirchen im Machland	14.70	48.19
+Mitterdorf an der Raab	15.60	47.17
+Weilbach	13.37	48.28
+Piberegg	15.12	47.09
+Trebesing	13.51	46.89
+Waldkirchen am Wesen	13.82	48.44
+Mürzsteg	15.49	47.68
+Oberhofen am Irrsee	13.30	47.95
+Sittersdorf	14.61	46.54
+Trahütten	15.16	46.83
+Pitschgau	15.27	46.70
+Waldkirchen an der Thaya	15.35	48.93
+Parbasdorf	16.60	48.28
+Schwarzau im Gebirge	15.71	47.81
+Schlatt	13.79	48.07
+St. Georgen am Längsee	14.43	46.78
+Ottenschlag im Mühlkreis	14.38	48.47
+Wippenham	13.38	48.22
+Wernersdorf	15.21	46.72
+Steinbach am Attersee	13.55	47.83
+Johnsbach	14.58	47.53
+Röhrenbach	15.50	48.65
+Maria Wörth	14.16	46.62
+Raach am Hochgebirge	15.93	47.63
+Freiland bei Deutschlandsberg	15.13	46.83
+Pfaffing	13.48	48.02
+Aichkirchen	13.79	48.11
+Warth	10.18	47.25
+Oberstorcha	15.80	46.97
+Nebelberg	13.85	48.63
+Steuerberg	14.11	46.79
+Ahorn	14.17	48.52
+Arnreit	13.99	48.53
+Sankt Georgen bei Obernberg am Inn	13.33	48.29
+Maierdorf	15.85	46.89
+Andlersdorf	16.67	48.18
+Osterwitz	15.09	46.86
+Ganz	15.68	47.60
+Hainsdorf im Schwarzautal	15.64	46.84
+Weichselbaum	16.19	46.94
+Doppl	14.57	48.28
+Gasen	15.57	47.38
+Weiden bei Rechnitz	16.35	47.30
+Manning	13.67	48.09
+Neidling	15.56	48.24
+Gaal	14.67	47.27
+Oberkurzheim	14.58	47.23
+Pitzenberg	13.72	48.07
+Ossiach	13.98	46.67
+Sulztal an der Weinstraße	15.55	46.68
+Krispl	13.18	47.72
+Kloster	15.08	46.88
+Pennewang	13.85	48.13
+Schattwald	10.46	47.51
+Neuhaus	14.88	46.63
+Großhofen	16.62	48.26
+Sankt Georgen am Fillmannsbach	13.01	48.13
+Palting	13.13	48.02
+Dünserberg	9.72	47.23
+Hardegg	15.85	48.85
+Haibach im Mühlkreis	14.34	48.44
+Seitenberg	14.09	46.75
+Frauenberg	15.34	47.43
+Mautbrücken	14.19	46.72
+Tschanigraben	16.30	47.02
+Mühlbachl	11.45	47.13
+Reifling	14.67	47.13
+Wudmath	13.98	46.60
+Atzesberg	13.87	48.54
+Pühret	13.72	48.03
+Grafenegg	15.75	48.43
+Gramais	10.53	47.27
+Namlos	10.67	47.35
+Schrattenbach	15.99	47.78
+Rutzenham	13.72	48.06
+Weißenkirchen im Attergau	13.42	47.95
+Schleben	13.93	46.62
+Tiefenbach	16.21	47.54
+Edt bei Lambach	13.88	48.12
+Wagnergraben	13.02	48.02
+Glojach	15.67	46.87
+Höfling	15.04	48.05
+Draschen	14.07	46.77
+Unterjosefstal	14.58	48.29
+Frauenstein	14.29	46.81
+Fresen	14.05	46.71
+Triebendorf	14.23	47.12
+Afiesl	14.13	48.58
+Aich	13.82	47.42
+Annaberg	15.38	47.87
+Assling	12.64	46.79
+Bad Kleinkirchheim	13.78	46.82
+Behamberg	14.48	48.02
+Berg im Drautal	13.14	46.75
+Dorfstetten	14.98	48.33
+Eben am Achensee	11.76	47.41
+Goldegg	13.10	47.32
+Großkirchheim	12.90	46.97
+Gössenberg	13.82	47.42
+Heinfels	12.45	46.75
+Hochburg-Ach	12.88	48.13
+Hochleithen	16.53	48.45
+Illitsch	13.87	46.54
+Kals am Großglockner	12.65	47.00
+Kitzeck im Sausal	15.45	46.78
+Klaffenegg	15.76	47.52
+Klausner	14.35	47.58
+Kramsach	11.88	47.44
+Kreuzstetten	16.47	48.48
+Landl	14.73	47.66
+Langegg bei Graz	15.63	47.05
+Langkampfen	12.10	47.55
+Lassing	14.26	47.53
+Loitzenberg	14.55	48.27
+Lödersdorf	15.94	46.96
+Mauer	14.23	46.74
+Micheldorf in Kärnten	14.43	46.91
+Mieming	10.98	47.30
+Miesenbach bei Birkfeld	15.77	47.37
+Mitterbach am Erlaufsee	15.30	47.81
+Muhr	13.50	47.10
+Mönichwald	15.88	47.45
+Navis	11.13	47.54
+Neuberg an der Mürz	15.57	47.66
+Opponitz	14.82	47.88
+Pfarrwerfen	13.21	47.46
+Prägraten	12.38	47.02
+Pöllauberg	15.85	47.32
+Ratten	15.72	47.48
+Sankt Anna am Aigen	15.97	46.83
+Sankt Jakob im Walde	15.78	47.47
+Sankt Jakob in Defereggen	12.33	46.92
+Sankt Johann am Tauern	14.47	47.35
+Sankt Kathrein am Offenegg	15.58	47.30
+Sankt Marein bei Graz	15.68	47.02
+Sankt Martin im Innkreis	13.44	48.29
+Sankt Martin im Sulmtal	15.30	46.76
+Sankt Roman	13.61	48.48
+Sankt Veit in Defereggen	12.43	46.93
+Schmirn	11.57	47.08
+Schwarzenbach an der Pielach	15.38	47.93
+Sonnberg im Mühlkreis	14.31	48.46
+Sonntag	9.90	47.24
+St. Ruprecht-Falkendorf	14.02	47.10
+Staatz	16.49	48.68
+Stadl-Paura	13.87	48.08
+Stattegg	15.42	47.13
+Sticklberg	15.78	47.53
+Thiersee	12.12	47.59
+Wasserburg	14.56	48.27
+Wildschönau	12.04	47.41

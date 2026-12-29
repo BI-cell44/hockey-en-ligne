@@ -1,0 +1,978 @@
+Buenos Aires	-58.38	-34.61
+Córdoba	-64.18	-31.41
+Rosario	-60.64	-32.95
+Mendoza	-68.83	-32.89
+San Miguel de Tucumán	-65.22	-26.82
+La Plata	-57.95	-34.92
+Mar del Plata	-57.56	-38.00
+Salta	-65.41	-24.79
+Santa Fe	-60.71	-31.65
+San Juan	-68.54	-31.54
+Resistencia	-58.98	-27.46
+Santiago del Estero	-64.26	-27.80
+Corrientes	-58.83	-27.47
+Posadas	-55.90	-27.37
+Morón	-58.62	-34.65
+San Salvador de Jujuy	-65.30	-24.19
+Bahía Blanca	-62.27	-38.72
+Paraná	-60.53	-31.73
+Merlo	-58.73	-34.67
+Neuquén	-68.06	-38.95
+José C. Paz	-58.77	-34.52
+Quilmes	-58.26	-34.73
+Pilar	-58.91	-34.46
+Formosa	-58.17	-26.18
+San Fernando del Valle de Catamarca	-65.79	-28.47
+San Luis	-66.34	-33.30
+Berazategui	-58.21	-34.77
+La Rioja	-66.85	-29.41
+San Miguel	-58.71	-34.54
+Río Cuarto	-64.35	-33.13
+Concordia	-58.02	-31.39
+Comodoro Rivadavia	-67.50	-45.86
+San Nicolás de los Arroyos	-60.21	-33.33
+Santa Rosa	-64.28	-36.62
+San Rafael	-68.33	-34.62
+Tandil	-59.13	-37.32
+Villa Mercedes	-65.46	-33.68
+San Carlos de Bariloche	-71.31	-41.15
+Trelew	-65.31	-43.25
+Villa María	-63.24	-32.41
+Reconquista	-59.65	-29.15
+Zárate	-59.03	-34.10
+Rafaela	-61.49	-31.25
+Pergamino	-60.57	-33.89
+Olavarría	-60.32	-36.89
+Río Gallegos	-69.22	-51.62
+Junín	-60.94	-34.58
+San Martín	-68.47	-33.08
+Presidencia Roque Sáenz Peña	-60.44	-26.79
+Luján	-59.10	-34.57
+Campana	-58.96	-34.16
+Necochea	-58.74	-38.55
+Gualeguaychú	-58.52	-33.01
+Cipolletti	-67.99	-38.93
+Gobernador Gálvez	-60.64	-33.03
+San Ramón de la Nueva Orán	-64.32	-23.14
+Chimbas	-68.53	-31.48
+General Roca	-67.58	-39.03
+Venado Tuerto	-61.97	-33.75
+Goya	-59.26	-29.14
+Villa Carlos Paz	-64.50	-31.42
+Concepción del Uruguay	-58.23	-32.48
+Don Torcuato	-58.63	-34.49
+Puerto Madryn	-65.04	-42.77
+Tartagal	-63.80	-22.52
+Hurlingham	-58.63	-34.59
+Santo Tomé	-60.77	-31.66
+San Francisco	-62.08	-31.43
+San Pedro de Jujuy	-64.87	-24.23
+Ushuaia	-68.32	-54.81
+Punta Alta	-62.07	-38.88
+General Pico	-63.76	-35.66
+Oberá	-55.12	-27.49
+Chivilcoy	-60.02	-34.90
+Puerto Eldorado	-54.69	-26.41
+Azul	-59.86	-36.78
+Río Tercero	-64.11	-32.17
+Los Polvorines	-58.71	-34.50
+Mercedes	-59.43	-34.65
+Río Grande	-67.71	-53.79
+Barranqueras	-58.94	-27.48
+Yerba Buena	-65.32	-26.82
+Libertador General San Martín	-64.79	-23.81
+Viedma	-63.00	-40.81
+Tafí Viejo	-65.26	-26.73
+Palpalá	-65.21	-24.26
+San Lorenzo	-58.77	-28.13
+San Pedro	-59.67	-33.68
+Cutral-Có	-69.23	-38.93
+Tres Arroyos	-60.28	-38.37
+San Isidro	-58.53	-34.47
+Villa Constitución	-60.33	-33.23
+Paso de los Libres	-57.09	-29.71
+Santa Lucía	-68.50	-31.54
+Villa Ángela	-60.72	-27.57
+Villa de Mayo	-58.68	-34.51
+General Pacheco	-58.64	-34.45
+Chilecito	-67.50	-29.16
+Lincoln	-61.53	-34.87
+Tortuguitas	-58.75	-34.48
+Pocito	-68.58	-31.68
+Alta Gracia	-64.43	-31.65
+Balcarce	-58.26	-37.85
+Ingeniero Pablo Nogués	-58.71	-34.48
+Alderetes	-65.13	-26.82
+San Vicente	-54.13	-26.62
+Castelli	-60.62	-25.95
+Curuzú Cuatiá	-58.05	-29.79
+Caleta Olivia	-67.53	-46.44
+Cañada de Gómez	-61.39	-32.82
+Esperanza	-60.93	-31.45
+Bell Ville	-62.69	-32.63
+Nueve de Julio	-60.88	-35.44
+Chacabuco	-60.47	-34.64
+Caucete	-68.28	-31.65
+Pontevedra	-58.70	-34.75
+Gualeguay	-59.31	-33.14
+Aguilares	-65.61	-27.43
+Granadero Baigorria	-60.72	-32.86
+Quitilipi	-60.22	-26.87
+Puerto Iguazú	-54.57	-25.60
+Villaguay	-59.03	-31.87
+Casilda	-61.17	-33.04
+General José de San Martín	-59.34	-26.54
+Zapala	-70.05	-38.90
+Villa Regina	-67.07	-39.10
+Tigre	-58.58	-34.43
+Famaillá	-65.40	-27.05
+Chajarí	-57.98	-30.75
+Mercedes	-58.08	-29.18
+Centenario	-68.13	-38.83
+Garupá	-55.83	-27.48
+Gobernador Virasora	-56.03	-28.05
+Esquel	-71.32	-42.91
+Adrogué	-58.38	-34.80
+Cruz del Eje	-64.80	-30.73
+Machagai	-60.05	-26.93
+Villa Dolores	-65.19	-31.95
+Termas de Río Hondo	-64.86	-27.49
+Charata	-61.19	-27.21
+Capitán Bermúdez	-60.72	-32.82
+Coronel Suárez	-61.93	-37.45
+Las Breñas	-61.08	-27.09
+Jesús María	-64.09	-30.98
+Fontana	-59.02	-27.42
+Esquina	-59.53	-30.01
+Rawson	-65.10	-43.30
+Muñiz	-58.71	-34.56
+Allen	-67.83	-38.98
+Dolores	-57.68	-36.31
+Plottier	-68.23	-38.97
+Victoria	-60.15	-32.62
+Jardín América	-55.23	-27.04
+La Calera	-64.34	-31.34
+Tres Isletas	-60.43	-26.34
+La Paz	-59.65	-30.74
+Monte Caseros	-57.64	-30.25
+Veinticinco de Mayo	-60.17	-35.43
+Pérez	-60.77	-33.00
+Marcos Juárez	-62.11	-32.70
+Embarcación	-64.10	-23.21
+Monteros	-65.50	-27.17
+San Pedro	-54.11	-26.62
+San Martín de los Andes	-71.35	-40.16
+Villa Gesell	-56.97	-37.26
+Avellaneda	-59.66	-29.12
+Santo Tomé	-56.04	-28.55
+Montecarlo	-54.76	-26.57
+San Justo	-60.59	-30.79
+Villa Allende	-64.30	-31.29
+San José de Jáchal	-68.75	-30.24
+Aristóbulo del Valle	-54.90	-27.10
+Albardón	-68.53	-31.44
+Añatuya	-62.83	-28.46
+Deán Funes	-64.35	-30.42
+Arroyo Seco	-60.51	-33.15
+Laboulaye	-63.39	-34.13
+Cinco Saltos	-68.06	-38.82
+General Enrique Mosconi	-63.81	-22.60
+Vera	-60.21	-29.46
+Arroyito	-63.05	-31.42
+El Soberbio	-54.20	-27.30
+Diamante	-60.64	-32.07
+Joaquín V. González	-64.13	-25.11
+Pirané	-59.11	-25.73
+Villa Ocampo	-59.36	-28.49
+Villa Paula de Sarmiento	-68.54	-31.49
+Cosquín	-64.47	-31.25
+Sunchales	-61.56	-30.94
+Santa Elena	-59.79	-30.94
+Gálvez	-61.22	-32.03
+Rufino	-62.71	-34.27
+Saladas	-58.63	-28.25
+Crespo	-60.31	-32.03
+Firmat	-61.48	-33.46
+Río Segundo	-63.91	-31.65
+Puerto Rico	-55.02	-26.80
+Coronda	-60.92	-31.97
+San Antonio Oeste	-64.95	-40.73
+San Jorge	-61.86	-31.90
+Villa Nueva	-63.25	-32.43
+Río Ceballos	-64.32	-31.16
+Federal	-58.78	-30.95
+General Villegas	-63.01	-35.03
+Embalse	-64.42	-32.18
+General Pinedo	-61.28	-27.32
+Carcarañá	-61.15	-32.86
+San Javier	-59.93	-30.58
+Puerto Esperanza	-54.61	-26.02
+El Bolsón	-71.53	-41.96
+Wanda	-54.56	-25.97
+Unquillo	-64.32	-31.23
+San Luis del Palmar	-58.55	-27.51
+Catriel	-67.80	-37.88
+Morteros	-62.00	-30.71
+Bella Vista	-65.30	-27.03
+La Falda	-64.49	-31.09
+Clorinda	-57.72	-25.28
+La Punta	-66.31	-33.18
+Pico Truncado	-67.96	-46.79
+La Quiaca	-65.59	-22.10
+Funes	-60.81	-32.92
+Las Varillas	-62.72	-31.87
+Dos de Mayo	-54.69	-27.02
+Tinogasta	-67.56	-28.06
+Fray Luis A. Beltrán	-60.73	-32.79
+San Cristóbal	-61.24	-30.31
+Recreo	-65.06	-29.28
+Andalgalá	-66.32	-27.58
+Santa Lucía	-59.10	-28.99
+Tostado	-61.77	-29.23
+Rosario del Tala	-59.15	-32.30
+Federación	-57.90	-31.01
+Arauco	-66.79	-28.58
+Fraile Pintado	-64.80	-23.94
+Chamical	-66.31	-30.36
+Ceres	-61.95	-29.88
+Recreo	-60.73	-31.49
+Las Rosas	-61.58	-32.48
+El Colorado	-59.37	-26.31
+Oncativo	-63.68	-31.91
+General Acha	-64.60	-37.38
+Pilar	-63.88	-31.68
+Roldán	-60.91	-32.90
+Plaza Huincul	-69.21	-38.93
+Laguna Paiva	-60.66	-31.30
+Presidencia de la Plaza	-59.84	-27.00
+Campo Grande	-54.98	-27.21
+Villa Berthet	-60.41	-27.29
+Veinticinco de Mayo	-54.74	-27.38
+Las Toscas	-59.26	-28.35
+Cafayate	-65.98	-26.07
+Chos Malal	-70.27	-37.38
+Coronel Dorrego	-61.29	-38.72
+Oliva	-63.57	-32.04
+San Salvador	-58.51	-31.62
+Pampa del Indio	-59.94	-26.05
+La Carlota	-63.30	-33.42
+Humahuaca	-65.35	-23.21
+Las Parejas	-61.52	-32.68
+San Clemente del Tuyú	-56.72	-36.36
+Merlo	-65.01	-32.34
+San José de Feliciano	-58.75	-30.38
+San Bernardo	-60.71	-27.29
+Candelaria	-55.75	-27.46
+Quimilí	-62.42	-27.65
+Bernardo de Irigoyen	-53.65	-26.26
+El Trébol	-61.70	-32.20
+Campo Largo	-60.84	-26.80
+Junín de los Andes	-71.07	-39.95
+Almafuerte	-64.26	-32.19
+Hernando	-63.73	-32.43
+Corzuela	-60.97	-26.95
+San Carlos Centro	-61.09	-31.73
+Armstrong	-61.60	-32.78
+Ingeniero Guillermo N. Juárez	-61.85	-23.90
+Las Lomitas	-60.59	-24.71
+General Cabrera	-63.87	-32.81
+El Quebrachal	-64.07	-25.28
+Puerto Deseado	-65.89	-47.75
+Calchaquí	-60.29	-29.89
+San Martín	-68.50	-31.43
+Campo Ramón	-55.02	-27.45
+La Leonesa	-58.70	-27.04
+Leones	-62.30	-32.66
+Corral de Bustos	-62.18	-33.28
+Eduardo Castex	-64.29	-35.92
+Choele Choel	-65.66	-39.29
+El Carril	-65.49	-25.07
+Puerto Tirol	-59.08	-27.37
+Justo Daract	-65.18	-33.86
+Totoras	-61.17	-32.58
+Santa Rosa de Calamuchita	-64.54	-32.07
+Abra Pampa	-65.70	-22.72
+Malagueño	-64.36	-31.46
+Villa Elisa	-58.40	-32.16
+Villa Cañás	-61.61	-34.01
+Las Heras	-68.94	-46.54
+Campo Viera	-55.06	-27.33
+Las Lajitas	-64.19	-24.73
+Coronel Du Graty	-60.91	-27.68
+Capilla del Monte	-64.53	-30.86
+Clodomira	-64.13	-27.57
+Santa Sylvina	-61.14	-27.83
+Mburucuyá	-58.23	-28.05
+Vicuña Mackenna	-64.39	-33.92
+Viale	-60.01	-31.87
+Ibarreta	-59.86	-25.21
+Huinca Renancó	-64.38	-34.84
+Malvinas Argentinas	-64.06	-31.38
+General Ramírez	-60.20	-32.18
+Apolinario Saravia	-64.00	-24.43
+La Cruz	-56.64	-29.17
+Puerto Piray	-54.71	-26.47
+Taco Pozo	-63.27	-25.62
+Chicoana	-65.53	-25.11
+Puerto Vilelas	-58.94	-27.51
+Colonia Aurora	-54.52	-27.47
+El Galpón	-64.65	-25.38
+Canals	-62.89	-33.57
+Santa Rosa	-58.12	-28.26
+Sarmiento	-69.07	-45.59
+Garuhapé	-54.96	-26.82
+Brinkmann	-62.04	-30.87
+Calingasta	-69.42	-31.33
+Pampa del Infierno	-61.17	-26.51
+Coronel Moldes	-64.60	-33.62
+Fiambalá	-67.62	-27.67
+El Calafate	-72.28	-50.34
+Urdinarrain	-58.89	-32.69
+Bovril	-59.45	-31.34
+Simoca	-65.36	-27.26
+Alvear	-56.55	-29.10
+Itatí	-58.24	-27.27
+Lamarque	-65.70	-39.42
+Huillapima	-65.98	-28.73
+Yuto	-64.47	-23.64
+Nueve de Julio	-68.39	-31.67
+Nuestra Señora del Rosario de Caa Catí	-57.62	-27.75
+Villa La Angostura	-71.65	-40.76
+Hermoso Campo	-61.34	-27.61
+Justiniano Posse	-62.68	-32.88
+Concepción de la Sierra	-55.52	-27.98
+San Miguel	-57.59	-28.00
+Villa de Soto	-65.00	-30.86
+Sampacho	-64.72	-33.38
+La Cumbre	-64.49	-30.98
+Realicó	-64.24	-35.04
+Laguna Larga	-63.80	-31.78
+Villa del Totoral	-63.72	-30.82
+Villa María Grande	-59.90	-31.67
+La Cocha	-65.59	-27.77
+Malabrigo	-59.97	-29.35
+Intendente Alvear	-63.59	-35.23
+Sierra Grande	-65.36	-41.61
+Veinticinco de Mayo	-67.72	-37.77
+Arias	-62.40	-33.64
+Monte Maíz	-62.60	-33.20
+Monte Cristo	-63.94	-31.34
+San Agustín de Valle Fértil	-67.47	-30.63
+Cruz Alta	-61.81	-33.01
+Icaño	-65.33	-28.92
+Mina Clavero	-65.01	-31.72
+Aviá Terai	-60.73	-26.69
+General Fernández Oro	-67.92	-38.95
+Santa Rosa de Río Primero	-63.40	-31.15
+San Benito	-60.44	-31.78
+La Toma	-65.62	-33.05
+Trancas	-65.28	-26.23
+Alba Posse	-54.68	-27.57
+Río Turbio	-72.34	-51.54
+Yacimiento Río Turbio	-72.35	-51.57
+Los Frentones	-61.41	-26.41
+Victorica	-65.44	-36.22
+Ingeniero Luis A. Huergo	-67.24	-39.07
+San José	-55.78	-27.77
+Berrotarán	-64.39	-32.45
+Adelia María	-64.02	-33.63
+Los Altos	-65.50	-28.05
+Salsipuedes	-64.30	-31.14
+Fray Luis Beltrán	-65.76	-39.31
+Trevelin	-71.46	-43.09
+Senillosa	-68.43	-39.01
+Capayán	-66.05	-28.77
+Gobernador Roca	-55.46	-27.19
+Rada Tilly	-67.55	-45.92
+Larroque	-59.00	-33.04
+Puerto Libertad	-54.58	-25.92
+San Julián	-67.73	-49.31
+Mocoretá	-57.96	-30.62
+Suncho Corral	-63.43	-27.93
+Panambí	-54.92	-27.72
+Villa General Belgrano	-64.56	-31.98
+Capioví	-55.06	-26.93
+Villa Ojo de Agua	-63.69	-29.50
+Concepción del Bermejo	-60.95	-26.60
+Paso de la Patria	-58.57	-27.32
+Maciá	-59.40	-32.17
+Ingeniero Jacobacci	-69.55	-41.33
+Gaimán	-65.49	-43.29
+Perugorría	-58.61	-29.34
+Comandante Fontana	-59.68	-25.33
+Despeñaderos	-64.29	-31.82
+Tilcara	-65.40	-23.58
+Chañar Ladeado	-62.04	-33.33
+Huerta Grande	-64.49	-31.08
+Devoto	-62.31	-31.40
+General Conesa	-64.46	-40.10
+Balnearia	-62.67	-31.01
+Margarita Belén	-58.97	-27.26
+Sastre	-61.83	-31.77
+Monte Buey	-62.46	-32.92
+General Levalle	-63.92	-34.01
+Laborde	-62.86	-33.15
+Valle Hermoso	-64.48	-31.12
+Tilisarao	-65.29	-32.73
+Campo Gallo	-62.85	-26.58
+Santo Pipó	-55.41	-27.14
+Pozo del Molle	-62.92	-32.02
+Caimancito	-64.59	-23.74
+Villa Hernandarias	-59.98	-31.23
+Palo Santo	-59.34	-25.56
+Cerro Azul	-55.50	-27.63
+Beltrán	-64.06	-27.83
+Palma Sola	-64.30	-23.98
+Las Higueras	-64.29	-33.09
+Guatraché	-63.53	-37.67
+Graneros	-65.44	-27.65
+Tancacha	-63.98	-32.24
+Calilegua	-64.77	-23.77
+Cervantes	-67.39	-39.05
+Villa Huidobro	-64.59	-34.84
+El Alcázar	-54.82	-26.71
+Ingenio La Esperanza	-64.84	-24.23
+Campo Quijano	-65.64	-24.91
+Villa Berna	-64.73	-31.91
+Makallé	-59.29	-27.21
+Presidencia Roca	-59.60	-26.14
+Camilo Aldao	-62.09	-33.13
+Santa Clara	-64.66	-24.31
+Sumampa	-63.47	-29.38
+Concepción	-57.89	-28.39
+Macachín	-63.67	-37.14
+Ucacha	-63.51	-33.03
+Alejandro Roca	-63.72	-33.35
+Villa Cura Brochero	-65.02	-31.71
+28 de Noviembre	-72.21	-51.58
+Villa Giardino	-64.48	-31.03
+Las Lajas	-70.37	-38.52
+Ingeniero Luiggi	-64.47	-35.39
+Porteña	-62.07	-31.01
+Las Perdices	-63.71	-32.70
+Colonia Elisa	-59.52	-26.93
+James Craik	-63.47	-32.16
+Quilino	-64.50	-30.21
+Concarán	-65.24	-32.56
+Guaraní	-55.16	-27.52
+Noetinger	-62.31	-32.37
+La Tigra	-60.59	-27.11
+Santa Rosa del Conlara	-65.20	-32.34
+Puerto Ibicuy	-59.18	-33.75
+Lucas González	-59.53	-32.38
+San Cosme	-58.51	-27.37
+Hasenkamp	-59.84	-31.51
+Pampa de los Guanacos	-61.84	-26.23
+San Francisco de Laishí	-58.63	-26.24
+Loncopué	-70.62	-38.07
+Castro Barros	-65.73	-30.58
+San Antonio	-65.71	-28.01
+Isla Verde	-62.40	-33.24
+Las Garcitas	-59.80	-26.62
+Mendiolaza	-64.30	-31.27
+Comandante Luis Piedra Buena	-68.91	-49.99
+General Galarza	-59.40	-32.72
+Itá Ibaté	-57.34	-27.43
+Colonias Unidas	-59.63	-26.70
+Chichinales	-66.93	-39.12
+Santa Magdalena	-63.94	-34.52
+Estanislao del Campo	-60.09	-25.06
+Lago Puelo	-71.60	-42.07
+Villa Basilio Nievas	-68.73	-31.55
+Tafí del Valle	-65.71	-26.85
+San Antonio de los Cobres	-66.32	-24.22
+Villa General Guemes	-59.49	-24.76
+Villa Paranacito	-58.66	-33.71
+Pueblo Libertador	-59.39	-30.22
+La Escondida	-59.45	-27.11
+Pozo del Tigre	-60.32	-24.90
+Chimpay	-66.14	-39.16
+Tintina	-62.71	-27.03
+Quemú Quemú	-63.56	-36.05
+General Enrique Godoy	-67.16	-39.08
+La Eduvigis	-59.06	-26.84
+La Mendieta	-64.96	-24.31
+Etruria	-63.25	-32.94
+El Maitén	-71.17	-42.05
+Inriville	-62.23	-32.94
+Catriló	-63.42	-36.41
+Gancedo	-61.68	-27.49
+Aluminé	-70.92	-39.24
+Rancul	-64.68	-35.07
+Riachuelo	-58.74	-27.58
+El Aguilar	-65.68	-23.22
+Basail	-59.28	-27.89
+Seguí	-60.12	-31.96
+La Clotilde	-60.67	-27.13
+Los Helechos	-55.08	-27.55
+Villa General Mitre	-62.65	-29.14
+Valcheta	-66.16	-40.68
+Perito Moreno	-70.93	-46.59
+Colonia Benítez	-58.95	-27.33
+Riacho Eh-Eh	-58.28	-25.36
+Gobernador Juan E. Martínez	-58.94	-28.91
+General Vedia	-58.66	-26.93
+La Francia	-62.63	-31.41
+Villa del Rosario	-57.91	-30.80
+Azara	-55.68	-28.06
+Trenel	-64.13	-35.70
+Los Charrúas	-58.19	-31.18
+Puerto Santa Cruz	-68.52	-50.02
+Pomán	-66.22	-28.39
+Ruiz de Montoya	-55.05	-26.98
+Piedra del Águila	-70.07	-40.05
+San Carlos	-55.90	-27.75
+Colonia Barón	-63.85	-36.15
+Alejo Ledesma	-62.62	-33.61
+San Francisco del Monte de Oro	-66.13	-32.60
+Caraguatay	-54.78	-26.61
+San José de la Dormida	-63.95	-30.35
+Morrison	-62.83	-32.59
+Picún Leufú	-69.29	-39.52
+Los Juríes	-62.11	-28.47
+Cuesta Blanca	-64.57	-31.49
+Naschel	-65.38	-32.92
+Del Campillo	-64.50	-34.38
+Ancasti	-65.50	-28.81
+Dos Arroyos	-55.25	-27.70
+Tacuarendí	-59.26	-28.41
+Napenay	-60.62	-26.73
+Toledo	-64.01	-31.56
+La Para	-63.00	-30.89
+Hersilia	-61.84	-30.00
+Tolhuin	-67.20	-54.51
+La Verde	-59.37	-27.13
+Tres Algarrobos	-62.77	-35.19
+General Campos	-58.40	-31.52
+Villa Trinidad	-61.88	-30.21
+Río Mayo	-70.26	-45.69
+Dolavón	-65.71	-43.31
+Winifreda	-64.23	-36.23
+Sauce de Luna	-59.22	-31.24
+San Basilio	-64.31	-33.50
+San Agustín	-64.37	-31.98
+Vista Alegre	-68.18	-38.75
+Loreto	-57.28	-27.77
+General San Martín	-63.60	-37.98
+Vinchina	-68.21	-28.76
+Villa del Dique	-64.46	-32.18
+Elena	-64.39	-32.57
+Los Surgentes	-62.02	-32.98
+Sacanta	-63.05	-31.66
+Villa Mugueta	-61.06	-33.31
+Contraalmirante Cordero	-68.15	-38.72
+Jacinto Arauz	-63.43	-38.09
+Laguna Yema	-61.24	-24.25
+Arroyo Cabral	-63.40	-32.49
+Los Cóndores	-64.28	-32.32
+Los Menucos	-68.09	-40.84
+Villa Atamisqui	-63.82	-28.50
+Nueve de Julio	-58.83	-28.84
+Serrano	-63.54	-34.47
+Mainque	-67.30	-39.07
+Andacollo	-70.67	-37.18
+Londres	-67.13	-27.71
+General Roca	-61.92	-32.73
+Pascanas	-63.04	-33.13
+Oro Verde	-60.52	-31.83
+Charadai	-59.86	-27.66
+Villa Las Rosas	-65.05	-31.95
+Buena Esperanza	-65.25	-34.76
+Villa Valeria	-64.92	-34.34
+Guatimozín	-62.44	-33.46
+Hoyo de Epuyén	-71.51	-42.07
+Santa Isabel	-66.94	-36.23
+Maimará	-65.41	-23.62
+Colonia Dora	-62.95	-28.60
+La Granja	-64.27	-31.01
+Caleufú	-64.56	-35.60
+Miguel Riglos	-63.69	-36.85
+Tío Pujio	-63.36	-32.29
+La Playosa	-63.03	-32.10
+Santiago Temple	-63.42	-31.39
+Unión	-65.95	-35.15
+Chavarría	-58.57	-28.95
+Ubajay	-58.31	-31.79
+Herradura	-58.31	-26.49
+Puerto Leoni	-55.17	-26.99
+Ordóñez	-62.87	-32.84
+Saturnino M. Laspiur	-62.48	-31.70
+Hualfín	-66.83	-27.23
+Serrezuela	-65.39	-30.64
+Candelaria	-65.82	-32.06
+Gobernador Mansilla	-59.35	-32.54
+Picada Gobernador López	-55.25	-27.67
+Parera	-64.50	-35.15
+Mojón Grande	-55.16	-27.71
+Mariano Moreno	-70.02	-38.75
+Samuhú	-60.39	-27.52
+Buta Ranquil	-69.88	-37.05
+Maquinchao	-68.70	-41.25
+Arrufó	-61.73	-30.23
+Cachí	-66.17	-25.12
+Gobernador Costa	-70.60	-44.05
+Santa Eufemia	-63.28	-33.18
+Achiras	-64.99	-33.18
+Bonpland	-55.48	-27.48
+Villa Bustos	-67.02	-29.29
+El Hoyo	-63.23	-27.03
+Arroyo del Medio	-55.40	-27.70
+Alpachiri	-63.77	-37.38
+General Baldissera	-62.31	-33.12
+Yapeyú	-56.82	-29.47
+Capitán Solari	-59.56	-26.80
+Las Acequias	-63.98	-33.28
+Laguna Naick-Neck	-58.09	-25.25
+Yataity Calle	-58.91	-29.02
+Caseros	-58.48	-32.46
+Saldán	-64.31	-31.30
+Villa Ascasubi	-63.89	-32.16
+San Francisco del Chañar	-63.94	-29.79
+Santa Ana	-57.93	-30.90
+Pedro R. Fernández	-58.66	-28.75
+Los Antiguos	-71.63	-46.55
+Sebastián Elcano	-63.59	-30.16
+Burruyacú	-64.74	-26.50
+Los Telares	-63.45	-28.98
+Mariano I. Loza	-58.19	-29.38
+La Adela	-64.08	-38.98
+Santa Rosa de Tastil	-65.97	-24.45
+Florentino Ameghino	-55.13	-27.57
+Miramar	-62.68	-30.92
+Anguil	-64.01	-36.53
+Felipe Yofré	-58.34	-29.10
+Domínguez	-58.96	-31.99
+Villa Rumipal	-64.48	-32.19
+Obispo Trejo	-63.41	-30.78
+Los Varela	-65.87	-27.93
+Luján	-65.94	-32.37
+Ticino	-63.44	-32.69
+Corralito	-64.19	-32.02
+Doblas	-64.01	-37.15
+La Criolla	-58.11	-31.27
+Coronel Belisle	-65.95	-39.19
+Puerto Bermejo	-58.51	-26.93
+Hernández	-60.02	-32.34
+Bernasconi	-63.74	-37.90
+Cruz de los Milagros	-59.00	-28.84
+Marull	-62.83	-30.99
+Buchardo	-63.51	-34.72
+Pampa Almirón	-59.12	-26.70
+Añelo	-68.79	-38.35
+San Pedro	-65.17	-27.95
+Mattaldi	-64.17	-34.48
+Piedras Blancas	-59.95	-31.19
+Alto Río Senguer	-70.82	-45.04
+Santa María	-55.41	-27.93
+Lonquimay	-63.62	-36.47
+Palmar Grande	-57.90	-27.94
+Coté-Lai	-59.60	-27.50
+Puerta de Corral Quemado	-66.94	-27.23
+Colonia Elía	-58.33	-32.67
+Bernardo Larroudé	-63.58	-35.02
+Santa Catalina - Dique Lujan	-58.71	-34.38
+Viamonte	-63.10	-33.75
+Laguna Limpia	-59.68	-26.50
+Herrera	-58.63	-32.43
+Villa Concepción del Tío	-62.81	-31.32
+Aranguren	-60.16	-32.24
+Carnerillo	-64.02	-32.91
+Idiazábal	-63.03	-32.81
+Villa Urquiza	-60.38	-31.65
+Agua de Oro	-64.30	-31.07
+Cariló	-56.89	-37.17
+Telén	-65.51	-36.26
+Wenceslao Escalante	-62.77	-33.17
+Las Junturas	-63.45	-31.83
+Puerto Yeruá	-58.02	-31.54
+Villa Mantero	-58.75	-32.40
+Carrilobo	-63.12	-31.87
+Los Laureles	-59.74	-29.37
+Altos de Chipión	-62.34	-30.96
+El Tío	-62.83	-31.38
+Juan Pujol	-57.86	-30.42
+Alta Italia	-64.11	-35.33
+San Justo	-58.44	-32.45
+Pilcaniyeu	-70.72	-41.12
+Villa Reducción	-63.86	-33.20
+Conscripto Bernardi	-59.08	-31.05
+José de San Martín	-70.47	-44.05
+Lapachito	-59.39	-27.16
+Chorotis	-61.40	-27.92
+Libertad	-57.82	-30.04
+General Alvear	-55.17	-27.43
+Lomas de Vallejos	-57.92	-27.74
+Gato Colorado	-61.19	-28.02
+Ceibas	-58.75	-33.43
+El Huecú	-70.58	-37.65
+El Arañado	-62.89	-31.74
+La Maruja	-64.94	-35.67
+Río Pico	-71.37	-44.18
+Sierra Colorada	-67.76	-40.58
+Dalmacio Vélez Sársfield	-63.58	-32.61
+Coronel Baigorria	-64.36	-32.85
+Tabossi	-59.93	-31.80
+Las Ovejas	-70.75	-36.99
+San Gustavo	-59.40	-30.69
+Comallo	-70.27	-41.03
+Pronunciamiento	-58.44	-32.34
+Embajador Martini	-64.28	-35.39
+Costa Sacate	-63.76	-31.65
+General Enrique Mosconi	-62.30	-23.22
+Villa Escolar	-58.67	-26.62
+Santa Anita	-58.79	-32.17
+San Antonio de Litín	-62.63	-32.21
+Tres Capones	-55.60	-28.01
+San Carlos	-65.10	-31.18
+Los Conquistadores	-58.47	-30.59
+Mutquín	-66.14	-28.32
+Salsacate	-65.09	-31.32
+Arata	-64.36	-35.64
+Loreto	-55.52	-27.33
+Uriburu	-63.86	-36.51
+Piquillín	-63.76	-31.30
+Herlitzka	-58.26	-27.57
+Villa Tulumba	-64.12	-30.40
+Cerro Corá	-55.61	-27.51
+Garruchos	-55.65	-28.17
+Cavanagh	-62.34	-33.48
+La Cesira	-62.97	-33.95
+Italó	-63.78	-34.79
+Colonia La Tordilla	-63.06	-31.24
+Mártires	-55.38	-27.42
+Aldea San Antonio	-58.71	-32.62
+Colonia San Bartolomé	-62.72	-31.53
+Bella Italia	-61.41	-31.28
+Barrancas	-69.92	-36.82
+El Rodeo	-65.87	-28.22
+Camarones	-65.71	-44.80
+La Puerta de San José	-67.02	-27.55
+Pasco	-63.34	-32.75
+Bonpland	-57.43	-29.82
+Ciervo Petiso	-59.63	-26.58
+Cañada de Luque	-63.72	-30.73
+Cintra	-62.65	-32.31
+Darwin	-65.74	-39.20
+Los Cocos	-64.50	-30.92
+Almafuerte	-55.40	-27.51
+Huanchillas	-63.64	-33.67
+Las Varas	-62.62	-31.80
+General Manuel J. Campos	-63.59	-37.46
+Chazón	-63.28	-33.08
+Charras	-64.05	-33.02
+Antofagasta de la Sierra	-67.41	-26.06
+Villa General Roca	-66.45	-32.67
+Aimogasta	-66.81	-28.56
+Alberti	-60.28	-35.03
+Algarrobo del Águila	-67.15	-36.40
+Aminga	-66.93	-28.85
+Apóstoles	-55.75	-27.91
+Arraga	-64.22	-28.05
+Arrecifes	-60.10	-34.06
+Avellaneda	-58.37	-34.66
+Ayacucho	-58.49	-37.15
+Banda del Río Salí	-65.17	-26.83
+Bandera	-62.27	-28.89
+Baradero	-59.51	-33.81
+Bañado de Ovanta	-65.32	-28.11
+Bella Vista	-59.04	-28.51
+Belén	-67.03	-27.65
+Belén de Escobar	-58.79	-34.35
+Benito Juárez	-59.81	-37.67
+Berisso	-57.88	-34.87
+Berón de Astrada	-57.53	-27.55
+Bragado	-60.49	-35.12
+Brandsen	-58.23	-35.17
+Brea Pozo	-63.95	-28.24
+Capilla del Señor	-59.10	-34.29
+Capitán Sarmiento	-59.79	-34.17
+Carhué	-62.76	-37.18
+Carlos Casares	-61.36	-35.62
+Carlos Tejedor	-62.42	-35.39
+Carmen de Areco	-59.82	-34.38
+Carmen de Patagones	-62.98	-40.80
+Caseros	-58.56	-34.60
+Castelli	-57.80	-36.09
+Cañuelas	-58.76	-35.05
+Cerrillos	-65.49	-24.90
+Chascomús	-58.01	-35.57
+Chepes	-66.59	-31.34
+Chumbicha	-66.23	-28.85
+Colón	-58.14	-32.22
+Colón	-61.10	-33.90
+Concepción	-65.60	-27.34
+Coronel Pringles	-61.36	-37.98
+Coronel Vidal	-57.73	-37.45
+Cuchillo Có	-64.64	-38.33
+Daireaux	-61.75	-36.60
+El Alto	-65.36	-28.31
+El Carmen	-65.26	-24.39
+El Cuy	-68.34	-39.93
+El Simbolar	-64.90	-27.97
+Eldorado	-54.62	-26.40
+Empedrado	-58.81	-27.95
+Ensenada	-57.91	-34.86
+Espinillo	-58.55	-24.98
+Famatina	-67.52	-28.92
+Fernández	-63.89	-27.92
+Florencio Varela	-58.40	-34.83
+Florentino Ameghino	-62.47	-34.84
+Frías	-65.13	-28.64
+Garza	-63.54	-28.15
+Gastre	-69.22	-42.26
+General Alvear	-60.01	-36.02
+General Alvear	-67.69	-34.98
+General Arenales	-61.31	-34.30
+General Belgrano	-58.49	-35.77
+General Conesa	-57.33	-36.52
+General Guido	-57.79	-36.64
+General Juan Madariaga	-57.14	-37.00
+General La Madrid	-61.26	-37.25
+General Las Heras	-58.95	-34.93
+General Lavalle	-56.94	-36.41
+General Lavalle	-68.59	-32.72
+General Martín Miguel de Güemes	-65.05	-24.67
+General Pinto	-61.89	-34.76
+General Rodríguez	-58.95	-34.61
+General San Martín	-58.53	-34.57
+General Viamonte	-61.04	-35.00
+Gobernador Gregores	-70.25	-48.75
+Godoy Cruz	-68.84	-32.93
+Guachipas	-65.51	-25.52
+Guaminí	-62.42	-37.01
+Guernica	-58.38	-34.92
+Helvecia	-60.09	-31.10
+Henderson	-61.72	-36.30
+Herrera	-63.07	-28.48
+Iruya	-65.22	-22.79
+Ituzaingó	-58.66	-34.66
+Ituzaingó	-56.68	-27.58
+José María Ezeiza	-58.53	-34.85
+Junín	-68.48	-33.15
+La Banda	-64.24	-27.73
+La Caldera	-65.38	-24.60
+La Candelaria	-65.05	-26.13
+La Cañada	-63.77	-27.71
+La Consulta	-69.12	-33.74
+La Merced	-65.66	-28.15
+La Paz	-67.55	-33.46
+La Poma	-66.20	-24.72
+La Puerta	-65.79	-28.17
+La Viña	-65.57	-25.47
+Lanús	-58.40	-34.70
+Laprida	-60.80	-37.54
+Las Coloradas	-70.59	-39.56
+Las Flores	-59.10	-36.01
+Las Heras	-68.83	-32.85
+Las Plumas	-67.28	-43.72
+Leandro N. Alem	-55.32	-27.60
+Leleque	-71.07	-42.41
+Libertador General San Martín	-65.68	-32.41
+Limay Mahuida	-66.67	-37.16
+Lobería	-58.79	-38.16
+Lobos	-59.10	-35.19
+Lomas de Zamora	-58.41	-34.76
+Luján de Cuyo	-68.88	-33.04
+Magdalena	-57.51	-35.08
+Maipú	-57.88	-36.86
+Maipú	-68.78	-32.98
+Malanzán	-66.61	-30.80
+Malargüe	-69.58	-35.48
+Mar del Tuyú	-56.69	-36.58
+Marcos Paz	-58.84	-34.78
+Melincué	-61.45	-33.66
+Metán	-64.97	-25.50
+Milagro	-65.99	-31.01
+Miramar	-57.84	-38.27
+Molinos	-66.29	-25.44
+Monte Hermoso	-61.29	-38.98
+Monte Quemado	-62.83	-25.81
+Médanos	-62.69	-38.83
+Navarro	-59.28	-35.01
+Nogoyá	-59.79	-32.39
+Nueva Esperanza	-64.24	-26.20
+Olivos	-58.49	-34.51
+Olta	-66.26	-30.63
+Paso de Indios	-69.05	-43.86
+Patquía	-66.88	-30.05
+Pehuajó	-61.90	-35.81
+Pellegrini	-63.17	-36.27
+Pigüé	-62.40	-37.61
+Pila	-58.14	-36.00
+Pinamar	-56.86	-37.11
+Pozo Hondo	-64.49	-27.17
+Puan	-62.77	-37.55
+Puelches	-65.91	-38.15
+Ramallo	-60.01	-33.49
+Ranchos	-58.32	-35.52
+Rauch	-59.09	-36.77
+Rinconada	-66.17	-22.44
+Rincón de Los Sauces	-68.93	-37.40
+Rivadavia	-68.46	-33.19
+Rivadavia	-68.65	-31.55
+Rivadavia	-62.89	-24.19
+Rodeo	-69.14	-30.21
+Rojas	-60.73	-34.20
+Roque Pérez	-59.33	-35.40
+Rosario de Lerma	-65.58	-24.98
+Rosario de la Frontera	-64.97	-25.80
+Río Colorado	-64.09	-38.99
+Saladillo	-59.78	-35.64
+Salliqueló	-62.96	-36.75
+Salto	-60.25	-34.29
+San Andrés de Giles	-59.44	-34.45
+San Antonio	-65.33	-24.37
+San Antonio de Areco	-59.47	-34.25
+San Blas de los Sauces	-67.09	-28.41
+San Carlos	-65.93	-25.89
+San Carlos de Bolívar	-61.12	-36.23
+San Cayetano	-59.61	-38.35
+San Ignacio	-55.53	-27.26
+San Isidro	-65.73	-28.46
+San Isidro de Lules	-65.34	-26.93
+San Javier	-55.14	-27.87
+San José	-65.70	-28.38
+San Justo	-58.56	-34.68
+San Lorenzo	-60.74	-32.74
+San Miguel del Monte	-58.81	-35.44
+San Roque	-58.71	-28.57
+San Vicente	-58.42	-35.02
+Santa Ana	-55.58	-27.37
+Santa Catalina	-66.05	-21.94
+Santa María	-66.05	-26.70
+Santa Rosa	-68.15	-33.25
+Santa Victoria	-64.97	-22.25
+Sauce	-58.79	-30.09
+Saujil	-66.21	-28.17
+Sañogasta	-67.12	-29.10
+Selva	-62.05	-29.77
+Suipacha	-59.69	-34.77
+Susques	-66.37	-23.40
+Tama	-66.53	-30.51
+Tamberías	-69.42	-31.46
+Tapalqué	-60.03	-36.35
+Tecka	-70.81	-43.49
+Telsen	-66.94	-42.44
+Toay	-64.38	-36.67
+Tornquist	-62.22	-38.10
+Trenque Lauquen	-62.73	-35.97
+Tres Lomas	-62.86	-36.46
+Tumbaya	-65.47	-23.86
+Tunuyán	-69.02	-33.58
+Tupungato	-69.15	-33.37
+Ulapes	-66.24	-31.57
+Valle Grande	-64.95	-23.48
+Vedia	-61.54	-34.50
+Verónica	-57.34	-35.39
+Villa Aberastain	-68.58	-31.65
+Villa Castelli	-68.22	-29.01
+Villa Krause	-68.53	-31.57
+Villa Media Agua	-68.42	-31.98
+Villa Nueva	-68.78	-32.90
+Villa Santa Rosa	-68.31	-31.74
+Villa Unión	-62.79	-29.41
+Villa Unión	-68.23	-29.32
+Villa de María	-63.72	-29.90
+Villa del Rosario	-63.53	-31.56
+Villa del Salvador	-68.40	-31.44
+Ñorquinco	-70.90	-41.85

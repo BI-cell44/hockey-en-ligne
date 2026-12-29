@@ -1,0 +1,1011 @@
+Sydney	151.21	-33.87
+Melbourne	144.96	-37.81
+Brisbane	153.03	-27.47
+Perth	115.86	-31.95
+Adelaide	138.60	-34.93
+Gold Coast	153.43	-28.00
+Canberra	149.13	-35.28
+Newcastle	151.78	-32.93
+Wollongong	150.89	-34.42
+Logan City	153.11	-27.64
+Geelong	144.36	-38.15
+Hobart	147.33	-42.88
+Townsville	146.81	-19.27
+Cairns	145.77	-16.92
+Toowoomba	151.95	-27.56
+Darwin	130.84	-12.46
+Rockingham	115.73	-32.28
+Launceston	147.13	-41.44
+Bendigo	144.28	-36.76
+Ballarat	143.85	-37.57
+Mandurah	115.72	-32.53
+Mackay	149.17	-21.15
+Bundaberg	152.35	-24.87
+Bunbury	115.64	-33.33
+Maitland	151.56	-32.73
+Rockhampton	150.51	-23.38
+Adelaide Hills	138.71	-34.91
+Hervey Bay	152.77	-25.29
+Tamworth	150.93	-31.09
+Port Macquarie	152.91	-31.43
+Dubbo	148.60	-32.24
+Orange	149.10	-33.28
+St Albans	144.80	-37.74
+Frankston East	145.13	-38.13
+Albany	117.88	-35.03
+Bathurst	149.58	-33.42
+Mildura	142.16	-34.19
+Shepparton	145.40	-36.38
+Gladstone	151.26	-23.85
+Kwinana	115.78	-32.23
+Warrnambool	142.49	-38.38
+Liverpool	150.93	-33.92
+Parramatta	151.00	-33.82
+Geraldton	114.61	-28.78
+Coffs Harbour	153.11	-30.30
+Alice Springs	133.88	-23.70
+Mount Gambier	140.78	-37.83
+Palmerston	130.98	-12.49
+Traralgon	146.54	-38.20
+Armidale	151.67	-30.50
+Mount Isa	139.50	-20.73
+Goulburn	149.72	-34.75
+Hornsby	151.10	-33.70
+Busselton	115.35	-33.65
+Balwyn North	145.09	-37.79
+Gawler	138.75	-34.60
+Burnie	145.90	-41.06
+Wodonga	146.89	-36.12
+Narangba	152.96	-27.20
+Griffith	146.05	-34.29
+Broken Hill	141.45	-31.97
+Wangaratta	146.32	-36.36
+Capalaba	153.20	-27.54
+Taree	152.45	-31.91
+Maryborough	152.70	-25.54
+Warragul	145.93	-38.16
+Cessnock	151.36	-32.83
+Burwood	145.12	-37.85
+Emerald	148.16	-23.52
+Murray Bridge	139.27	-35.12
+West Wodonga	146.85	-36.12
+Horsham	142.20	-36.71
+Fawkner	144.97	-37.72
+Echuca	144.75	-36.14
+Port Lincoln	135.87	-34.73
+Forster	152.52	-32.18
+Morwell	146.39	-38.23
+Mount Barker	138.87	-35.07
+Ocean Grove	144.52	-38.26
+Sale	147.07	-38.11
+Devonport	146.35	-41.18
+Yeppoon	150.74	-23.13
+Port Pirie	138.02	-33.19
+Campbelltown	150.82	-34.07
+Coomera	153.34	-27.84
+Prospect	138.59	-34.88
+Torquay	144.33	-38.33
+Goonellabah	153.32	-28.82
+Dalby	151.26	-27.18
+Clarkson	115.72	-31.68
+Woodridge	153.10	-27.63
+Newman	119.74	-23.36
+Warwick	152.03	-28.22
+Muswellbrook	150.89	-32.26
+Maylands	115.89	-31.93
+Moranbah	148.05	-22.00
+Drouin	145.86	-38.14
+Karratha	116.85	-20.74
+Turramurra	151.13	-33.73
+Caulfield South	145.03	-37.90
+Inverell	151.11	-29.77
+Happy Valley	138.53	-35.08
+Bowen	148.25	-20.01
+Mareeba	145.42	-16.99
+Parkes	148.18	-33.14
+Gracemere	150.46	-23.44
+Mudgee	149.59	-32.59
+Wallan	144.98	-37.42
+Pymble	151.14	-33.74
+Swan Hill	143.55	-35.34
+Casino	153.05	-28.86
+Gympie	152.66	-26.19
+Mona Vale	151.30	-33.68
+Grafton	152.93	-29.68
+Bowral	150.42	-34.48
+Elsternwick	145.00	-37.89
+Young	148.30	-34.31
+Benalla	145.98	-36.55
+Kingaroy	151.84	-26.54
+New Lambton	151.71	-32.93
+Cowra	148.70	-33.84
+Moree	149.84	-29.46
+Gunnedah	150.26	-30.98
+Hamilton	142.02	-37.74
+Redlynch	145.70	-16.93
+Nowra	150.60	-34.88
+Charters Towers	146.26	-20.08
+Kempsey	152.83	-31.08
+Portland	141.60	-38.35
+Joondalup	115.77	-31.74
+Newport	151.31	-33.66
+Tweed Heads	153.55	-28.18
+Athelstone	138.70	-34.87
+Ballina	153.57	-28.86
+Ayr	147.41	-19.57
+Colac	143.58	-38.34
+Kelso	149.60	-33.42
+Gisborne	144.59	-37.49
+Leeton	146.40	-34.55
+Moe	146.26	-38.18
+Mosman Park	115.76	-32.01
+Forbes	148.01	-33.38
+Quinns Rocks	115.70	-31.67
+Moss Vale	150.37	-34.55
+Bentley	115.92	-32.00
+Darley	144.44	-37.66
+Ararat	142.93	-37.29
+Mango Hill	153.02	-27.24
+Port Douglas	145.47	-16.48
+Katoomba	150.31	-33.72
+Bargara	152.46	-24.81
+Salisbury	138.63	-34.77
+Campbelltown	138.67	-34.88
+West Busselton	115.32	-33.66
+Claremont	115.78	-31.98
+Narrabri	149.78	-30.32
+Kilmore	144.95	-37.30
+Maryborough	143.74	-37.05
+Deniliquin	144.95	-35.53
+Kelvin Grove	153.01	-27.45
+Mooroopna	145.35	-36.40
+Tamborine Mountain	153.20	-27.97
+Yarrawonga	146.00	-36.02
+Atherton	145.48	-17.27
+Margaret River	115.08	-33.96
+Bairnsdale	147.61	-37.82
+Collie	116.16	-33.36
+Carnarvon	113.66	-24.88
+Healesville	145.52	-37.65
+Chinchilla	150.63	-26.74
+Mindarie	115.71	-31.69
+Blaxland	150.60	-33.75
+Clifton Springs	144.56	-38.16
+East Fremantle	115.77	-32.04
+Cottesloe	115.76	-31.99
+Roma	148.79	-26.57
+Kyabram	145.05	-36.31
+Phillip Island	145.23	-38.48
+Noosa Heads	153.09	-26.39
+Sanctuary Point	150.63	-35.10
+Gatton	152.28	-27.56
+Urraween	152.82	-25.30
+Yamba	153.36	-29.44
+Kyneton	144.45	-37.24
+Kiama	150.85	-34.67
+Kununurra	128.74	-15.78
+Albion Park Rail	150.79	-34.57
+Belmont	115.93	-31.94
+Kalamunda	116.06	-31.97
+Castlemaine	144.22	-37.07
+Pottsville	153.56	-28.39
+Cootamundra	148.03	-34.64
+Goondiwindi	150.31	-28.55
+Cooma	149.12	-36.24
+Jindabyne	148.62	-36.42
+Heathridge	115.76	-31.76
+Nambucca Heads	153.01	-30.64
+Northam	116.67	-31.65
+Bomaderry	150.61	-34.85
+Port Augusta	137.77	-32.50
+Ulladulla	150.47	-35.36
+Yass	148.91	-34.84
+Byron Bay	153.61	-28.65
+Beaudesert	153.00	-27.99
+Strathalbyn	138.89	-35.26
+Lennox Head	153.59	-28.79
+Queanbeyan	149.23	-35.35
+Bacchus Marsh	144.44	-37.67
+Tuncurry	152.50	-32.17
+Wauchope	152.73	-31.46
+Seymour	145.14	-37.03
+Nuriootpa	139.00	-34.47
+Toormina	153.09	-30.35
+Ulverstone	146.18	-41.16
+Tumut	148.22	-35.31
+Moama	144.76	-36.10
+South Grafton	152.93	-29.71
+Nambucca	152.98	-30.63
+Biloela	150.52	-24.40
+Cannonvale	148.70	-20.28
+Glen Innes	151.74	-29.73
+Blackwater	148.88	-23.58
+Klemzig	138.64	-34.88
+Stawell	142.78	-37.06
+Naracoorte	140.74	-36.96
+Barrack Heights	150.86	-34.56
+Wynyard	145.73	-40.99
+Cobram	145.64	-35.92
+Mullaloo	115.74	-31.78
+Grange	138.49	-34.90
+Caulfield	145.02	-37.88
+Mittagong	150.45	-34.45
+Woodend	144.53	-37.35
+Point Vernon	152.82	-25.26
+Alstonville	153.44	-28.84
+Richmond	150.75	-33.60
+Scone	150.87	-32.05
+East Ballina	153.59	-28.86
+Port Hedland	118.61	-20.31
+Sarina	149.22	-21.42
+Shell Cove	150.86	-34.59
+Woolgoolga	153.20	-30.11
+Leongatha	145.95	-38.48
+Red Hill	148.50	-20.32
+Stanthorpe	151.93	-28.65
+New Norfolk	147.06	-42.78
+Wingham	152.37	-31.87
+Albury	146.92	-36.07
+Corowa	146.39	-36.00
+Broome	122.24	-17.96
+Inverloch	145.72	-38.63
+Bennett Springs	115.95	-31.86
+Bannockburn	144.17	-38.05
+Tannum Sands	151.37	-23.95
+Irymple	142.17	-34.24
+Iluka	115.73	-31.74
+Ocean Shores	153.54	-28.51
+Lithgow	150.15	-33.48
+Jordan Springs	150.73	-33.72
+Singleton	151.17	-32.57
+Calliope	151.20	-24.01
+Maffra	146.98	-37.97
+East Lismore	153.29	-28.83
+Tahmoor	150.59	-34.22
+Laverton	144.77	-37.86
+Dunsborough	115.10	-33.61
+Worrigee	150.63	-34.90
+Red Cliffs	142.19	-34.31
+Nairne	138.91	-35.03
+Millicent	140.35	-37.59
+Glenbrook	150.62	-33.77
+West Kempsey	152.83	-31.06
+Hazelbrook	150.46	-33.72
+Lakes Entrance	148.00	-37.87
+South West Rocks	153.04	-30.89
+Mansfield	146.09	-37.05
+Junee	147.58	-34.87
+Melville	116.73	-28.18
+Leura	150.33	-33.72
+Wonthaggi	145.59	-38.61
+White Rock	145.76	-16.97
+Cowes	145.24	-38.45
+Pinjarra	115.87	-32.63
+Picton	150.61	-34.17
+Churchill	146.41	-38.31
+Oakey	151.72	-27.43
+Parkside	138.61	-34.95
+Boyne Island	151.35	-23.95
+Bega	149.84	-36.67
+Reynella	138.53	-35.09
+Renmark	140.75	-34.18
+Encounter Bay	138.60	-35.57
+Nickol	116.80	-20.75
+Caloundra	153.12	-26.80
+Romsey	144.74	-37.35
+Temora	147.54	-34.45
+Roxby Downs	136.90	-30.56
+Narromine	148.24	-32.23
+Alexandra Headland	153.10	-26.67
+Singleton Heights	151.16	-32.54
+Blair Athol	138.60	-34.86
+Ingham	146.16	-18.65
+Tanunda	138.96	-34.52
+Loxton	140.57	-34.45
+Tatura	145.23	-36.44
+Numurkah	145.44	-36.09
+Narrandera	146.55	-34.75
+Port Augusta West	137.76	-32.49
+Old Bar	152.59	-31.97
+Bargo	150.58	-34.29
+Korumburra	145.82	-38.43
+Bellerive	147.37	-42.88
+Manjimup	116.15	-34.24
+George Town	146.83	-41.11
+Narrogin	117.18	-32.93
+Broadford	145.05	-37.20
+Ettalong	151.34	-33.51
+Kalgoorlie	121.47	-30.75
+Mount Coolum	153.09	-26.57
+Berri	140.60	-34.28
+Cobar	145.83	-31.50
+Victor Harbor	138.62	-35.55
+Drysdale	144.57	-38.17
+Derby	123.63	-17.30
+Tenterfield	152.02	-29.05
+Lowood	152.58	-27.47
+Wellington	148.95	-32.56
+Bungendore	149.44	-35.25
+Latrobe	146.42	-41.25
+Dysart	148.35	-22.59
+East Devonport	146.39	-41.19
+Merimbula	149.91	-36.89
+Thirlmere	150.57	-34.20
+Moruya	150.08	-35.91
+Elimbah	152.95	-27.02
+Faulconbridge	150.53	-33.70
+Legana	147.05	-41.37
+Lismore	153.28	-28.81
+Scarness	152.86	-25.28
+Edge Hill	145.75	-16.90
+Margate	147.26	-43.03
+Kerang	143.92	-35.73
+Smithton	145.12	-40.85
+Cloncurry	140.51	-20.71
+Suffolk Park	153.61	-28.69
+Bellingen	152.90	-30.45
+Sawtell	153.10	-30.36
+Westbrook	151.87	-27.62
+Marion	138.55	-35.00
+Trafalgar	146.15	-38.21
+Somerset	145.83	-41.04
+Longford	147.12	-41.61
+Beechworth	146.69	-36.36
+Penguin	146.07	-41.12
+North Gosford	151.35	-33.41
+Laidley	152.39	-27.63
+Marian	148.94	-21.14
+Maleny	152.85	-26.76
+Exmouth	114.12	-21.93
+Longreach	144.25	-23.44
+Barwon Heads	144.49	-38.27
+Katanning	117.56	-33.69
+Silverdale	150.61	-33.92
+Proserpine	148.58	-20.40
+Mullumbimby	153.50	-28.55
+Whyalla	137.56	-33.03
+Nanango	152.00	-26.67
+Buninyong	143.88	-37.65
+Darlington	116.08	-31.92
+Shellharbour	150.87	-34.58
+Wallaroo	137.63	-33.94
+Charleville	146.24	-26.41
+Sussex Inlet	150.59	-35.16
+Portarlington	144.66	-38.12
+Bridgewater	138.77	-35.01
+Brighton	138.52	-35.02
+Condobolin	147.15	-33.09
+Maddingley	144.43	-37.69
+Clermont	147.64	-22.82
+Nhulunbuy	136.78	-12.18
+Hermit Park	146.80	-19.29
+Quirindi	150.68	-31.51
+McKail	117.83	-34.99
+Blayney	149.25	-33.53
+Coonabarabran	149.28	-31.28
+Lake Cathie	152.85	-31.55
+Evans Head	153.43	-29.12
+Tom Price	117.79	-22.69
+Willaston	138.74	-34.59
+Falls Creek	147.28	-36.87
+Paynesville	147.72	-37.92
+Port Fairy	142.24	-38.39
+Harvey	115.92	-33.08
+Aldgate	138.73	-35.02
+West Wyalong	147.20	-33.92
+Camperdown	143.15	-38.23
+Katherine East	132.29	-14.47
+Oberon	149.86	-33.70
+Clare	138.61	-33.83
+Fernvale	152.65	-27.45
+Clifton Beach	145.67	-16.76
+Walkerston	149.06	-21.16
+Pittsworth	151.63	-27.72
+Svensson Heights	152.33	-24.89
+Tea Tree Gully	138.73	-34.82
+Westcourt	150.15	-26.80
+Euroa	145.57	-36.76
+Cooktown	145.25	-15.47
+Tennant Creek	134.19	-19.65
+Creswick	143.89	-37.42
+Murrumbateman	149.03	-34.97
+Vincentia	150.67	-35.07
+Wamuran	152.87	-27.04
+Galston	151.05	-33.65
+Eden	149.90	-37.07
+Robinvale	142.77	-34.58
+Beresfield	151.65	-32.80
+Gilgandra	148.66	-31.71
+Myrtleford	146.72	-36.56
+Urunga	153.01	-30.50
+Trinity Park	145.71	-16.81
+Miners Rest	143.80	-37.48
+Currumbin	153.48	-28.14
+Wilton	150.70	-34.24
+Bonny Hills	152.84	-31.59
+Thabeban	152.35	-24.90
+Home Hill	147.41	-19.66
+Kuranda	145.64	-16.82
+Lewiston	138.59	-34.60
+Tura Beach	149.93	-36.86
+Thursday Island	142.22	-10.58
+Shoalhaven Heads	150.75	-34.85
+Wilberforce	150.84	-33.56
+Rochester	144.70	-36.36
+Ipswich	152.76	-27.62
+Barmera	140.46	-34.26
+Harrington	152.66	-31.88
+Ballan	144.23	-37.60
+Kapunda	138.92	-34.34
+Perth	147.17	-41.57
+Bordertown	140.77	-36.31
+Gloucester	151.96	-32.01
+Stirling	138.72	-35.00
+Waroona	115.92	-32.84
+Merredin	118.27	-31.48
+Twin Waters	153.08	-26.63
+St Helena	145.12	-37.69
+Stoneville	121.77	-30.87
+Weipa	141.88	-12.62
+Middlemount	148.70	-22.81
+St. Georges Basin	150.60	-35.09
+Deloraine	146.66	-41.52
+Elliminyt	143.58	-38.37
+Tea Gardens	152.15	-32.66
+Culburra Beach	150.76	-34.93
+Burswood	115.90	-31.96
+Midway Point	147.53	-42.79
+Bedfordale	116.05	-32.17
+Wollongbar	153.40	-28.82
+Yakamia	117.88	-35.00
+Bridgetown	116.14	-33.96
+Coonamble	148.39	-30.95
+North Wonthaggi	145.59	-38.58
+Tolga	145.48	-17.19
+Kadina	137.72	-33.96
+Hahndorf	138.81	-35.03
+Heathcote	144.71	-36.92
+Bundanoon	150.30	-34.66
+Maclean	153.20	-29.46
+Waikerie	139.99	-34.18
+Uralla	151.50	-30.64
+Howlong	146.63	-35.98
+Korora	153.11	-30.25
+Bedford Park	138.57	-35.02
+Williamstown	138.89	-34.67
+Mount Barker	117.67	-34.63
+Mannum	139.30	-34.92
+Ascot	115.92	-31.94
+Burnett Heads	152.41	-24.76
+Huonville	147.05	-43.03
+Trigg	115.76	-31.87
+Moore Park Beach	152.21	-24.71
+Zilzie	150.80	-23.29
+Donnybrook	115.82	-33.57
+Merbein	142.07	-34.17
+Berry	150.69	-34.78
+Greenmount	116.05	-31.90
+Lightning Ridge	147.98	-29.43
+Hill Top	150.50	-34.35
+Narooma	150.13	-36.22
+Tocumwal	145.57	-35.81
+Windang	150.87	-34.53
+Blair Athol	150.20	-30.65
+Macksville	152.92	-30.71
+Denmark	117.35	-34.96
+Burradoo	150.41	-34.50
+Daylesford	144.14	-37.34
+Kalbarri	114.17	-27.71
+Airlie Beach	148.71	-20.27
+Wickham	117.14	-20.67
+Nullagine	120.11	-21.89
+Appin	150.79	-34.20
+Crookwell	149.47	-34.46
+Alexandra	145.71	-37.19
+Parkhurst	150.52	-23.30
+Mount Buller	146.44	-37.15
+Sunshine Beach	153.11	-26.41
+Molong	148.87	-33.09
+Cooloola Cove	152.99	-25.99
+Whitebridge	151.72	-32.97
+Bright	146.96	-36.73
+Elizabeth Hills	150.85	-33.90
+Walcha	151.59	-30.98
+Lawson	150.43	-33.72
+Bonville	153.06	-30.38
+Agnes Water	151.90	-24.21
+Boonah	152.68	-28.00
+Manilla	150.72	-30.75
+The Oaks	150.57	-34.08
+Two Wells	138.51	-34.59
+Gulgong	149.53	-32.36
+Pearce	116.02	-31.67
+Stratford	147.08	-37.96
+Beaumont	138.66	-34.95
+Woodside	138.88	-34.95
+Point Lonsdale	144.61	-38.28
+Grenfell	148.16	-33.90
+Sutton	149.25	-35.17
+Lobethal	138.87	-34.90
+Anglesea	144.19	-38.41
+Finley	145.57	-35.65
+York	116.77	-31.89
+Mollymook Beach	150.47	-35.33
+Lancefield	144.74	-37.28
+Tully	145.92	-17.93
+Saint Leonards	144.72	-38.17
+Capel	115.56	-33.56
+Murgon	151.94	-26.24
+Tin Can Bay	153.00	-25.92
+Warracknabeal	142.39	-36.25
+Hay	144.84	-34.51
+Cohuna	144.22	-35.81
+Craigburn Farm	138.60	-35.04
+New Gisborne	144.60	-37.46
+Rutherglen	146.46	-36.05
+Portland	149.98	-33.36
+Maningrida	134.23	-12.05
+Vasse	115.27	-33.69
+Huntly	144.33	-36.66
+North Coogee	115.76	-32.10
+Baranduda	146.95	-36.19
+Mulwala	146.01	-35.99
+Scottsdale	147.52	-41.16
+Wadeye	129.52	-14.24
+Moonta Bay	137.57	-34.05
+Emerald Beach	153.18	-30.16
+Tara	150.46	-27.28
+Willunga	138.55	-35.27
+Esperance	121.89	-33.86
+Canowindra	148.66	-33.56
+Emu Park	150.83	-23.26
+Yulara	130.99	-25.24
+Hadspen	147.07	-41.50
+Innes Park	152.48	-24.87
+Rosenthal Heights	152.01	-28.24
+Eglinton	149.55	-33.38
+Sandy Beach	153.19	-30.15
+Moura	149.97	-24.57
+Goolwa	138.78	-35.50
+Burrum Heads	152.61	-25.18
+Gelorup	115.64	-33.42
+Freeling	138.81	-34.45
+Nyngan	147.19	-31.56
+Terang	142.92	-38.24
+Katherine	132.26	-14.47
+Austins Ferry	147.25	-42.77
+Jindera	146.89	-35.95
+Tuross Head	150.13	-36.05
+Galiwinku	135.56	-12.03
+Cheltenham	138.52	-34.87
+Caravonica	145.68	-16.87
+Orbost	148.46	-37.70
+Crows Nest	152.05	-27.26
+Kyogle	153.00	-28.62
+Nhill	141.65	-36.33
+Toogoom	152.69	-25.26
+Dayboro	152.82	-27.20
+Callala Bay	150.72	-35.00
+Coolamon	147.20	-34.82
+Laverton	122.40	-28.63
+Mirboo North	146.16	-38.40
+Walgett	148.12	-30.02
+Coober Pedy	134.75	-29.01
+Lismore Heights	153.30	-28.80
+Kootingal	151.05	-31.06
+Ceduna	133.67	-32.13
+Nowra Hill	150.57	-34.93
+Camden Haven	152.79	-31.64
+Mossman	145.37	-16.46
+Wee Waa	149.44	-30.23
+Yarram	146.68	-38.56
+Gowrie Junction	151.88	-27.48
+Port Elliot	138.68	-35.53
+Little Hampton	138.86	-35.04
+Angaston	139.05	-34.50
+Cundletown	152.52	-31.89
+The Rocks	151.21	-33.86
+Lower Chittering	116.12	-31.58
+St Helens	148.24	-41.32
+Brunswick Heads	153.55	-28.54
+Balaklava	138.41	-34.15
+Miles	150.19	-26.66
+Bourke	145.94	-30.09
+Gayndah	151.61	-25.63
+Heddon Greta	151.51	-32.80
+Koroit	142.37	-38.29
+Aberdeen	150.89	-32.17
+Dundowran Beach	152.76	-25.27
+Malanda	145.60	-17.35
+Guyra	151.67	-30.22
+Buxton	150.53	-34.26
+Moonee Beach	153.15	-30.21
+Bangalow	153.52	-28.69
+Dungog	151.75	-32.40
+Goolwa Beach	138.77	-35.50
+Macedon	144.56	-37.42
+South Bowenfels	150.12	-33.52
+Iluka	153.35	-29.40
+Lyndoch	138.89	-34.60
+Wondai	151.87	-26.32
+Desert Springs	133.89	-23.72
+Heyfield	146.79	-37.98
+Clarence Town	151.78	-32.58
+Wallerawang	150.06	-33.41
+Westbury	146.84	-41.53
+Ascot	144.33	-36.70
+Mount Morgan	150.39	-23.65
+Dalmeny	150.13	-36.17
+Phillip	150.85	-31.13
+Crafers	138.70	-35.00
+Winchelsea	143.98	-38.24
+Port Sorell	146.55	-41.17
+Curra	152.58	-26.07
+Kilcoy	152.57	-26.94
+Seacliff	138.52	-35.03
+Nagambie	145.15	-36.79
+Tongala	144.96	-36.25
+Gladstone Central	151.25	-23.84
+Gleneagle	152.98	-27.93
+East Innisfail	146.03	-17.53
+Malua Bay	150.23	-35.79
+Dennington	142.43	-38.36
+Healy	139.50	-20.75
+Sandford	147.50	-42.93
+Nathalia	145.20	-36.06
+Kingsthorpe	151.81	-27.48
+Withcott	152.02	-27.55
+South Lismore	153.26	-28.82
+Moora	116.00	-30.64
+Kingscote	137.64	-35.66
+Denman	150.69	-32.39
+Oakdale	150.51	-34.08
+Barooga	145.70	-35.91
+Katherine South	132.26	-14.47
+Queenstown	145.56	-42.08
+Robertson	150.59	-34.59
+Cowaramup	115.10	-33.85
+Tumbarumba	148.01	-35.78
+Mitcham	138.62	-34.98
+Fitzroy Crossing	125.57	-18.20
+Wyreema	151.86	-27.66
+Craignish	152.72	-25.28
+Jurien Bay	115.04	-30.31
+Cobden	143.07	-38.33
+Yackandandah	146.84	-36.31
+Merriwa	150.36	-32.14
+Kambalda West	121.63	-31.20
+Foster	146.20	-38.65
+North Haven	152.81	-31.64
+Paraburdoo	117.67	-23.20
+Garfield	145.68	-38.09
+Halls Creek	127.67	-18.22
+Clunes	143.79	-37.29
+Campbells Creek	144.20	-37.09
+Raworth	151.62	-32.73
+Esk	152.42	-27.24
+Gundagai	148.10	-35.06
+Kooralbyn	152.84	-28.08
+Tumby Bay	136.10	-34.38
+Teesdale	144.05	-38.03
+Wongaling Beach	146.10	-17.91
+Holbrook	147.32	-35.72
+Tieri	148.34	-23.04
+Dimboola	142.03	-36.46
+Batemans Bay	150.18	-35.71
+Heywood	141.63	-38.13
+Tathra	149.98	-36.73
+Tailem Bend	139.46	-35.25
+Denham	113.53	-25.93
+Gulmarrad	153.23	-29.49
+Romaine	145.89	-41.10
+Crescent Head	152.97	-31.19
+Broulee	150.17	-35.85
+Barcaldine	145.29	-23.55
+Fingal Bay	152.17	-32.75
+Tarro	151.67	-32.80
+Boambee	153.07	-30.34
+Boorowa	148.72	-34.44
+Turners Beach	146.23	-41.16
+Yarragon	146.06	-38.21
+Rosedale	146.79	-38.15
+Milton	150.44	-35.32
+Spreyton	146.35	-41.24
+Childers	152.28	-25.24
+Jamestown	138.61	-33.21
+Casterton	141.40	-37.58
+Cardwell	146.03	-18.27
+Braidwood	149.80	-35.44
+Bardia	150.86	-33.98
+Warialda	150.58	-29.54
+Normanville	138.32	-35.45
+Garden Island	115.70	-32.24
+Colo Vale	150.49	-34.40
+Teralba	151.60	-32.97
+Apollo Bay	143.67	-38.76
+Wy Yung	147.58	-37.80
+Plainland	152.42	-27.57
+Chiltern	146.61	-36.15
+Penola	140.84	-37.38
+Rainbow Beach	153.09	-25.90
+Bowen Mountain	150.63	-33.57
+Normanton	141.08	-17.67
+Yea	145.43	-37.21
+Kleinton	151.95	-27.43
+Balhannah	138.83	-34.99
+Nimbin	153.22	-28.60
+Millmerran	151.27	-27.88
+Cambooya	151.86	-27.71
+Jabiru	132.84	-12.67
+Beaufort	143.38	-37.43
+Bermagui	150.06	-36.42
+Cygnet	147.07	-43.15
+Barham	144.13	-35.63
+Peterborough	138.84	-32.97
+Werris Creek	150.65	-31.35
+Hatton Vale	152.47	-27.57
+Crystal Brook	138.21	-33.35
+Mirani	148.86	-21.16
+Port Denison	114.92	-29.27
+Basin View	150.56	-35.09
+Caddens	150.74	-33.77
+Cumbalum	153.53	-28.82
+Booral	152.91	-25.36
+Yallourn North	146.36	-38.16
+Gol Gol	142.22	-34.17
+Sheffield	146.34	-41.40
+Yenda	146.20	-34.25
+River Heads	152.91	-25.42
+Kinglake	145.34	-37.53
+Wentworth	141.91	-34.11
+Bulahdelah	152.21	-32.41
+Allansford	142.59	-38.39
+Richmond	147.44	-42.74
+Donald	142.98	-36.37
+Blackall	145.46	-24.42
+Doomadgee	138.83	-17.94
+Maldon	144.07	-37.00
+Solomontown	138.02	-33.19
+Woodgate	152.56	-25.11
+Ravenshoe	145.48	-17.61
+Streaky Bay	134.21	-32.80
+Hillston	145.54	-33.48
+Balranald	143.56	-34.64
+Lake Cargelligo	146.37	-33.30
+Longford	147.09	-38.16
+Kingston	140.35	-34.23
+The Entrance North	151.50	-33.34
+Bridport	147.39	-41.00
+Bingara	150.57	-29.87
+Burrill Lake	150.45	-35.39
+Wagin	117.34	-33.31
+Wiluna	120.22	-26.59
+Inverleigh	144.05	-38.10
+Smythes Creek	143.78	-37.60
+Clifton	151.91	-27.93
+Culcairn	147.04	-35.67
+Gooburrum	152.33	-24.82
+Thebarton	138.57	-34.92
+Hyde Park	146.80	-19.28
+Mount Compass	138.62	-35.35
+Oakhurst	152.64	-25.51
+Frederickton	152.88	-31.04
+Marong	144.13	-36.73
+West Lamington	121.45	-30.75
+Dongara	114.93	-29.26
+Metung	147.85	-37.89
+Morpeth	151.63	-32.73
+Eulomogo	148.68	-32.27
+Bombala	149.24	-36.91
+Toodyay	116.47	-31.55
+Roebuck	122.50	-18.17
+Augusta	115.16	-34.32
+Barraba	150.61	-30.39
+Long Beach	150.24	-35.71
+Wallington	144.51	-38.23
+Collinsville	147.84	-20.55
+Yungaburra	145.58	-17.27
+Buronga	142.17	-34.17
+Warren	147.83	-31.70
+Douglas Park	150.71	-34.18
+Mundubbera	151.30	-25.59
+Macclesfield	138.84	-35.17
+Berridale	148.83	-36.37
+Meadows	138.76	-35.18
+Hindmarsh Island	138.87	-35.51
+Innisfail Estate	146.04	-17.52
+Bagdad	147.22	-42.63
+Valla Beach	153.01	-30.59
+Leinster	120.70	-27.92
+Mortlake	142.81	-38.08
+Howard	152.56	-25.32
+Seven Mile Beach	147.51	-42.86
+Wandong	145.03	-37.37
+Kurrajong Heights	150.63	-33.53
+Waterview Heights	152.84	-29.70
+Holmesville	151.58	-32.92
+Keith	140.35	-36.10
+Moolap	144.43	-38.18
+Rushworth	145.02	-36.59
+Puckapunyal	145.04	-36.99
+Benaraby	151.33	-24.00
+Chewton	144.26	-37.08
+Babinda	145.92	-17.34
+Kingston South East	139.85	-36.83
+Wundowie	116.38	-31.76
+Mount Macedon	144.58	-37.40
+Sharon	152.27	-24.88
+Evandale	147.25	-41.57
+Quindalup	115.15	-33.64
+Kandos	149.97	-32.86
+Toogoolawah	152.38	-27.09
+Hawks Nest	152.18	-32.67
+Coraki	153.28	-28.99
+Birdwood	138.96	-34.82
+Bywong	149.33	-35.16
+San Remo	145.38	-38.53
+Aurukun	141.73	-13.36
+Milingimbi	134.92	-12.10
+Cherbourg	151.95	-26.29
+Coleambally	145.88	-34.80
+Karumba	140.84	-17.49
+Mission Beach	146.10	-17.87
+Neerim South	145.95	-38.02
+Lockyer	117.86	-35.01
+Corryong	147.90	-36.20
+Batlow	148.15	-35.52
+Leonora	121.33	-28.89
+Boggabri	150.04	-30.71
+Hay Point	149.27	-21.30
+Geeveston	146.93	-43.16
+Beaconsfield	146.82	-41.20
+Canungra	153.17	-28.02
+Hughenden	144.20	-20.84
+Cowell	136.92	-33.68
+Dunedoo	149.39	-32.02
+Ranelagh	147.04	-43.01
+Innisfail	146.03	-17.52
+Queenscliff	144.66	-38.27
+Winton	143.04	-22.38
+Bamaga	142.39	-10.89
+Renmark West	140.71	-34.17
+Yoogali	146.08	-34.30
+Cunnamulla	145.68	-28.07
+Kojonup	117.16	-33.83
+Berrigan	145.81	-35.66
+Alton Downs	150.35	-23.30
+Coolah	149.72	-31.83
+Hanwood	146.04	-34.33
+Lucknow	147.65	-37.82
+Monto	151.12	-24.86
+Moorak	140.74	-37.86
+Skennars Head	153.60	-28.83
+Warragamba	150.60	-33.89
+Maitland	137.67	-34.37
+Nabiac	152.38	-32.10
+Port Broughton	137.94	-33.60
+Minden	152.54	-27.56
+Aldavilla	152.77	-31.08
+Elliott Heads	152.49	-24.92
+Henty	147.03	-35.52
+Millthorpe	149.19	-33.45
+Coominya	152.50	-27.39
+The Rock	147.11	-35.27
+Binningup	115.70	-33.15
+Snug	147.25	-43.07
+Kalimna	147.97	-37.87
+Smiths Lake	152.50	-32.38
+Allora	151.98	-28.03
+Lorne	143.98	-38.54
+Alyangula	136.42	-13.85
+Quorn	138.04	-32.35
+Medindie	138.60	-34.90
+Ouyen	142.32	-35.07
+Beauty Point	146.82	-41.16
+Mitchell	147.97	-26.48
+Greenwell Point	150.73	-34.91
+Haddon	143.72	-37.60
+Raglan	149.67	-33.42
+Dampier	116.71	-20.66
+Avoca	143.47	-37.09
+Boyanup	115.73	-33.48
+Marulan	150.01	-34.71
+Trangie	147.98	-32.03
+Darlington Point	146.00	-34.57
+Timboon	142.98	-38.48
+Kambalda East	121.67	-31.21
+Onslow	115.11	-21.64
+Bindoon	116.10	-31.39
+Cambewarra Village	150.56	-34.82
+Ngukurr	134.73	-14.73
+Boddington	116.48	-32.80
+Brewarrina	146.86	-29.96
+Ardrossan	137.92	-34.42
+Dorrigo	152.71	-30.34
+Burra	138.93	-33.67
+Aldershot	152.66	-25.46
+Yerrinbool	150.54	-34.37
+Gin Gin	151.96	-24.99
+Menangle	150.74	-34.13
+Cleve	136.50	-33.70
+East Carnarvon	113.68	-24.86
+Gundaroo	149.25	-35.03
+Zuccoli	131.01	-12.51
+Gordon	144.11	-37.58
+Ross Creek	143.75	-37.65
+Nanum	141.86	-12.65
+Middleton	138.70	-35.51
+Bluewater	146.56	-19.18
+Beverley	116.93	-32.11
+Springsure	148.09	-24.11
+Bakers Hill	116.46	-31.75
+Trentham	144.32	-37.39
+Kendall	152.70	-31.63
+Wandoan	149.96	-26.12
+Indented Head	144.71	-38.14
+Carisbrook	143.82	-37.05
+Moonbi	151.07	-31.02
+Peak Hill	148.19	-32.72
+Bowraville	152.85	-30.65
+Craiglie	145.47	-16.54
+Monash	140.56	-34.24
+Robe	139.76	-37.16
+Julatten	145.34	-16.61
+Mylor	138.76	-35.04
+Tomakin	150.19	-35.82
+Wattle Ponds	151.19	-32.52
+Nebo	148.68	-21.68
+Meningie	139.34	-35.69
+Mollymook	150.47	-35.34
+Darlington	138.56	-35.03
+Cressy	147.08	-41.69
+Tinonee	152.41	-31.94
+Brandon	147.35	-19.55
+Echunga	138.80	-35.10
+Mulambin	150.79	-23.19
+Wurruk	147.03	-38.12
+Kalbar	152.62	-27.94
+Mallacoota	149.75	-37.56
+Franklin	147.01	-43.09
+Greenock	138.93	-34.46
+Minlaton	137.60	-34.77
+Cabarlah	152.00	-27.43
+Briagolong	147.07	-37.84
+Helidon	152.12	-27.55
+Bouldercombe	150.47	-23.57
+Wahgunyah	146.40	-36.01
+Glengarry	146.57	-38.12
+Hope Vale	145.11	-15.30
+Coutts Crossing	152.89	-29.83
+Nicholson	147.73	-37.82
+Yarraman	151.98	-26.84
+Strathmerton	145.48	-35.93
+Kew	152.73	-31.64
+Tallangatta	147.18	-36.22
+Trunding	141.87	-12.63
+Kersbrook	138.85	-34.78
+Mount Melville	117.87	-35.02
+Nana Glen	153.02	-30.13
+Marble Bar	119.74	-21.17
+Dimbulah	145.11	-17.15
+Eagle Point	147.68	-37.90
+Yallingup	115.04	-33.65
+Tomerong	150.59	-35.05
+Murrurundi	150.84	-31.76
+Old Erowal Bay	150.65	-35.08
+Lockhart	146.72	-35.22
+Capella	148.02	-23.09
+Jerilderie	145.73	-35.36
+Charlton	143.35	-36.26
+Pemberton	116.04	-34.44
+Lawrence	153.10	-29.49
+Smythesdale	143.69	-37.64
+Pie Creek	152.61	-26.23
+Bucca	152.10	-24.87
+Avenel	145.23	-36.90
+Jandowae	151.11	-26.78
+Currie	143.85	-39.93
+Carrolls Creek	152.10	-28.82
+City of Cockburn	115.84	-32.10
+Koomooloo	139.47	-33.55
+Sunshine Coast	153.08	-26.66

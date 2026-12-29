@@ -1,0 +1,3247 @@
+London	-0.13	51.51	Londres
+Birmingham	-1.90	52.48
+Liverpool	-2.98	53.41
+Nottingham	-1.15	52.95
+Sheffield	-1.47	53.38
+Bristol	-2.60	51.46
+Leicester	-1.13	52.64
+Leeds	-1.55	53.80
+Manchester	-2.24	53.48
+Stoke-on-Trent	-2.19	53.00
+Coventry	-1.51	52.41
+Sunderland	-1.38	54.90
+Birkenhead	-3.01	53.39
+Islington	-0.10	51.54
+Reading	-0.97	51.46
+Kingston upon Hull	-0.34	53.74
+Preston	-2.70	53.76
+Bradford	-1.75	53.79
+Southend-on-Sea	0.71	51.54
+Derby	-1.48	52.92
+Plymouth	-4.14	50.37
+Luton	-0.42	51.88
+Wolverhampton	-2.12	52.59
+City of Westminster	-0.14	51.50
+Southampton	-1.40	50.90
+Blackpool	-3.05	53.82
+Milton Keynes	-0.76	52.04
+Bexley	0.15	51.44
+Northampton	-0.88	52.25
+Archway	-0.13	51.57
+Norwich	1.30	52.63
+Dudley	-2.08	52.50
+Portsmouth	-1.09	50.80
+Newcastle upon Tyne	-1.61	54.97
+Sutton	-0.20	51.35
+Swindon	-1.78	51.56
+Crawley	-0.18	51.11
+Ipswich	1.16	52.06
+Wigan	-2.64	53.54
+Croydon	-0.10	51.38
+Walsall	-1.98	52.59
+Mansfield	-1.20	53.13
+Oxford	-1.26	51.75
+Warrington	-2.58	53.39
+Slough	-0.60	51.51
+Bournemouth	-1.88	50.72
+Peterborough	-0.25	52.57
+Cambridge	0.12	52.20
+Doncaster	-1.13	53.52
+York	-1.08	53.96
+Poole	-1.98	50.71
+Gloucester	-2.24	51.87
+Burnley	-2.23	53.80
+Huddersfield	-1.78	53.65
+Telford	-2.45	52.68
+Blackburn	-2.48	53.75
+Basildon	0.46	51.57
+Middlesbrough	-1.23	54.58
+Bolton	-2.43	53.58
+Stockport	-2.16	53.41
+Brighton	-0.14	50.83
+West Bromwich	-1.99	52.52
+Grimsby	-0.08	53.57
+Hastings	0.57	50.86
+High Wycombe	-0.75	51.63
+Watford	-0.40	51.66
+Saint Peters	1.42	51.37
+Burton upon Trent	-1.64	52.81
+Colchester	0.90	51.89
+Eastbourne	0.28	50.77
+Exeter	-3.53	50.72
+Rotherham	-1.36	53.43
+Cheltenham	-2.08	51.90
+Lincoln	-0.54	53.23
+Chesterfield	-1.42	53.25
+Chelmsford	0.47	51.74
+Dagenham	0.17	51.55
+Basingstoke	-1.09	51.26
+Maidstone	0.52	51.27
+Sutton Coldfield	-1.82	52.57
+Bedford	-0.47	52.13
+Oldham	-2.12	53.54
+Enfield Town	-0.08	51.65
+Woking	-0.56	51.32
+St Helens	-2.73	53.45
+Worcester	-2.22	52.19
+Gillingham	0.55	51.39
+Worthing	-0.38	50.82
+Rochdale	-2.16	53.62
+Solihull	-1.78	52.41
+Royal Leamington Spa	-1.52	52.29
+Romford	0.19	51.58
+Bath	-2.36	51.38
+Harlow	0.11	51.78
+Nuneaton	-1.47	52.52
+High Peak	-1.85	53.37
+Darlington	-1.55	54.52
+Southport	-3.01	53.65
+Chester	-2.89	53.19
+Stevenage	-0.20	51.90
+Wembley	-0.30	51.55
+Grays	0.33	51.48
+Harrogate	-1.54	53.99
+Hartlepool	-1.21	54.69
+Cannock	-2.03	52.69
+Hemel Hempstead	-0.45	51.75
+St Albans	-0.33	51.75
+Redditch	-1.95	52.31
+South Shields	-1.43	55.00
+Weston-super-Mare	-2.98	51.35
+Halifax	-1.85	53.72
+Beckenham	-0.03	51.41
+Tamworth	-1.70	52.63
+Scunthorpe	-0.65	53.58
+Stockton-on-Tees	-1.32	54.57
+Wakefield	-1.50	53.68
+Carlisle	-2.94	54.90
+Gateshead	-1.60	54.96
+Fylde	-2.92	53.83
+Bracknell	-0.75	51.41
+Newcastle under Lyme	-2.23	53.00
+Crewe	-2.44	53.10
+Chatham	0.53	51.38
+Hove	-0.17	50.83
+Aylesbury	-0.81	51.82
+Rugby	-1.26	52.37
+Salford	-2.29	53.49
+Purley	-0.11	51.34
+Guildford	-0.57	51.24
+Shrewsbury	-2.75	52.71
+Barnsley	-1.48	53.55
+Lowestoft	1.75	52.48
+Gosport	-1.13	50.80
+Southall	-0.37	51.51
+Stafford	-2.12	52.81
+Royal Tunbridge Wells	0.26	51.13
+Ellesmere Port	-2.90	53.28
+Rossendale	-2.28	53.68
+Folkestone	1.17	51.08
+Hounslow	-0.36	51.47
+Torquay	-3.53	50.46
+Maidenhead	-0.72	51.52
+Kingswood	-2.51	51.45
+Taunton	-3.10	51.01
+Waterlooville	-1.03	50.88
+Macclesfield	-2.13	53.26
+Bognor Regis	-0.68	50.78
+Kettering	-0.73	52.40
+Great Yarmouth	1.73	52.61
+Runcorn	-2.73	53.34
+Ashford	0.87	51.15
+Scarborough	-0.40	54.28
+Widnes	-2.73	53.36
+Aldershot	-0.76	51.25
+Bury	-2.30	53.60
+Barking	0.08	51.53
+Castleford	-1.36	53.73
+Hereford	-2.71	52.06
+Stroud	-2.20	51.75
+Margate	1.39	51.38
+Loughborough	-1.20	52.77
+Welwyn Garden City	-0.21	51.80
+Farnborough	-0.76	51.29
+Wallasey	-3.06	53.42
+Littlehampton	-0.54	50.81
+Bootle	-3.02	53.47
+Weymouth	-2.46	50.61
+Fareham	-1.18	50.85
+Morley	-1.60	53.74
+Cheshunt	-0.03	51.70
+Kidderminster	-2.25	52.39
+Corby	-0.69	52.50
+Dartford	0.21	51.45
+Dewsbury	-1.63	53.69
+Stourbridge	-2.14	52.46
+Sale	-2.32	53.43
+Halesowen	-2.05	52.45
+Canterbury	1.08	51.28
+South Croydon	-0.09	51.36
+Huyton	-2.84	53.41
+Gravesend	0.37	51.44
+Eastleigh	-1.35	50.97
+Acton	-0.28	51.51
+Washington	-1.52	54.90
+Braintree	0.55	51.88
+Brentwood	0.31	51.62
+Esher	-0.37	51.37
+Crosby	-3.03	53.48
+Reigate	-0.21	51.24
+Dunstable	-0.52	51.89
+Morecambe	-2.86	54.07
+Redhill	-0.17	51.24
+Horsham	-0.33	51.06
+Staines	-0.51	51.43
+Batley	-1.63	53.70
+Wellingborough	-0.69	52.30
+Clacton-on-Sea	1.16	51.79
+Bletchley	-0.73	51.99
+Keighley	-1.91	53.87
+Hayes	-0.42	51.52
+Paignton	-3.57	50.44
+Bromsgrove	-2.06	52.34
+Sittingbourne	0.73	51.34
+South Benfleet	0.56	51.55
+Banbury	-1.34	52.06
+West Bridgford	-1.13	52.93
+Mitcham	-0.17	51.40
+Morden	-0.20	51.40
+Long Eaton	-1.27	52.90
+Durham	-1.58	54.78
+Northwich	-2.52	53.26
+Lancaster	-2.80	54.05
+Tipton	-2.07	52.53
+Banstead	-0.21	51.32
+King's Lynn	0.40	52.75
+Winchester	-1.32	51.07
+Barrow in Furness	-3.23	54.11
+Yeovil	-2.63	50.94
+Middleton	-2.20	53.55
+Havant	-0.99	50.86
+Carshalton	-0.17	51.37
+Hinckley	-1.38	52.54
+Salisbury	-1.80	51.07
+Pontefract	-1.31	53.69
+Sutton in Ashfield	-1.26	53.13
+Grantham	-0.64	52.91
+Great Sankey	-2.64	53.39
+Ashton-under-Lyne	-2.10	53.49
+Leigh	-2.52	53.50
+Leatherhead	-0.33	51.30
+Letchworth Garden City	-0.23	51.98
+Newark on Trent	-0.82	53.07
+Worksop	-1.12	53.30
+Bury St Edmunds	0.71	52.25
+Kirkby	-2.89	53.48
+Wallsend	-1.53	54.99
+Redruth	-5.22	50.23
+Welling	0.11	51.46
+Christchurch	-1.78	50.74
+Andover	-1.49	51.21
+Stretford	-2.32	53.45
+Dover	1.31	51.13
+Hatfield	-0.22	51.76
+Altrincham	-2.35	53.39
+Newburn	-1.74	54.99
+Boston	-0.03	52.98
+Lytham St Annes	-3.00	53.74
+Bridgwater	-3.00	51.13
+Urmston	-2.35	53.45
+Wokingham	-0.84	51.41
+Swadlincote	-1.56	52.77
+Trowbridge	-2.21	51.32
+Prescot	-2.80	53.43
+Bexhill-on-Sea	0.47	50.85
+Bloxwich	-2.00	52.62
+North Shields	-1.45	55.02
+Skelmersdale	-2.77	53.55
+Fleet	-0.83	51.28
+Abingdon	-1.28	51.67
+Tonbridge	0.27	51.20
+Ramsgate	1.42	51.34
+Ilkeston	-1.31	52.97
+Coalville	-1.37	52.72
+Canvey Island	0.58	51.52
+Surbiton	-0.30	51.39
+Whitley Bay	-1.45	55.04
+Greenford	-0.36	51.53
+Arnold	-1.13	53.00
+Houghton-Le-Spring	-1.46	54.84
+Bishops Stortford	0.16	51.87
+Leyland	-2.69	53.70
+Rushden	-0.60	52.29
+Leighton Buzzard	-0.66	51.92
+Yeadon	-1.69	53.86
+Blyth	-1.51	55.13
+Eccles	-2.33	53.48
+Redcar	-1.06	54.62
+Peterlee	-1.34	54.76
+Farnham	-0.80	51.21
+Chester-le-Street	-1.57	54.86
+Great Malvern	-2.33	52.11
+Herne Bay	1.13	51.37
+Wilmslow	-2.23	53.33
+Newton Abbot	-3.61	50.53
+Mangotsfield	-2.50	51.49
+Billericay	0.42	51.63
+Chipping Sodbury	-2.39	51.54
+Hitchin	-0.28	51.95
+Walkden	-2.40	53.52
+Tyldesley	-2.47	53.51
+Chippenham	-2.12	51.46
+Billingham	-1.29	54.59
+Accrington	-2.36	53.75
+Hoddesdon	-0.01	51.76
+Bridlington	-0.19	54.08
+Bentley	-1.15	53.53
+Exmouth	-3.40	50.62
+Yate	-2.42	51.54
+Felling	-1.57	54.95
+Radcliffe	-2.32	53.56
+Totton	-1.49	50.92
+Chorley	-2.62	53.65
+Bicester	-1.15	51.90
+Haywards Heath	-0.10	51.00
+Wigston Magna	-1.09	52.58
+Wednesfield	-2.09	52.60
+Windsor	-0.60	51.48
+Glossop	-1.95	53.44
+Cramlington	-1.59	55.09
+Pudsey	-1.66	53.80
+Newbury	-1.32	51.40
+Wickford	0.52	51.61
+Lichfield	-1.83	52.68
+Brighouse	-1.78	53.70
+Darwen	-2.46	53.70
+Wisbech	0.16	52.67
+Borehamwood	-0.28	51.65
+Prestwich	-2.28	53.53
+Cleethorpes	-0.03	53.56
+Lower Earley	-0.92	51.43
+Falmouth	-5.07	50.15
+Hyde	-2.08	53.45
+Chichester	-0.78	50.84
+Barnstaple	-4.06	51.08
+Spalding	-0.15	52.79
+Thornton-Cleveleys	-3.02	53.87
+Ruislip	-0.42	51.57
+Saint Neots	-0.27	52.22
+Burgess Hill	-0.13	50.96
+Beverley	-0.42	53.85
+Deal	1.40	51.22
+Winsford	-2.52	53.19
+Harpenden	-0.36	51.82
+Rayleigh	0.60	51.59
+Whitstable	1.03	51.36
+Camberley	-0.74	51.34
+Barnet	-0.20	51.65
+Bedworth	-1.47	52.48
+Heswall	-3.10	53.33
+Hucknall	-1.20	53.03
+Egham	-0.55	51.43
+Sevenoaks	0.19	51.27
+Kidsgrove	-2.24	53.09
+Didcot	-1.24	51.61
+Nelson	-2.20	53.83
+Burntwood	-1.93	52.68
+Felixstowe	1.35	51.96
+Kendal	-2.75	54.33
+Consett	-1.83	54.85
+Witney	-1.49	51.78
+Ashton in Makerfield	-2.65	53.48
+Cheadle Hulme	-2.19	53.38
+Stanford-le-Hope	0.43	51.52
+Bideford	-4.21	51.02
+Rochester	0.51	51.39
+Shipley	-1.77	53.83
+Brierley Hill	-2.12	52.48
+Stratford-upon-Avon	-1.71	52.19
+Sunbury-on-Thames	-0.42	51.40
+Ashington	-1.56	55.18
+Kirkby in Ashfield	-1.24	53.10
+Willenhall	-2.06	52.59
+Burngreave	-1.46	53.39
+Denton	-2.12	53.46
+Cleckheaton	-1.71	53.72
+Ashford	-0.46	51.43
+Jarrow	-1.48	54.98
+Melton Mowbray	-0.89	52.77
+Workington	-3.54	54.64
+Epsom	-0.27	51.33
+Haverhill	0.44	52.08
+Maghull	-2.94	53.52
+East Grinstead	-0.01	51.12
+Westhoughton	-2.52	53.55
+Frome	-2.32	51.23
+Congleton	-2.21	53.16
+Camden Town	-0.14	51.54
+Ryde	-1.16	50.73
+Bishop Auckland	-1.68	54.66
+Northolt	-0.37	51.55
+Newton Aycliffe	-1.57	54.62
+Hertford	-0.08	51.80
+Staveley	-1.35	53.27
+Farnworth	-2.40	53.55
+Crowthorne	-0.79	51.37
+Bramhall	-2.17	53.36
+Coulsdon	-0.14	51.32
+Bartley Green	-2.00	52.44
+St Austell	-4.77	50.34
+Fleetwood	-3.01	53.93
+Witham	0.64	51.80
+Blackheath	0.01	51.46
+Pitsea	0.51	51.56
+Whitehaven	-3.58	54.55
+Newport	-1.29	50.70
+Skegness	0.34	53.14
+Selby	-1.07	53.78
+Thetford	0.75	52.42
+Wednesbury	-2.02	52.55
+Feltham	-0.41	51.45
+Thatcham	-1.26	51.40
+Hindley	-2.58	53.53
+Plymstock	-4.09	50.36
+Ormskirk	-2.88	53.57
+Warwick	-1.58	52.28
+Rugeley	-1.94	52.76
+Golborne	-2.60	53.48
+Gosforth	-1.62	55.00
+Huntingdon	-0.19	52.33
+Daventry	-1.16	52.26
+Droitwich	-2.15	52.27
+New Milton	-1.67	50.76
+Portishead	-2.77	51.48
+Droylsden	-2.15	53.48
+Evesham	-1.95	52.09
+Whitefield	-2.30	53.55
+Lofthouse	-1.50	53.73
+Belper	-1.48	53.02
+Formby	-3.07	53.56
+Burnham-on-Sea	-3.00	51.24
+Broadstairs	1.44	51.36
+Oadby	-1.08	52.61
+Heanor	-1.35	53.01
+Chapeltown	-1.47	53.47
+Truro	-5.05	50.27
+Litherland	-3.00	53.47
+Market Harborough	-0.92	52.48
+Royton	-2.12	53.57
+Walton-on-Thames	-0.41	51.39
+Wellington	-2.52	52.70
+Woodford Green	0.02	51.61
+Stalybridge	-2.06	53.48
+Godalming	-0.61	51.19
+Potters Bar	-0.18	51.69
+Seaford	0.10	50.77
+Alfreton	-1.38	53.10
+Camborne	-5.30	50.21
+Kenilworth	-1.58	52.35
+Seaham	-1.35	54.84
+Thornaby-on-Tees	-1.30	54.53
+Sudbury	0.73	52.04
+Rawtenstall	-2.28	53.70
+Retford	-0.94	53.32
+Berkhamsted	-0.57	51.76
+Stanley	-1.70	54.87
+Swanley	0.17	51.40
+Newton-le-Willows	-2.60	53.45
+Rottingdean	-0.06	50.81
+Amersham	-0.62	51.67
+Hadley Wood	-0.17	51.67
+Ossett	-1.58	53.68
+Maldon	0.67	51.73
+Buxton	-1.91	53.26
+Horley	-0.16	51.17
+Cowes	-1.30	50.76
+Dronfield	-1.48	53.30
+Ripley	-1.40	53.03
+March	0.09	52.55
+Stowmarket	1.00	52.19
+Clevedon	-2.86	51.44
+Guiseley	-1.71	53.88
+Bordon	-0.86	51.11
+Caterham	-0.08	51.28
+Gainsborough	-0.77	53.38
+Goole	-0.88	53.70
+Harwich	1.28	51.94
+East Dereham	0.93	52.68
+Chesham	-0.60	51.70
+Gerrards Cross	-0.56	51.59
+Crowborough	0.16	51.06
+Stamford	-0.48	52.65
+Stourport-on-Severn	-2.28	52.34
+Failsworth	-2.17	53.50
+Nailsea	-2.76	51.43
+Isleworth	-0.34	51.48
+Newmarket	0.40	52.24
+Bingley	-1.84	53.85
+Brownhills	-1.93	52.63
+Yateley	-0.83	51.34
+Hythe	-1.40	50.86
+Newquay	-5.07	50.42
+Sandown	-1.16	50.65
+Atherton	-2.49	53.52
+Colne	-2.17	53.86
+Chalfont Saint Peter	-0.56	51.61
+Ampthill	-0.50	52.03
+Bowthorpe	1.22	52.64
+Chislehurst	0.07	51.42
+Kempston Hardwick	-0.50	52.09
+Kingswinford	-2.17	52.50
+Portslade	-0.22	50.84
+Swinton	-2.35	53.50
+Hailsham	0.26	50.86
+Poulton-le-Fylde	-2.98	53.83
+Brough	-0.57	53.73
+Leek	-2.02	53.10
+Kempston	-0.50	52.12
+Penzance	-5.54	50.12
+Dinnington	-1.20	53.37
+Faversham	0.89	51.31
+Tewkesbury	-2.16	51.99
+Earl Shilton	-1.32	52.58
+Tiverton	-3.49	50.90
+Adwick le Street	-1.18	53.57
+Weybridge	-0.46	51.37
+South Ockendon	0.28	51.51
+Irlam	-2.42	53.44
+Chessington	-0.30	51.36
+Melksham	-2.14	51.37
+Horsforth	-1.64	53.84
+Dukinfield	-2.09	53.47
+Great Wyrley	-2.01	52.66
+Yarm	-1.36	54.50
+Shoreham-by-Sea	-0.27	50.83
+Pinner	-0.38	51.59
+Ely	0.26	52.40
+Hook	-0.31	51.37
+South Elmsall	-1.28	53.60
+Hebburn	-1.52	54.97
+Mirfield	-1.70	53.67
+Emsworth	-0.94	50.85
+Oswestry	-3.05	52.86
+Horwich	-2.55	53.60
+Lancing	-0.32	50.83
+Rawmarsh	-1.34	53.46
+Eastwood	-1.30	53.00
+Peacehaven	-0.01	50.79
+East Molesey	-0.35	51.40
+West Molesey	-0.38	51.40
+Wantage	-1.43	51.59
+Uckfield	0.10	50.97
+Mansfield Woodhouse	-1.19	53.16
+Grove	-1.42	51.61
+Hadleigh	0.61	51.55
+Marlow	-0.77	51.57
+Marple	-2.06	53.39
+Chapel Allerton	-1.54	53.83
+Waltham Abbey	-0.00	51.69
+Devizes	-1.99	51.35
+Hampton	-0.37	51.41
+Hedge End	-1.30	50.91
+Sandbach	-2.36	53.15
+New Mills	-2.00	53.37
+Ascot	-0.67	51.41
+Spennymoor	-1.60	54.70
+Dorking	-0.33	51.23
+Ramsbottom	-2.32	53.65
+Amersham on the Hill	-0.61	51.67
+Moreton	-3.12	53.40
+Biddulph	-2.18	53.12
+Bishopstoke	-1.33	50.97
+Ferndown	-1.90	50.81
+Ware	-0.03	51.81
+Maltby	-1.20	53.42
+Warminster	-2.18	51.20
+Teignmouth	-3.50	50.55
+Walton-on-the-Naze	1.27	51.85
+Tynemouth	-1.43	55.02
+Bushey	-0.36	51.64
+Sleaford	-0.41	53.00
+Haydock	-2.68	53.47
+Lewes	0.01	50.87
+Mountsorrel	-1.15	52.72
+Thorne	-0.96	53.61
+Calne	-2.01	51.44
+Nantwich	-2.52	53.07
+Romsey	-1.50	50.99
+Wath upon Dearne	-1.35	53.50
+Cirencester	-1.97	51.72
+Heysham	-2.89	54.04
+Westbury	-2.19	51.26
+Guisborough	-1.06	54.53
+Bedlington	-1.59	55.13
+Frinton-on-Sea	1.24	51.83
+Hayling Island	-0.97	50.78
+Dorchester	-2.43	50.72
+Northallerton	-1.43	54.34
+Longfield	0.30	51.40
+Rochford	0.71	51.58
+Cobham	-0.41	51.33
+Brixham	-3.52	50.39
+Whickham	-1.68	54.95
+Alton	-0.97	51.15
+Biggleswade	-0.26	52.09
+Cowley	-1.21	51.73
+Harringay	-0.10	51.58
+Lymington	-1.54	50.76
+Louth	-0.00	53.37
+Carterton	-1.59	51.76
+Ripon	-1.53	54.14
+Hartley	0.30	51.39
+Ryton	-2.35	52.62
+Worcester Park	-0.24	51.38
+Aldridge	-1.92	52.61
+Basford	-1.18	52.97
+Kippax	-1.37	53.77
+Conisbrough	-1.23	53.48
+Hoyland Nether	-1.45	53.50
+Tadley	-1.13	51.35
+Kidlington	-1.29	51.82
+Royston	-0.02	52.05
+Bebington	-3.02	53.35
+Swanscombe	0.31	51.45
+Baildon	-1.79	53.85
+Keynsham	-2.50	51.41
+Elland	-1.84	53.69
+Saltash	-4.23	50.41
+Earlsfield	-0.19	51.44
+Wombwell	-1.40	53.52
+South Hayling	-0.98	50.79
+Neston	-2.20	51.41
+Hale	-2.33	53.38
+Hazel Grove	-2.12	53.38
+Darton	-1.53	53.59
+Orpington	0.10	51.37
+Saffron Walden	0.24	52.02
+Haslingden	-2.32	53.70
+Penrith	-2.76	54.67
+Sinfin	-1.49	52.88
+Bredbury	-2.12	53.42
+Mexborough	-1.29	53.49
+Newport Pagnell	-0.72	52.09
+Neston	-3.05	53.28
+Cleveleys	-3.04	53.88
+Dursley	-2.35	51.68
+Addlestone	-0.49	51.37
+Blaydon-on-Tyne	-1.71	54.96
+Petersfield	-0.93	51.00
+Matlock	-1.56	53.14
+Corsham	-2.18	51.43
+Wimborne Minster	-1.98	50.78
+Bromborough	-2.98	53.35
+Garforth	-1.38	53.79
+Hadley	-2.48	52.70
+Ilkley	-1.82	53.92
+Clitheroe	-2.40	53.87
+Knaresborough	-1.47	54.01
+Thornton Heath	-0.10	51.40
+Otley	-1.69	53.91
+Skipton	-2.02	53.96
+Bodmin	-4.72	50.47
+Ingleby Greenhow	-1.11	54.45
+Clayton-le-Woods	-2.67	53.70
+Prenton	-3.05	53.37
+Morpeth	-1.69	55.17
+Mildenhall	0.51	52.34
+Pinxton	-1.32	53.09
+Poynton	-2.12	53.35
+Didsbury	-2.23	53.42
+West Wickham	-0.02	51.37
+Stone	-2.15	52.91
+Bishops Cleeve	-2.06	51.95
+Featherstone	-2.09	52.64
+Hythe	1.08	51.07
+Ringwood	-1.79	50.85
+Ryhope	-1.37	54.87
+Bourne	-0.38	52.77
+Beccles	1.56	52.46
+Littleborough	-2.10	53.64
+Knottingley	-1.26	53.71
+Beaconsfield	-0.65	51.61
+Bridport	-2.76	50.73
+Haslemere	-0.71	51.09
+Middlewich	-2.44	53.19
+Market Deeping	-0.32	52.68
+Kirk Sandall	-1.07	53.56
+Wetherby	-1.39	53.93
+The Boldons	-1.45	54.94
+Stoke Gifford	-2.54	51.52
+Biggin Hill	0.03	51.31
+Wombourn	-2.18	52.53
+Shepshed	-1.29	52.77
+Blacon	-2.93	53.21
+Ashtead	-0.30	51.31
+Oxted	-0.01	51.26
+Verwood	-1.87	50.88
+Alsager	-2.31	53.10
+Broxbourne	-0.02	51.75
+Churchdown	-2.17	51.88
+Berwick-Upon-Tweed	-2.01	55.77
+Streetly	-1.88	52.58
+Bolton upon Dearne	-1.32	53.52
+Newhaven	0.06	50.80
+Newhaven	-1.75	53.14
+Whitby	-0.61	54.49
+Rustington	-0.51	50.81
+Knutsford	-2.37	53.30
+Hetton-Le-Hole	-1.45	54.82
+Uttoxeter	-1.86	52.90
+Driffield	-0.44	54.01
+Chard	-2.97	50.87
+Stocksbridge	-1.59	53.48
+Milnrow	-2.11	53.61
+Bacup	-2.20	53.70
+Brackley	-1.15	52.03
+Chelmsley Wood	-1.74	52.48
+Abbey Wood	0.11	51.49
+Broadfield	-0.21	51.10
+Flitwick	-0.49	52.00
+Cinderford	-2.50	51.82
+Armthorpe	-1.05	53.54
+Street	-2.74	51.12
+Buckingham	-0.99	52.00
+Smethwick	-1.97	52.49
+Longton	-2.13	52.98
+Whittlesey	-0.13	52.56
+Newport	-2.38	52.77
+Frimley	-0.75	51.32
+Hurstpierpoint	-0.18	50.93
+Eaton Socon	-0.29	52.22
+Portland	-2.44	50.57
+Bridgnorth	-2.42	52.54
+Sidmouth	-3.24	50.69
+Mablethorpe	0.26	53.34
+Hartshill	-1.52	52.55
+North Walsham	1.39	52.82
+Brixton Hill	-0.12	51.45
+Grange Hill	0.09	51.61
+Ashby-de-la-Zouch	-1.47	52.75
+Henlow	-0.29	52.03
+Tavistock	-4.14	50.55
+Helston	-5.27	50.10
+West Drayton	-0.47	51.50
+Prudhoe	-1.85	54.96
+Rickmansworth	-0.48	51.64
+Purfleet	0.24	51.48
+Minehead	-3.48	51.20
+Sheerness	0.76	51.44
+Tring	-0.66	51.79
+Chorleywood	-0.51	51.65
+Kirkham	-2.87	53.78
+Halstead	0.64	51.95
+Cudworth	-1.42	53.57
+Haxby	-1.07	54.01
+Barnham	-0.64	50.83
+Ivybridge	-3.92	50.39
+Market Drayton	-2.49	52.91
+Bolsover	-1.29	53.23
+Cross Hills	-1.98	53.91
+Tilbury	0.36	51.46
+Charlton Kings	-2.04	51.88
+Blandford Forum	-2.16	50.86
+Todmorden	-2.10	53.71
+Thornbury	-2.52	51.61
+Codsall	-2.20	52.63
+Sandy	-0.29	52.13
+Liversedge	-1.69	53.71
+Lymm	-2.48	53.38
+Belsize Park	-0.17	51.55
+Heckmondwike	-1.68	53.71
+Syston	-1.07	52.68
+Henley-on-Thames	-0.90	51.53
+Honiton	-3.19	50.80
+Great Harwood	-2.41	53.79
+Cheadle	-1.98	52.98
+Hexham	-2.10	54.97
+Kingsteignton	-3.58	50.55
+Ulverston	-3.10	54.20
+Rastrick	-1.79	53.69
+Wells	-2.65	51.21
+Padiham	-2.32	53.80
+Little Lever	-2.38	53.56
+Thame	-0.98	51.75
+Dawlish	-3.47	50.58
+Kimberley	-1.27	52.98
+Royal Wootton Bassett	-1.90	51.54
+Atherstone	-1.55	52.58
+Woodbridge	1.32	52.09
+Ince-in-Makerfield	-2.62	53.53
+Ilfracombe	-4.11	51.21
+Cranleigh	-0.48	51.14
+Barton upon Humber	-0.44	53.69
+Featherstone	-1.36	53.68
+Timperley	-2.33	53.40
+Kesgrave	1.24	52.06
+Great Bookham	-0.37	51.28
+Penistone	-1.63	53.53
+Codicote	-0.24	51.85
+Leominster	-2.74	52.23
+Oakham	-0.73	52.67
+Beighton	-1.33	53.33
+Shirebrook	-1.21	53.20
+Downham Market	0.38	52.61
+Rainhill	-2.77	53.42
+Oldbury	-2.02	52.50
+Knowle	-1.73	52.38
+Shefford	-0.33	52.04
+Pelsall	-1.97	52.63
+Brentford	-0.31	51.49
+Immingham	-0.22	53.61
+Buckhurst Hill	0.03	51.62
+Diss	1.11	52.38
+Desborough	-0.82	52.44
+Harrow on the Hill	-0.33	51.57
+Ross on Wye	-2.57	51.92
+Chertsey	-0.51	51.39
+Selsey	-0.79	50.74
+Attleborough	1.02	52.52
+Ludlow	-2.71	52.37
+Abbots Langley	-0.42	51.71
+Midsomer Norton	-2.49	51.29
+Swanage	-1.96	50.61
+Barnoldswick	-2.19	53.92
+Annfield Plain	-1.74	54.86
+Sidcup	0.10	51.43
+Coleford	-2.61	51.80
+Shepton Mallet	-2.55	51.19
+Hedon	-0.20	53.74
+Chigwell	0.08	51.62
+Wallingford	-1.12	51.60
+Chatteris	0.05	52.46
+Epping	0.11	51.70
+Brierfield	-2.23	53.82
+Broadstone	-1.99	50.76
+Yatton	-2.82	51.39
+Cosham	-1.06	50.85
+Horbury	-1.56	53.66
+Little Hulton	-2.42	53.53
+Snodland	0.44	51.33
+Ponteland	-1.75	55.05
+Kearsley	-2.38	53.53
+Boughton	-0.98	53.20
+Amesbury	-1.78	51.18
+Shepperton	-0.45	51.40
+Baldock	-0.19	51.99
+Abram	-2.59	53.51
+Kingston upon Thames	-0.30	51.41
+Saint Leonards-on-Sea	0.55	50.86
+Barnsbury	-0.12	51.54
+Bradwell	1.70	52.57
+Castle Vale	-1.80	52.52
+Cockington	-3.56	50.46
+Glenfield	-1.19	52.65
+Upminster	0.26	51.56
+Waltham Cross	-0.04	51.69
+Shildon	-1.64	54.63
+St Ives	-5.49	50.21
+Thirsk	-1.34	54.23
+Sowerby Bridge	-1.91	53.71
+Mossley	-2.03	53.51
+Watton	0.83	52.57
+Lutterworth	-1.20	52.46
+Soham	0.34	52.34
+Edgware	-0.28	51.61
+Greasby	-3.12	53.37
+Birchington-on-Sea	1.30	51.38
+Attleborough	-1.45	52.51
+Erith	0.17	51.48
+Ferryhill	-1.55	54.68
+Westergate	-0.67	50.84
+Warsop	-1.15	53.21
+Kirby Muxloe	-1.23	52.63
+Whitchurch	-2.68	52.97
+New Romney	0.94	50.99
+Polesworth	-1.61	52.62
+Stakeford	-1.58	55.16
+Steyning	-0.33	50.89
+Killamarsh	-1.32	53.32
+Teddington	-0.33	51.42
+Parkstone	-1.94	50.73
+Royston	-1.45	53.60
+Wivenhoe	0.96	51.86
+Brandon	-1.62	54.75
+Maryport	-3.50	54.71
+Garstang	-2.77	53.90
+Braunton	-4.16	51.11
+Sherborne	-2.52	50.95
+Bulford	-1.76	51.19
+Crook	-1.75	54.71
+Par	-4.70	50.35
+Scalby	-0.72	53.77
+Grappenhall	-2.55	53.37
+Seaton Delaval	-1.53	55.07
+Hunstanton	0.50	52.95
+Greenhill	-0.34	51.58
+Shortlands	0.00	51.40
+Bradford-on-Avon	-2.25	51.35
+Hemsworth	-1.35	53.61
+Liskeard	-4.47	50.45
+Tiptree	0.75	51.81
+Tidworth	-1.66	51.23
+Yaxley	-0.26	52.52
+Cockermouth	-3.36	54.66
+Bingham	-0.96	52.95
+Calcot	-1.05	51.44
+Bewbush	-0.22	51.10
+Towcester	-0.99	52.13
+Farnborough	0.07	51.36
+Frodsham	-2.73	53.29
+Market Warsop	-1.15	53.21
+Coppull	-2.66	53.63
+Chasetown	-1.93	52.67
+Meltham Mills	-1.84	53.59
+Wideopen	-1.62	55.05
+Broughton Astley	-1.22	52.53
+Queensbury	-1.85	53.77
+Launceston	-4.36	50.64
+Caister-on-Sea	1.73	52.65
+Plympton	-4.06	50.39
+Longdendale	-2.00	53.47
+Ledbury	-2.43	52.04
+Gillingham	-2.28	51.04
+Cromer	1.30	52.93
+Burscough	-2.84	53.60
+Lydney	-2.53	51.73
+Cowplain	-1.02	50.89
+Kiveton Park	-1.25	53.34
+Southwater	-0.35	51.02
+Raunds	-0.54	52.34
+Knaphill	-0.62	51.32
+Storrington	-0.45	50.92
+Carcroft	-1.18	53.58
+Tarleton	-2.83	53.68
+Bewdley	-2.32	52.38
+Oakengates	-2.45	52.70
+Clayton le Moors	-2.38	53.77
+Glastonbury	-2.72	51.15
+Brandon	-1.40	52.38
+Hornsea	-0.17	53.91
+Richmond	-1.73	54.40
+Water Eaton	-0.72	51.99
+Sawbridgeworth	0.15	51.82
+Marlborough	-1.73	51.42
+Ashbourne	-1.73	53.02
+New Basford	-1.17	52.97
+Richmond	-0.31	51.46
+Pocklington	-0.78	53.93
+Fakenham	0.85	52.83
+Marske-by-the-Sea	-1.02	54.59
+Darfield	-1.38	53.53
+Princes Risborough	-0.83	51.73
+Humberston	-0.02	53.53
+Hayle	-5.42	50.18
+Cambourne	-0.07	52.22
+Edenbridge	0.07	51.19
+Radlett	-0.32	51.69
+Hadleigh	0.95	52.04
+Alnwick	-1.71	55.41
+Enderby	-1.21	52.59
+Clayton West	-1.61	53.60
+Sheringham	1.21	52.94
+Brightlingsea	1.02	51.81
+Totnes	-3.68	50.43
+City of London	-0.09	51.51
+Maidenbower	-0.15	51.11
+Iver Heath	-0.52	51.54
+Shanklin	-1.18	50.63
+Freckleton	-2.86	53.75
+Hawkinge	1.16	51.11
+Aveley	0.25	51.50
+Warlingham	-0.06	51.31
+Adlington	-2.61	53.61
+Chalfont St Giles	-0.57	51.63
+Bircotes	-1.05	53.42
+Littleport	0.31	52.46
+Carnforth	-2.77	54.13
+Holbeach	0.01	52.80
+Silsden	-1.94	53.91
+Eaglescliffe	-1.35	54.53
+Hardingstone	-0.89	52.21
+Partington	-2.43	53.42
+Highworth	-1.71	51.63
+Euxton	-2.68	53.67
+Paddock Wood	0.38	51.18
+Meltham	-1.85	53.59
+Crediton	-3.65	50.78
+Freshwater	-1.53	50.68
+Ramsey	-0.11	52.45
+Dalton in Furness	-3.18	54.16
+Crewkerne	-2.80	50.88
+Cullompton	-3.39	50.86
+Dorridge	-1.75	52.37
+Easton	-2.45	50.53
+West Thurrock	0.28	51.48
+Penkridge	-2.12	52.73
+Windermere	-2.91	54.38
+Great Dunmow	0.36	51.87
+Torpoint	-4.20	50.38
+Tottington	-2.34	53.61
+Wendover	-0.74	51.76
+Rothwell	-0.80	52.42
+Rainworth	-1.12	53.12
+West Kirby	-3.18	53.37
+Northam	-4.22	51.03
+Okehampton	-4.00	50.74
+Pershore	-2.08	52.11
+Watton	-0.45	53.93
+Histon	0.11	52.25
+Wareham	-2.11	50.69
+Clowne	-1.26	53.27
+Burnham-on-Crouch	0.81	51.63
+Twyford	-0.86	51.48
+Longridge	-2.60	53.83
+Fazeley	-1.70	52.61
+Radcliffe on Trent	-1.04	52.95
+Irthlingborough	-0.61	52.33
+Iver	-0.50	51.50
+Stonehouse	-2.28	51.75
+Norton Canes	-1.96	52.67
+Glusburn	-2.00	53.90
+North Ferriby	-0.51	53.72
+Murton	-1.39	54.82
+Sturry	1.12	51.30
+Ushaw Moor	-1.65	54.78
+Penryn	-5.10	50.17
+Basford, Stoke-on-Trent	-2.21	53.02
+Hook	-0.96	51.28
+Shaftesbury	-2.19	51.01
+Sawston	0.17	52.12
+Sileby	-1.11	52.73
+Swaffham	0.69	52.65
+Wardle	-2.13	53.65
+Kings Langley	-0.45	51.71
+Great Missenden	-0.71	51.70
+Lee-on-the-Solent	-1.20	50.80
+Cotgrave	-1.04	52.91
+Easington	-1.36	54.79
+Old Windsor	-0.59	51.46
+Otford	0.19	51.31
+Faringdon	-1.59	51.66
+Tenterden	0.69	51.07
+Thrapston	-0.54	52.40
+West Mersea	0.92	51.78
+Barnard Castle	-1.92	54.54
+Balsall Common	-1.65	52.39
+Bollington	-2.11	53.29
+Sacriston	-1.62	54.82
+Bude	-4.54	50.82
+Langley Green	-0.20	51.13
+Larkfield	0.45	51.30
+Norton	-0.79	54.13
+Tadworth	-0.24	51.29
+Bolton le Sands	-2.80	54.10
+Old Harlow	0.13	51.78
+Alcester	-1.87	52.22
+Cleator Moor	-3.52	54.52
+Pickering	-0.77	54.25
+Billingshurst	-0.45	51.02
+Bursledon	-1.32	50.89
+Burton Latimer	-0.68	52.36
+Kemsing	0.23	51.31
+Calverton	-1.08	53.04
+Stotfold	-0.23	52.02
+North Baddesley	-1.45	50.98
+Hassocks	-0.17	50.93
+Horncastle	-0.12	53.21
+Lightwater	-0.67	51.35
+Brigg	-0.49	53.55
+Chalford	-2.15	51.73
+Southwell	-0.96	53.08
+Furnace Green	-0.17	51.11
+Keyworth	-1.09	52.87
+Culcheth	-2.52	53.45
+Danbury	0.58	51.72
+Sherburn in Elmet	-1.25	53.80
+Willington	-1.70	54.72
+Rishton	-2.41	53.77
+Wadebridge	-4.84	50.52
+Chapel en le Frith	-1.91	53.32
+Send	-0.53	51.29
+Westgate on Sea	1.34	51.38
+Harefield	-0.49	51.60
+Southam	-1.39	52.25
+Waltham	-0.10	53.52
+Skelton	-0.84	53.73
+Skelton	-0.99	54.56
+Filey	-0.29	54.21
+Anstey	-1.19	52.67
+Midhurst	-0.74	50.99
+Godmanchester	-0.18	52.32
+Benwell	-1.67	54.97
+Leiston	1.58	52.21
+Stainforth	-1.03	53.60
+Liphook	-0.80	51.08
+Tadcaster	-1.26	53.88
+Olney	-0.70	52.15
+Wroughton	-1.80	51.52
+Washingborough	-0.47	53.22
+Witley	-0.65	51.15
+Wingerworth	-1.43	53.20
+Market Weighton	-0.67	53.86
+Castle Donington	-1.34	52.84
+Heighington	-0.46	53.21
+Ruddington	-1.15	52.89
+Stockton Heath	-2.57	53.37
+Rainham	0.61	51.36
+Countesthorpe	-1.15	52.55
+Netley	-1.35	50.88
+East Leake	-1.18	52.83
+Narborough	-1.20	52.57
+Malmesbury	-2.10	51.58
+West Hallam	-1.36	52.97
+Burwell	0.33	52.28
+Newbiggin-by-the-Sea	-1.51	55.19
+Blaby	-1.16	52.58
+Bishops Waltham	-1.21	50.96
+Peasedown Saint John	-2.42	51.32
+Liss	-0.89	51.04
+Shifnal	-2.37	52.67
+Tunstall	-2.21	53.06
+Egremont	-3.53	54.48
+Higham Ferrers	-0.59	52.31
+Milford	-0.65	51.17
+Bowdon	-2.37	53.38
+Haworth	-1.95	53.83
+Studley	-1.89	52.27
+Farnham Royal	-0.62	51.54
+Hindhead	-0.73	51.11
+East Cowes	-1.29	50.76
+Withernsea	0.03	53.73
+Marchwood	-1.45	50.89
+Rainford	-2.79	53.50
+Pembury	0.32	51.14
+Kingsbridge	-3.78	50.28
+Denmead	-1.07	50.90
+Stone	0.26	51.45
+Stone	0.77	51.00
+Rowlands Gill	-1.74	54.92
+Chipping Ongar	0.25	51.70
+Weaverham	-2.57	53.26
+Fordingbridge	-1.79	50.93
+Battle	0.48	50.92
+Boston Spa	-1.35	53.90
+Strensall	-1.04	54.04
+Amble	-1.58	55.33
+Aylsham	1.25	52.80
+Wellesbourne Mountford	-1.61	52.19
+Gossops Green	-0.22	51.11
+Burley in Wharfedale	-1.76	53.91
+St Leonards	-1.84	50.83
+Millom	-3.27	54.21
+Ventnor	-1.21	50.59
+Burwell	0.03	53.29
+Saltburn-by-the-Sea	-0.97	54.58
+Wales	-1.28	53.34
+Brundall	1.44	52.62
+Cottenham	0.13	52.29
+Billinge	-2.71	53.50
+Gorleston-on-Sea	1.73	52.57
+Upton	-1.29	53.61
+Dodworth	-1.53	53.54
+Wem	-2.72	52.86
+East Horsley	-0.43	51.27
+Thames Ditton	-0.34	51.39
+Great Gonerby	-0.67	52.94
+Hagley	-2.13	52.43
+Wellesbourne	-1.59	52.20
+Wigton	-3.16	54.82
+Ilminster	-2.91	50.93
+Benson	-1.11	51.62
+Whitworth	-2.18	53.66
+Waterbeach	0.19	52.27
+Kibworth Harcourt	-0.99	52.54
+Callington	-4.31	50.50
+Axminster	-3.00	50.78
+Ravenshead	-1.16	53.09
+Borrowash	-1.38	52.91
+Oundle	-0.47	52.48
+Chipping Norton	-1.55	51.94
+Great Torrington	-4.14	50.95
+Hoylake	-3.18	53.39
+Manningtree	1.06	51.95
+Four Marks	-1.05	51.11
+Bracebridge Heath	-0.53	53.20
+Ibstock	-1.40	52.69
+East Wittering	-0.87	50.77
+Broseley	-2.48	52.61
+Audley	-2.30	53.05
+Ruskington	-0.39	53.05
+Wotton-under-Edge	-2.35	51.63
+Dunholme	-0.47	53.30
+Ingatestone	0.38	51.67
+Dartmouth	-3.58	50.35
+Holmes Chapel	-2.36	53.20
+Arlesey	-0.27	52.01
+Wheatley	-1.14	51.75
+Askern	-1.15	53.62
+Halesworth	1.50	52.35
+Kilburn	-1.44	53.01
+Colnbrook	-0.52	51.48
+Wilsden	-1.86	53.82
+Hemsby	1.69	52.70
+Hethersett	1.17	52.60
+Holbeck	-1.57	53.78
+West Kingsdown	0.26	51.34
+Chinnor	-0.91	51.70
+Tetbury	-2.16	51.64
+East Tilbury	0.42	51.48
+Yapton	-0.61	50.82
+Shepley	-1.72	53.58
+Lyneham	-1.97	51.52
+Wincanton	-2.41	51.06
+New Alresford	-1.17	51.09
+Bagshot	-0.69	51.36
+Stansted Mountfitchet	0.20	51.90
+Cookham	-0.71	51.56
+West Clandon	-0.50	51.26
+Creswell	-1.22	53.26
+Great Wakering	0.80	51.55
+Brotton	-0.94	54.57
+Nailsworth	-2.22	51.69
+Earls Barton	-0.75	52.27
+Barrowford	-2.22	53.85
+Hoo	0.56	51.42
+Cranfield	-0.61	52.07
+Preesall	-2.97	53.92
+Barnt Green	-2.01	52.36
+Pelton	-1.61	54.87
+Shelley	-1.68	53.60
+Whitburn	-1.37	54.95
+Kelvedon	0.71	51.84
+Bourne End	-0.71	51.58
+Bovingdon	-0.54	51.72
+Radstock	-2.46	51.29
+Appley Bridge	-2.72	53.58
+Manston	-2.27	50.95
+Crofton	-1.43	53.66
+Long Ashton	-2.66	51.43
+Sawtry	-0.28	52.44
+Brixworth	-0.90	52.33
+Measham	-1.51	52.71
+Cheddar	-2.78	51.28
+Barrow upon Soar	-1.15	52.75
+Shevington	-2.69	53.57
+Edwinstowe	-1.06	53.19
+Budleigh Salterton	-3.32	50.63
+Helsby	-2.77	53.27
+Ryhill	-1.41	53.62
+Whaley Bridge	-1.98	53.33
+Malton	-0.80	54.14
+Wingate	-1.38	54.73
+Poringland	1.35	52.57
+Bungay	1.44	52.45
+Redbourn	-0.40	51.80
+Looe	-4.45	50.36
+South Molton	-3.83	51.02
+Hungerford	-1.52	51.42
+Blackrod	-2.58	53.59
+Bayston Hill	-2.76	52.68
+Woburn Sands	-0.65	52.02
+Quorndon	-1.17	52.74
+West Byfleet	-0.51	51.34
+Staplehurst	0.55	51.16
+Bidford-on-Avon	-1.86	52.17
+Shipston on Stour	-1.63	52.06
+Wirksworth	-1.57	53.08
+Cradley Heath	-2.08	52.47
+East Boldon	-1.43	54.94
+Bilston	-2.07	52.57
+Copthorne	-0.12	51.14
+Markfield	-1.27	52.69
+Barton-le-Clay	-0.43	51.97
+Tickhill	-1.11	53.43
+Rusthall	0.23	51.14
+Overcombe	-2.43	50.64
+Buntingford	-0.02	51.95
+Oughtibridge	-1.54	53.44
+Clerkenwell	-0.11	51.52
+Datchet	-0.58	51.48
+Tankerton	1.05	51.36
+Winterton	-0.60	53.65
+Ottery St Mary	-3.27	50.75
+Fleckney	-1.05	52.53
+Shiremoor	-1.51	55.04
+Castleside	-1.88	54.83
+Paulton	-2.50	51.30
+Potton	-0.22	52.13
+Brampton	-0.22	52.32
+Writtle	0.43	51.73
+Bidford-on-avon	-1.86	52.17
+Albrighton	-2.28	52.64
+Essington	-2.06	52.63
+Easton-in-Gordano	-2.70	51.48
+Loftus	-0.89	54.56
+Sonning Common	-0.98	51.52
+Henfield	-0.27	50.93
+Grange-over-Sands	-2.92	54.19
+Market Rasen	-0.34	53.39
+Rye	0.73	50.95
+Menston	-1.74	53.89
+Stokesley	-1.19	54.47
+Whalley	-2.41	53.82
+Uppingham	-0.72	52.59
+Bovey Tracey	-3.68	50.59
+Coggeshall	0.69	51.87
+Kinvere	-2.23	52.45
+Heacham	0.49	52.91
+Lyme Regis	-2.93	50.73
+Kingskerswell	-3.58	50.50
+Greenhithe	0.29	51.45
+Melbourn	0.02	52.08
+Duffield	-1.49	52.99
+Broughton	-0.55	53.57
+Shrivenham	-1.65	51.60
+Grimethorpe	-1.38	53.58
+Bromham	-0.53	52.15
+Ripponden	-1.94	53.67
+Armitage	-1.88	52.74
+Eynsham	-1.37	51.78
+Eccleston	-2.72	53.64
+Dersingham	0.50	52.85
+Long Sutton	-0.94	51.22
+Highbridge	-2.98	51.22
+Bedale	-1.59	54.29
+Sandwich	1.34	51.27
+Little Clacton	1.14	51.83
+Toddington	-0.53	51.95
+Clapham	-0.50	52.16
+Aylesford	0.48	51.30
+Winscombe	-2.83	51.32
+Langley Park	-1.67	54.80
+Earby	-2.14	53.92
+Winchcombe	-1.96	51.95
+Salfords	-0.17	51.20
+Needham Market	1.05	52.16
+Linton	0.28	52.10
+Martock	-2.77	50.97
+Great Ayton	-1.14	54.49
+Little Chalfont	-0.57	51.67
+Claydon	1.11	52.11
+Hartley Wintney	-0.90	51.30
+Donnington	-1.72	51.95
+Ratby	-1.24	52.65
+Wootton	1.18	51.17
+Harleston	1.30	52.40
+Blidworth	-1.12	53.10
+Sedgefield	-1.45	54.65
+Cuxton	0.46	51.37
+Long Stratton	1.23	52.49
+Ludgershall	-1.62	51.26
+Irchester	-0.65	52.28
+Alderley Edge	-2.24	53.30
+Winslow	-0.88	51.94
+Melbourne	-1.43	52.82
+Haddenham	-0.93	51.77
+Coningsby	-0.18	53.11
+Kings Worthy	-1.30	51.09
+Lakenheath	0.52	52.42
+Cranbrook	0.54	51.10
+Meopham	0.36	51.37
+Easingwold	-1.19	54.12
+Milford on Sea	-1.59	50.73
+Wootton	-0.53	52.10
+Borough Green	0.30	51.29
+Woodhall Spa	-0.21	53.15
+Kessingland	1.71	52.42
+Wheathampstead	-0.29	51.81
+Newent	-2.41	51.93
+Fremington	-4.14	51.07
+Finedon	-0.65	52.34
+Crawley Down	-0.08	51.12
+Cuffley	-0.11	51.71
+Keswick	-3.13	54.60
+Epworth	-0.82	53.53
+Upwell	0.22	52.60
+Fitzwilliam	-1.38	53.63
+Wimblington	0.08	52.51
+Hebden Bridge	-2.01	53.74
+Bramley	-1.06	51.33
+Wootton	-1.24	50.73
+West End	-1.33	50.93
+Saxmundham	1.49	52.21
+Somerton	-1.28	51.95
+Aston Clinton	-0.73	51.80
+Crowland	-0.17	52.68
+Wargrave	-0.87	51.50
+Stoke Poges	-0.59	51.54
+Steeton	-1.95	53.88
+Windlesham	-0.65	51.37
+Stanmore	-0.32	51.62
+Kennington	0.88	51.17
+Boroughbridge	-1.40	54.09
+Horsford	1.24	52.70
+Knebworth	-0.18	51.87
+Shenley	-0.28	51.69
+Howden	-0.87	53.75
+Daresbury	-2.63	53.34
+Bromyard	-2.51	52.19
+Bawtry	-1.02	53.43
+Bramley	-0.56	51.19
+Burton	-0.57	53.27
+Waddington	-0.53	53.17
+Goring	-1.13	51.52
+Church	-2.39	53.75
+Saltford	-2.46	51.40
+Stokenchurch	-0.90	51.66
+Wadhurst	0.34	51.06
+Gunnislake	-4.21	50.52
+Bar Hill	0.03	52.25
+Cricklade	-1.86	51.64
+Sharlston	-1.41	53.67
+Southminster	0.83	51.66
+Willingham	0.06	52.31
+Chudleigh	-3.60	50.60
+Brampton	-2.73	54.95
+Kennington	-0.11	51.49
+Pulborough	-0.51	50.96
+Dickens Heath	-1.84	52.39
+Saxilby	-0.66	53.27
+Claydon	-1.33	52.15
+Ingoldmells	0.33	53.19
+Stalham	1.52	52.77
+Hawkhurst	0.51	51.05
+Keele	-2.29	53.00
+Elmswell	0.91	52.24
+Hatfield Peverel	0.59	51.78
+Bakewell	-1.67	53.21
+Mytholmroyd	-1.98	53.73
+Hamble-le-Rice	-1.32	50.86
+Crowle	-0.83	53.61
+Lamesley	-1.61	54.92
+Lingfield	-0.02	51.18
+Pinchbeck	-0.16	52.81
+Eaton Bray	-0.59	51.88
+Parbold	-2.77	53.59
+Rothley	-1.14	52.71
+Madeley	-2.33	53.00
+Lydd	0.91	50.95
+Marsden	-1.92	53.60
+Bowburn	-1.53	54.74
+Sutton Bridge	0.19	52.77
+South Cave	-0.60	53.77
+Old Basing	-1.03	51.27
+Gnosall	-2.25	52.79
+Earls Colne	0.70	51.93
+Silver End	0.62	51.85
+Barlby	-1.04	53.80
+Branston	-0.47	53.20
+Marston Moretaine	-0.55	52.06
+Tenbury Wells	-2.60	52.31
+Whitwell	-1.22	53.28
+Girton	0.08	52.23
+Blackmoorfoot	-1.86	53.61
+Linthwaite	-1.85	53.62
+Theydon Bois	0.10	51.67
+Warboys	-0.08	52.40
+Heckington	-0.30	52.98
+Deanshanger	-0.89	52.05
+Sutton	0.12	52.39
+Holt	1.09	52.91
+Pangbourne	-1.09	51.48
+Barton under Needwood	-1.72	52.76
+Aylesham	1.20	51.23
+Stoney Stanton	-1.28	52.55
+Haltwhistle	-2.46	54.97
+Wickham Bishops	0.67	51.78
+Tibshelf	-1.34	53.14
+Kirkburton	-1.70	53.61
+Long Buckby	-1.08	52.30
+Burton Joyce	-1.03	52.99
+Burnopfield	-1.72	54.91
+Addingham	-1.88	53.94
+Kingsbury	-1.68	52.56
+Cosby	-1.19	52.55
+Horrabridge	-4.10	50.51
+Newick	0.02	50.98
+Fulbourn	0.22	52.18
+Mayland	0.77	51.68
+Bransgore	-1.74	50.78
+Forest Row	0.03	51.10
+Sible Hedingham	0.59	51.98
+Church Stretton	-2.80	52.54
+Stratfield Mortimer	-1.03	51.37
+Holton le Clay	-0.06	53.51
+Bembridge	-1.08	50.69
+Ellesmere	-2.90	52.91
+Southwold	1.68	52.33
+Marks Tey	0.76	51.88
+Copmanthorpe	-1.14	53.91
+Hinchley Wood	-0.34	51.37
+Pitstone	-0.64	51.83
+Settle	-2.28	54.07
+Pewsey	-1.77	51.34
+Buckfastleigh	-3.78	50.48
+Yelverton	-4.08	50.49
+Topsham	-3.47	50.69
+Metheringham	-0.40	53.14
+Kegworth	-1.28	52.83
+Spixworth	1.32	52.69
+Watchet	-3.33	51.18
+Wilton	-1.86	51.08
+Banks	-2.92	53.68
+Hadston	-1.60	55.29
+Puckeridge	0.01	51.89
+Purton	-1.87	51.59
+Brockenhurst	-1.57	50.82
+Loddon	1.48	52.53
+Queenborough	0.74	51.42
+Kirton	-0.06	52.93
+Lanchester	-1.74	54.82
+Alvechurch	-1.97	52.35
+Hinton	-2.38	51.49
+Stamford Bridge	-0.92	53.99
+Finningley	-0.99	53.49
+Somersham	0.00	52.38
+Coxhoe	-1.50	54.71
+Bilsthorpe	-1.03	53.14
+Willingham	-0.68	53.35
+Nether Poppleton	-1.15	53.99
+Sturminster Newton	-2.31	50.93
+Cuckfield	-0.14	51.01
+Messingham	-0.65	53.53
+Hinton	-1.22	52.17
+Moreton in Marsh	-1.70	51.99
+Wollaston	-0.67	52.26
+Chapel Saint Leonards	0.32	53.22
+King's Clipstone	-1.10	53.18
+Alford	0.18	53.26
+Ottershaw	-0.53	51.36
+Upper Poppleton	-1.15	53.98
+Shirland	-1.40	53.12
+Water Orton	-1.74	52.52
+Spilsby	0.09	53.17
+Nettleham	-0.49	53.27
+Gilberdyke	-0.74	53.75
+Standon	-2.28	52.92
+Colden Common	-1.31	50.99
+Martham	1.64	52.70
+Overton	-1.26	51.24
+Takeley	0.27	51.87
+Belmont	-2.74	52.04
+Bramhope	-1.62	53.88
+Glemsford	0.67	52.10
+Fortuneswell	-2.44	50.56
+Bloxham	-1.37	52.02
+Exminster	-3.50	50.68
+Burtonwood	-2.66	53.43
+Willand	-3.37	50.88
+Skellingthorpe	-0.62	53.24
+Bottesford	-0.80	52.94
+Ashburton	-3.76	50.52
+Prestbury	-2.15	53.28
+Outwell	0.23	52.61
+Lytchett Matravers	-2.08	50.76
+Mulbarton	1.23	52.56
+Whyteleafe	-0.08	51.31
+Snaith	-1.03	53.69
+Westerham	0.07	51.27
+Terrington St Clement	0.30	52.76
+Bourton on the Water	-1.75	51.89
+Arundel	-0.55	50.85
+Pegswood	-1.65	55.18
+Askam in Furness	-3.20	54.19
+New Marske	-1.04	54.58
+Gobowen	-3.04	52.90
+Tangmere	-0.72	50.85
+Dymchurch	0.99	51.03
+Boreham	-2.17	51.20
+Laceby	-0.17	53.54
+Coundon	-1.63	54.66
+Fernhill Heath	-2.20	52.23
+Welwyn	-0.21	51.83
+Gamlingay	-0.19	52.16
+Boreham	0.54	51.76
+Little Paxton	-0.26	52.25
+Bishopthorpe	-1.10	53.92
+Fairford	-1.78	51.71
+Doddington	0.06	52.50
+Castle Cary	-2.51	51.09
+West Bergholt	0.85	51.91
+Perranporth	-5.16	50.34
+Treeton	-1.35	53.39
+Ashurst	-0.32	50.93
+Pilsley	-1.37	53.15
+Desford	-1.29	52.63
+Holywell Green	-1.87	53.67
+Saint Columb Major	-4.94	50.43
+Odiham	-0.94	51.25
+Ringmer	0.05	50.89
+Kingsclere	-1.24	51.32
+Hemingford Grey	-0.10	52.32
+Disley	-2.04	53.36
+Catterick	-1.63	54.38
+Pevensey	0.34	50.82
+North Petherton	-3.02	51.09
+Sherburn	-1.50	54.78
+Boxgrove	-0.71	50.86
+Highley	-2.38	52.45
+Hunmanby	-0.32	54.18
+Caddington	-0.46	51.87
+Chopwell	-1.82	54.92
+Langford	-0.27	52.05
+Hoveton	1.41	52.71
+Swillington	-1.42	53.77
+Iwade	0.73	51.38
+Framlingham	1.34	52.22
+Cholsey	-1.15	51.57
+Congresbury	-2.81	51.37
+Lambourn	-1.53	51.51
+South Petherton	-2.81	50.95
+Langport	-2.83	51.04
+Trafford Park	-2.31	53.47
+Porthleven	-5.32	50.09
+Briston	1.06	52.85
+Birdwell	-1.48	53.51
+Appleby-in-Westmorland	-2.49	54.58
+Bream	-2.58	51.75
+Denby Dale	-1.66	53.57
+Charvil	-0.89	51.48
+Blackwell	-1.33	53.12
+Collingham	-1.41	53.91
+St Mary's Bay	0.98	51.01
+Eton	-0.61	51.49
+Leysdown-on-Sea	0.92	51.40
+Rendlesham	1.42	52.13
+Long Lawford	-1.31	52.38
+Choppington	-1.60	55.15
+Bradley Cross	-2.76	51.27
+Virginia Water	-0.57	51.40
+Seghill	-1.55	55.06
+Dunnington	-0.25	53.95
+Bruton	-2.45	51.11
+Great Glen	-1.03	52.58
+Barlborough	-1.29	53.29
+Thorngumbald	-0.17	53.72
+Chickerell	-2.50	50.62
+Trimdon	-1.43	54.70
+Beaminster	-2.74	50.81
+Upper Langwith	-1.21	53.23
+Thurston	0.81	52.25
+Cheddleton	-2.04	53.07
+Corbridge	-2.02	54.97
+Capel Saint Mary	1.04	52.00
+Healing	-0.16	53.58
+Ivinghoe	-0.63	51.84
+Haddenham	0.15	52.36
+Navenby	-0.52	53.11
+West Wellow	-1.58	50.97
+Croston	-2.78	53.66
+Brayton	-1.09	53.77
+Markyate	-0.46	51.84
+Silloth	-3.38	54.87
+Long Melford	0.72	52.07
+Anna Valley	-1.51	51.19
+Shipton under Wychwood	-1.60	51.86
+Bicknacre	0.59	51.69
+Papworth Everard	-0.12	52.25
+Bardsey	-1.45	53.88
+Eye	-0.19	52.61
+Bugle	-4.79	50.40
+Kirton in Lindsey	-0.60	53.48
+Bluntisham	0.01	52.35
+Scotter	-0.67	53.50
+Pevensey Bay	0.35	50.81
+Over	0.02	52.32
+Henley in Arden	-1.78	52.29
+Alrewas	-1.75	52.73
+Newbold Verdon	-1.34	52.63
+Hadlow	0.34	51.22
+Alderholt	-1.83	50.91
+Chartham	1.02	51.26
+Chobham	-0.61	51.35
+Theale	-1.08	51.44
+Chalgrove	-1.08	51.66
+Charlbury	-1.48	51.87
+Barrow upon Humber	-0.38	53.68
+Saint Agnes	-5.20	50.31
+Adderbury	-1.31	52.02
+Willaston	-3.00	53.30
+Ormesby St Margaret	1.69	52.68
+Donington	-0.21	52.90
+Over	-2.55	53.18
+Milborne Port	-2.46	50.97
+Eynsford	0.21	51.37
+Mitcheldean	-2.49	51.86
+Woodcote	-2.33	52.73
+Ash	1.28	51.28
+Mundesley	1.43	52.88
+Kirkbymoorside	-0.93	54.27
+Clutton	-2.54	51.33
+Downton	-1.75	50.99
+Peaslake	-0.45	51.19
+Wool	-2.22	50.68
+Kelsall	-2.71	53.21
+Lingwood	1.49	52.62
+Astwood Bank	-1.94	52.26
+Denholme	-1.90	53.80
+Fordham	0.39	52.31
+Cleobury Mortimer	-2.48	52.38
+Great Leighs	0.51	51.83
+Weedon Beck	-1.08	52.23
+Heage	-1.45	53.05
+Coven	-2.14	52.66
+Bugbrooke	-1.01	52.21
+Combe Martin	-4.02	51.20
+Teynham	0.81	51.33
+Mere	-2.27	51.09
+Swanmore	-1.18	50.94
+Buckden	-0.25	52.29
+Redlynch	-2.43	51.10
+Colyton	-3.07	50.74
+Lostwithiel	-4.67	50.41
+Alveston	-2.53	51.59
+Kington	-2.02	52.20
+Eccleshall	-2.25	52.86
+Tuxford	-0.89	53.23
+Williton	-3.32	51.16
+Holsworthy	-4.35	50.81
+Fenstanton	-0.07	52.30
+Kings Hill	0.40	51.27
+South Collingham	-0.77	53.13
+Feltwell	0.52	52.49
+Awsworth	-1.28	52.99
+South Cerney	-1.93	51.67
+Repton	-1.55	52.84
+Hopton on Sea	1.73	52.53
+Kington	-3.03	52.20
+Bosham	-0.85	50.83
+Tollesbury	0.83	51.76
+Stocksfield	-1.90	54.94
+Brewood	-2.17	52.68
+Tarporley	-2.67	53.16
+Kempsey	-2.22	52.14
+Barlestone	-1.37	52.65
+Little Amwell	-0.03	51.78
+Badsey	-1.90	52.09
+Eversley	-0.89	51.35
+Cullingworth	-1.90	53.82
+Craven Arms	-2.84	52.44
+Wing	-0.72	51.90
+Fishburn	-1.44	54.68
+Netherton	-2.08	52.48
+Bovington Camp	-2.24	50.70
+North Collingham	-0.75	53.15
+Etwall	-1.60	52.88
+Snettisham	0.50	52.88
+Stratton	-1.98	51.73
+Saughall	-2.96	53.23
+Farnsfield	-1.03	53.10
+Colerne	-2.26	51.44
+Godstone	-0.07	51.25
+Wolston	-1.40	52.38
+Nanpean	-4.87	50.37
+Botley	-1.27	50.91
+Bampton	-1.55	51.73
+South Hetton	-1.41	54.80
+East Ayton	-0.47	54.25
+South Brent	-3.83	50.43
+Elstead	-0.71	51.19
+Dormansland	0.01	51.16
+Yarnton	-1.31	51.80
+Petworth	-0.61	50.99
+Broadway	-1.86	52.04
+Willaston	-2.48	53.07
+Thaxted	0.34	51.95
+Ambleside	-2.96	54.43
+Westcott	-0.37	51.22
+Roche	-4.83	50.41
+Farndon	-0.85	53.05
+Headcorn	0.62	51.17
+Timsbury	-2.48	51.32
+Belton	-0.82	53.55
+Wolsingham	-1.88	54.73
+West Cornforth	-1.52	54.70
+Barnwood	-2.20	51.86
+Minchinhampton	-2.19	51.71
+Oakley	-0.53	52.17
+Eastry	1.31	51.25
+Caistor	-0.32	53.50
+Colwich	-1.98	52.79
+East Peckham	0.39	51.21
+Hemingbrough	-0.98	53.77
+Market Lavington	-1.98	51.29
+Bassingbourn	-0.05	52.08
+Darenth	0.26	51.42
+Great Horkesley	0.88	51.94
+Great Houghton	-1.35	53.55
+Lechlade	-1.69	51.69
+Sutton Courtenay	-1.28	51.64
+Marden	0.49	51.17
+Highclere	-1.38	51.34
+Swavesey	-0.00	52.30
+Galgate	-2.79	53.99
+Moira	-1.53	52.74
+Thornley	-1.43	54.75
+Stilton	-0.29	52.49
+Aspatria	-3.33	54.77
+Asfordby	-0.96	52.76
+Sapcote	-1.28	52.54
+Woodstock	-1.35	51.85
+Whitley	-2.16	51.40
+Winwick	-2.60	53.43
+Leven	-0.32	53.89
+Nafferton	-0.39	54.02
+Keresley	-1.53	52.45
+Maple Cross	-0.51	51.63
+Sway	-1.60	50.79
+Burton upon Stather	-0.68	53.65
+Dunchurch	-1.29	52.34
+Ashington	-0.39	50.93
+Cliffe	0.50	51.46
+Middlestown	-1.60	53.65
+Kelvedon Hatch	0.27	51.67
+Stalbridge	-2.38	50.96
+Wateringbury	0.42	51.26
+Caton	-2.72	54.08
+Witchford	0.21	52.39
+Norton	-1.18	53.63
+Costessey	1.21	52.66
+Charfield	-2.41	51.63
+Clophill	-0.42	52.03
+Ixworth	0.83	52.30
+Pucklechurch	-2.43	51.49
+Lark Hill	-1.82	51.20
+Maulden	-0.47	52.03
+Newport	0.21	51.98
+Kingston Bagpuize	-1.42	51.68
+Wittering	-0.44	52.61
+Lyndhurst	-1.58	50.87
+Comberton	0.02	52.19
+Aldeburgh	1.60	52.15
+Partridge Green	-0.31	50.96
+Witton Gilbert	-1.64	54.81
+Watton at Stone	-0.11	51.86
+Seaview	-1.11	50.72
+Camelford	-4.68	50.62
+Long Crendon	-1.00	51.77
+Arnside	-2.83	54.20
+Rothbury	-1.91	55.31
+Edgworth	-2.39	53.65
+Reepham	1.11	52.76
+Acle	1.55	52.64
+Exhall	-1.48	52.46
+Shawbury	-2.66	52.79
+West Rainton	-1.50	54.82
+Mattishall	1.03	52.66
+Keyingham	-0.11	53.71
+Roade	-0.90	52.16
+Compton	-1.34	51.02
+Coltishall	1.37	52.73
+Tarvin	-2.77	53.20
+Queniborough	-1.05	52.71
+Warton	-2.76	54.15
+Harlington	-0.49	51.96
+Padstow	-4.94	50.54
+Longstanton	0.05	52.28
+Goxhill	-0.34	53.68
+Chipping Campden	-1.78	52.05
+Brinscall	-2.57	53.69
+Romney Marsh	0.92	51.02
+Elsenham	0.23	51.91
+Credenhill	-2.81	52.08
+Wanborough	-1.70	51.54
+Scholes	-1.43	53.82
+West Malling	0.41	51.29
+Emneth	0.21	52.64
+Gunness	-0.73	53.59
+East Bergholt	1.02	51.98
+Saint Stephen	-4.90	50.34
+Bay Horse	-2.78	53.97
+Keadby	-0.74	53.59
+Lowdham	-1.00	53.01
+Isleham	0.41	52.34
+Cold Ash	-1.26	51.42
+Alderbury	-1.73	51.04
+Bletchingley	-0.10	51.24
+Shenstone	-1.84	52.64
+Pannal	-1.54	53.96
+Halton	-2.70	53.32
+Riccall	-1.06	53.83
+Chiddingfold	-0.62	51.12
+Flexbury	-4.54	50.84
+Much Wenlock	-2.56	52.60
+Debenham	1.18	52.22
+Bishopsteignton	-3.54	50.55
+Saint Dennis	-4.88	50.38
+Glapwell	-1.28	53.19
+Seer Green	-0.61	51.62
+Bottisham	0.26	52.22
+Milnthorpe	-2.77	54.23
+Lenham	0.72	51.24
+Swineshead	-0.16	52.95
+Needingworth	-0.03	52.33
+Little Dunmow	0.41	51.86
+Luddenden Foot	-1.95	53.72
+Horam	0.24	50.94
+Watlington	-1.00	51.64
+Northorpe	-0.65	53.46
+Leyburn	-1.83	54.31
+Severn Beach	-2.66	51.56
+Tisbury	-2.08	51.06
+Wiveliscombe	-3.31	51.04
+Wilstead	-0.45	52.08
+Reepham	-0.43	53.23
+Sedbergh	-2.53	54.32
+Winterbourne	-1.35	51.45
+Wells-next-the-Sea	0.85	52.95
+Bere Alston	-4.19	50.48
+Newington	0.67	51.35
+Appledore	-4.20	51.05
+Aston-on-Trent	-1.39	52.86
+Hermitage	-1.27	51.46
+Wickham Market	1.36	52.15
+Farnborough	-1.37	52.14
+Haxey	-0.84	53.49
+Ilchester	-2.68	51.01
+Thurlby	-0.38	52.74
+Hingham	0.98	52.58
+Coates	-2.03	51.71
+Harbury	-1.46	52.24
+Westoning	-0.50	51.98
+Ipplepen	-3.64	50.49
+East Harling	0.93	52.44
+Tow Law	-1.81	54.74
+Fleet	0.06	52.79
+Sandford	-2.83	51.33
+Fowey	-4.64	50.34
+Leconfield	-0.46	53.88
+Edenfield	-2.30	53.67
+High Etherley	-1.74	54.65
+Mevagissey	-4.79	50.27
+Kings Sutton	-1.28	52.02
+Weston Turville	-0.76	51.79
+Woolavington	-2.94	51.16
+Steeple Claydon	-0.98	51.94
+Abbotts Ann	-1.53	51.19
+Ash	-2.65	52.95
+Fernhurst	-0.72	51.05
+Cringleford	1.24	52.60
+Isles of Scilly	-6.30	49.93
+Duxford	0.16	52.09
+Market Bosworth	-1.40	52.62
+Kintbury	-1.45	51.40
+Broughton	-0.77	52.37
+Saint Osyth	1.08	51.80
+Stanford in the Vale	-1.51	51.64
+Keelby	-0.25	53.58
+Chiseldon	-1.73	51.52
+Manea	0.18	52.48
+Grimston	0.55	52.77
+Whittington	-1.76	52.67
+Cromford	-1.56	53.11
+Rickinghall	0.99	52.34
+Longtown	-2.98	51.95
+Hightown	-3.06	53.52
+Chilcompton	-2.51	51.26
+Little Eaton	-1.46	52.97
+Wickham	-1.19	50.90
+Axbridge	-2.82	51.28
+Camblesforth	-1.02	53.73
+Halton	-2.76	54.08
+Bozeat	-0.67	52.22
+Longtown	-2.97	55.01
+Robertsbridge	0.47	50.99
+Billinghay	-0.28	53.08
+Stow on the Wold	-1.72	51.93
+Bishops Lydeard	-3.19	51.06
+Berkeley	-2.46	51.69
+Mobberley	-2.32	53.32
+Catterall	-2.76	53.88
+Eton Wick	-0.63	51.50
+Clare	0.58	52.08
+Burgh le Marsh	0.24	53.16
+Uffculme	-3.33	50.91
+Hatton	-1.63	52.30
+Rode Heath	-2.29	53.11
+Stone	-0.87	51.80
+Hathersage	-1.65	53.33
+Long Bennington	-0.76	52.99
+Rayne	0.58	51.87
+Langho	-2.45	53.80
+Kineton	-1.51	52.16
+Alresford	1.00	51.85
+Goostrey	-2.34	53.23
+Stoke-sub-Hamdon	-2.75	50.95
+Great Barford	-0.35	52.16
+Southowram	-1.83	53.71
+Southchurch Village	0.73	51.54
+Walsden	-2.10	53.69
+Harwell	-1.29	51.60
+Pant	-3.08	52.79
+South Milford	-1.25	53.78
+Much Hadham	0.07	51.85
+Wick	-2.42	51.45
+Black Notley	0.57	51.85
+Wheldrake	-0.96	53.90
+Wooler	-2.01	55.55
+Holmfirth	-1.79	53.57
+Barlaston	-2.17	52.94
+Hapton	-2.32	53.78
+Merriott	-2.80	50.91
+Radley	-1.24	51.69
+Hibaldstow	-0.52	53.51
+Sleights	-0.66	54.46
+Puriton	-2.97	51.17
+Langtoft	-0.34	52.70
+Wheaton Aston	-2.22	52.71
+Seahouses	-1.65	55.58
+Wickham	-1.43	51.44
+St Just	-5.68	50.12
+Banwell	-2.87	51.33
+Mullion	-5.24	50.03
+Rudgwick	-0.45	51.09
+Barrowby	-0.69	52.92
+Tattenhall	-2.77	53.12
+Lyminge	1.09	51.13
+Stanwick	-0.56	52.33
+Fontwell	-0.65	50.86
+Campsall	-1.18	53.62
+Hayfield	-1.95	53.38
+Bredon	-2.12	52.03
+Pool	-1.62	53.90
+Washington	-0.41	50.90
+Low Etherley	-1.74	54.65
+Wroxall	-1.67	52.34
+Ketton	-0.55	52.63
+Barnburgh	-1.27	53.52
+Burstwick	-0.14	53.73
+Wrotham	0.31	51.31
+Atworth	-2.19	51.39
+South Nutfield	-0.13	51.02
+Hook Norton	-1.48	52.00
+Wrington	-2.76	51.36
+Cadnam	-1.58	50.92
+Hanslope	-0.83	52.11
+Wye	0.94	51.18
+Flamborough	-0.12	54.12
+Lugwardine	-2.66	52.07
+Salcombe	-3.77	50.24
+Silverstone	-1.03	52.09
+Probus	-4.95	50.29
+Bramford	1.10	52.08
+Delph	-2.02	53.57
+Ditchingham	1.44	52.47
+Lydbrook	-2.58	51.84
+Bishop's Castle	-3.00	52.49
+Crick	-1.14	52.35
+Donisthorpe	-1.54	52.72
+Findon	-0.41	50.87
+Bradninch	-3.42	50.82
+Hardwick Village	-1.04	53.27
+Hartwell	-0.85	52.15
+Lynemouth	-1.54	55.21
+Pontesbury	-2.89	52.65
+Oxenhope	-1.95	53.81
+Ashwell	-0.15	52.04
+Hathern	-1.26	52.80
+Wilberfoss	-0.89	53.95
+Misterton	-0.85	53.44
+Upton upon Severn	-2.22	52.06
+Shipdham	0.89	52.63
+Northleach	-1.84	51.83
+Cropwell Bishop	-0.98	52.91
+Chilworth	-0.53	51.22
+Haverigg	-3.29	54.20
+Kedington	0.49	52.09
+Ruardean	-2.55	51.86
+Brompton	-1.42	54.36
+Grimston	-0.99	52.79
+Halling	0.45	51.35
+Ingrave	0.34	51.60
+Newton Longville	-0.77	51.98
+Evercreech	-2.51	51.15
+Curry Rivel	-2.87	51.02
+Great Haywood	-2.00	52.81
+Great Yeldham	0.57	52.01
+Kirkby Lonsdale	-2.60	54.20
+North Sunderland	-1.66	55.58
+Bilsdale	-1.12	54.37
+Charing	0.79	51.21
+Hale	-2.80	53.33
+Stewkley	-0.76	51.93
+Weeting	0.61	52.46
+Marldon	-3.60	50.46
+Billingborough	-0.34	52.89
+Elstree	-0.30	51.64
+Mundford	0.65	52.51
+Shilbottle	-1.69	55.37
+Warton	-2.89	53.75
+Buxted	0.13	50.99
+Greenfield	-0.47	52.00
+Stretham	0.22	52.35
+Mickle Trafford	-2.83	53.22
+Wembury	-4.08	50.32
+East Bridgford	-0.97	52.98
+Ryton on Dunsmore	-1.43	52.37
+Almondsbury	-2.57	51.55
+Broad Blunsdon	-1.78	51.61
+Brading	-1.15	50.68
+Dearham	-3.44	54.71
+Necton	0.78	52.65
+Shurdington	-2.12	51.86
+Waddesdon	-0.92	51.85
+Creech Saint Michael	-3.04	51.02
+Sharnbrook	-0.54	52.23
+Grassington	-2.00	54.07
+Silsoe	-0.42	52.01
+Sudbrooke	-0.45	53.27
+Northiam	0.60	50.99
+Meldreth	0.01	52.09
+Walberton	-0.62	50.84
+Burbage	-1.67	51.35
+Ingleton	-2.47	54.15
+Croft	-1.25	52.56
+Wormley	-0.65	51.14
+Walkington	-0.49	53.82
+Wragby	-0.30	53.28
+Catcliffe	-1.36	53.39
+Gosberton	-0.16	52.87
+Silkstone	-1.56	53.55
+Lympstone	-3.43	50.65
+Painswick	-2.20	51.79
+Stoke Prior	-2.08	52.30
+Lower Kingswood	-0.21	51.27
+Thornton Dale	-0.72	54.24
+Holt	-2.20	51.36
+Gargrave	-2.10	53.98
+Seascale	-3.48	54.40
+Southwick	-2.23	51.30
+Meriden	-1.64	52.44
+Woolpit	0.89	52.22
+Wroxall	-1.22	50.62
+East Chevington	-1.58	55.28
+Hambleton	-1.17	53.77
+Pattingham	-2.27	52.59
+Woodsetts	-1.17	53.35
+Meppershall	-0.34	52.02
+Thorney	-0.11	52.62
+Wainfleet All Saints	0.24	53.11
+Botesdale	1.00	52.34
+Locking	-2.91	51.33
+Barnetby le Wold	-0.41	53.57
+Glinton	-0.30	52.64
+Marcham	-1.34	51.67
+Terrington Saint John	0.27	52.71
+Frizington	-3.49	54.54
+Starcross	-3.45	50.63
+Clenchwarton	0.36	52.76
+North Somercotes	0.14	53.45
+Tickton	-0.38	53.86
+West Walton	0.17	52.70
+Harston	0.08	52.14
+Monk Fryston	-1.24	53.76
+Shrewton	-1.90	51.19
+West Haddon	-1.08	52.34
+Hatfield Heath	0.21	51.81
+Wickwar	-2.40	51.59
+Diggle	-2.00	53.57
+Newton Poppleford	-3.30	50.70
+Flimby	-3.52	54.69
+Ticehurst	0.41	51.05
+Lympne	1.03	51.08
+Mistley	1.08	51.94
+Hampton in Arden	-1.70	52.43
+Harrold	-0.61	52.20
+Cornholme	-2.14	53.73
+Exning	0.37	52.27
+Allhallows	0.64	51.47
+Westonzoyland	-2.93	51.11
+Harthill	-1.27	53.32
+Stoke Golding	-1.41	52.57
+Long Itchington	-1.39	52.28
+Dunswell	-0.37	53.80
+Harvington	-1.92	52.14
+High Bentham	-2.51	54.12
+Embsay	-1.99	53.98
+Ingleton	-1.74	54.58
+Yealmpton	-4.00	50.35
+Todwick	-1.26	53.35
+Findern	-1.54	52.87
+St Mary's	-6.30	49.92
+Stainburn	-1.62	53.93
+Whaplode	-0.04	52.80
+Pensilva	-4.41	50.50
+Ambrosden	-1.12	51.87
+High Halstow	0.56	51.45
+Tanfield	-1.71	54.89
+Audlem	-2.51	52.99
+Great Eccleston	-2.87	53.85
+Layer de la Haye	0.86	51.85
+Bardney	-0.32	53.21
+Ewhurst	-0.44	51.15
+Aldbourne	-1.62	51.48
+Bramham	-1.35	53.88
+Grain	0.71	51.46
+Delabole	-4.73	50.62
+Drybrook	-2.52	51.86
+Tideswell	-1.77	53.28
+Elmstead Market	0.99	51.88
+Saint Bees	-3.59	54.49
+Yoxall	-1.79	52.77
+Cookley	1.45	52.32
+Nether Heyford	-1.03	52.22
+Cheddington	-0.66	51.85
+Scawby	-0.54	53.54
+North Tawton	-3.90	50.80
+Shepherdswell	1.23	51.19
+Rackheath	1.38	52.66
+Rowhedge	0.95	51.86
+Ravenstone	-1.41	52.72
+Doveridge	-1.82	52.91
+Potterne	-2.01	51.33
+Friston	0.20	50.76
+Horsmonden	0.43	51.14
+Wood Street Village	-0.64	51.25
+Chinley	-1.94	53.34
+Abridge	0.12	51.65
+East Dean	-1.61	51.04
+Ducklington	-1.48	51.77
+Evenwood	-1.76	54.62
+Earith	0.03	52.35
+Skinningrove	-0.90	54.57
+Wetheral	-2.83	54.88
+Woodbury	-3.40	50.68
+Hockley Heath	-1.78	52.35
+Great Marton	-3.02	53.81
+Stanhope	-2.02	54.75
+Great Barton	0.77	52.27
+Horndon on the Hill	0.40	51.52
+Baschurch	-2.85	52.79
+Ironbridge	-2.48	52.63
+Deddington	-1.32	51.98
+Balsham	0.32	52.13
+Blisworth	-0.94	52.17
+Leasingham	-0.43	53.03
+Ulceby	-0.33	53.62
+Roydon	0.04	51.77
+Blewbury	-1.23	51.57
+Newport	-0.70	53.76
+Middle Winterslow	-1.65	51.09
+Stock	0.44	51.66
+Alveley	-2.35	52.46
+Bridge	1.13	51.25
+Scotby	-2.87	54.89
+Ramsbury	-1.60	51.44
+Aslockton	-0.90	52.95
+Compton	-1.26	51.52
+Alconbury	-0.26	52.37
+South Littleton	-1.89	52.11
+Gotham	-1.21	52.87
+Normandy	-0.67	51.26
+Templecombe	-2.42	51.00
+Haydon Bridge	-2.25	54.97
+Kingsley	-2.67	53.27
+Brimscombe	-2.19	51.72
+Mickleton	-1.77	52.09
+Inkberrow	-1.98	52.21
+North Leigh	-1.44	51.81
+Skelton	-1.13	54.00
+Great Bentley	1.06	51.85
+Westfield	-1.87	51.88
+Rawcliffe	-0.96	53.70
+Walkern	-0.13	51.92
+Five Oak Green	0.36	51.18
+Griston	0.86	52.56
+Wattisham	0.94	52.13
+Blean	1.04	51.31
+Whittlesford	0.15	52.11
+South Witham	-0.63	52.76
+Minsterley	-2.93	52.64
+Cockfield	-1.81	54.61
+Henstridge	-2.40	50.98
+Littlebourne	1.17	51.27
+Oakington	0.07	52.26
+Stonesfield	-1.43	51.85
+Tetney	-0.02	53.49
+Hartlebury	-2.23	52.33
+Houghton on the Hill	-1.00	52.63
+Burniston	-0.45	54.32
+Kirkby Stephen	-2.35	54.47
+Eythorne	1.27	51.20
+Hemyock	-3.23	50.91
+Hatherleigh	-4.07	50.82
+Fairlight	0.66	50.88
+Danby	-0.91	54.47
+Helmsley	-1.06	54.25
+Braunston	-1.20	52.29
+Mount Hawke	-5.21	50.28
+Shotley Gate	1.27	51.96
+Haslingfield	0.06	52.15
+Thorp Arch	-1.32	53.92
+Aberford	-1.34	53.83
+Geddington	-0.69	52.44
+Kelloe	-1.47	54.72
+Woldingham	-0.03	51.29
+Patrington	-0.01	53.68
+Low Ackworth	-1.32	53.65
+Portscatho	-4.97	50.17
+Rotherfield Peppard	-0.98	51.53
+Emley	-1.63	53.61
+Great Chesterford	0.20	52.06
+Silverton	-3.48	50.82
+Croft	-2.55	53.43
+Three Legged Cross	-1.88	50.85
+Ferrybridge	-1.28	53.71
+Sturminster Marshall	-2.08	50.80
+Steventon	-1.32	51.62
+Dinnington	-1.68	55.05
+Marnhull	-2.31	50.97
+Whittington	-3.00	52.87
+Bourton	-2.33	51.07
+Manby	0.10	53.36
+Ditchling	-0.12	50.92
+Acton	-3.02	52.45
+Bagworth	-1.34	52.67
+Wrawby	-0.46	53.57
+Guilden Sutton	-2.83	53.21
+Pilning	-2.64	51.56
+Sibsey	0.02	53.04
+Stithians	-5.18	50.19
+Ringstead	-0.55	52.37
+Woodford	-0.58	52.38
+Godshill	-1.25	50.63
+Ryhall	-0.47	52.69
+Billington	-2.42	53.82
+Kensworth	-0.50	51.85
+Potterspury	-0.90	52.08
+Polzeath	-4.92	50.57
+Sherston	-2.21	51.57
+Shillington	-0.36	51.99
+Distington	-3.54	54.60
+Baston	-0.35	52.71
+Mylor Bridge	-5.08	50.19
+Harrietsham	0.67	51.24
+Marshfield	-2.32	51.46
+Cogenhoe	-0.78	52.24
+Kimpton	-0.30	51.85
+Speldhurst	0.22	51.15
+Auckley	-1.02	53.50
+Bures Saint Mary	0.77	51.97
+Denham	-0.50	51.57
+Frampton on Severn	-2.36	51.77
+Pateley Bridge	-1.76	54.09
+Steeple Bumpstead	0.45	52.04
+Hellifield	-2.22	54.00
+Bassingham	-0.64	53.13
+Balcombe	-0.13	51.06
+Lingdale	-0.96	54.54
+Sabden	-2.34	53.83
+Rufford	-2.82	53.63
+Dobwalls	-4.52	50.46
+Four Lanes	-5.24	50.20
+Lavenham	0.80	52.11
+Fairlands	-0.62	51.26
+Wylam	-1.82	54.98
+Cawood	-1.13	53.83
+Wedmore	-2.81	51.23
+Hackleton	-0.82	52.19
+Thorner	-1.43	53.86
+Byram	-1.26	53.72
+Lower Broadheath	-2.28	52.21
+Upper Basildon	-1.14	51.48
+Ashton Keynes	-1.93	51.65
+Backworth	-1.53	55.04
+Goosnargh	-2.67	53.82
+Chicksands	-0.36	52.05
+Thorpe le Soken	1.17	51.86
+Castor	-0.35	52.57
+Cherry Burton	-0.50	53.87
+Houghton	-0.12	52.33
+Stoke Ferry	0.51	52.57
+Wingrave	-0.74	51.86
+Honeybourne	-1.83	52.10
+Capel le Ferne	1.21	51.10
+Burley	-1.70	50.83
+Staveley	-2.82	54.38
+Heighington	-1.62	54.60
+Longhoughton	-1.62	55.43
+Sundridge	0.12	51.28
+Claypole	-0.73	53.03
+Churchill	-2.78	51.34
+Grundisburgh	1.25	52.11
+Caythorpe	-0.60	53.02
+Nether Stowey	-3.16	51.15
+Wrea Green	-2.92	53.78
+Cranwell	-0.46	53.04
+Modbury	-3.89	50.35
+Langham	-0.75	52.69
+Flockton	-1.64	53.63
+Sutterton	-0.09	52.90
+Charminster	-2.45	50.73
+Princetown	-3.99	50.54
+Wychbold	-2.12	52.29
+Yalding	0.43	51.22
+Ranskill	-1.01	53.38
+Winchelsea Beach	0.72	50.92
+Dunkeswell	-3.22	50.86
+Romsley	-2.06	52.42
+Bodle Street	0.34	50.91
+Brigstock	-0.61	52.46
+Church Fenton	-1.22	53.83
+Corfe Castle	-2.06	50.64
+Charmouth	-2.90	50.74
+Little Hallingbury	0.18	51.83
+Shadwell	-1.47	53.85
+Abbots Bromley	-1.88	52.82
+Hurst	-0.85	51.46
+Sproatley	-0.19	53.79
+North Cave	-0.65	53.78
+Stockton	-1.36	52.27
+Heath and Reach	-0.66	51.95
+Warkworth	-1.62	55.35
+Harpole	-0.99	52.24
+Upchurch	0.65	51.38
+Moretonhampstead	-3.76	50.66
+Ripley	-0.49	51.30
+Garsington	-1.16	51.72
+Babworth	-0.98	53.32
+Silverdale	-2.82	54.17
+Appleton Thorn	-2.54	53.35
+Bacton	1.02	52.27
+Malpas	-2.77	53.02
+Netheravon	-1.79	51.24
+Cottingham	-0.76	52.50
+Great Gransden	-0.15	52.19
+Heddon on the Wall	-1.79	55.00
+Northborough	-0.30	52.66
+Burwash	0.39	51.00
+North Duffield	-0.96	53.83
+Buxton	1.30	52.75
+Houghton Conquest	-0.48	52.06
+Staindrop	-1.81	54.58
+Ninfield	0.43	50.89
+Flookburgh	-2.97	54.17
+Winkleigh	-3.94	50.86
+Bere Regis	-2.22	50.75
+Trimdon Grange	-1.43	54.71
+Biddenden	0.64	51.11
+Lavendon	-0.66	52.17
+Wingham	1.21	51.27
+Butterwick	0.07	52.98
+Sampford Peverell	-3.38	50.92
+Cowfold	-0.27	50.99
+Wymeswold	-1.11	52.81
+Ancaster	-0.54	52.98
+Marazion	-5.48	50.13
+Brandesburton	-0.30	53.91
+Shadoxhurst	0.82	51.11
+Cameley	-2.56	51.32
+Riseley	-0.48	52.25
+Dalston	-2.98	54.84
+Haughley	0.97	52.22
+Clarborough	-0.90	53.35
+Byfield	-1.25	52.18
+West Horsley	-0.46	51.26
+Pirton	-0.33	51.97
+Belbroughton	-2.12	52.39
+Brent Knoll	-2.96	51.25
+Aldbrough	-0.11	53.83
+Maiden Newton	-2.57	50.78
+Newton Ferrers	-4.04	50.31
+Abbotskerswell	-3.61	50.51
+Orsett	0.37	51.51
+Camber	0.80	50.93
+Shap	-2.68	54.53
+Belford	-1.83	55.60
+Great Waldingfield	0.77	52.06
+Copplestone	-3.75	50.81
+Wouldham	0.46	51.35
+Brixton	-4.03	50.35
+Kingswood	-2.37	51.63
+Ardingly	-0.08	51.05
+Bratton	-2.12	51.27
+Haswell	-1.42	54.78
+Hunwick	-1.71	54.69
+Colsterworth	-0.62	52.81
+Low Bradley	-2.00	53.93
+Old Leake	0.10	53.03
+Horton Kirby	0.24	51.39
+Capel	-0.32	51.15
+Crondall	-0.86	51.23
+East Hanney	-1.40	51.63
+Kislingbury	-0.98	52.23
+Minster Lovell	-1.55	51.79
+Great Bardfield	0.44	51.95
+Chacewater	-5.16	50.26
+East Keswick	-1.45	53.89
+Rowde	-2.03	51.36
+Cowbit	-0.13	52.75
+Hallow	-2.25	52.22
+Burton on the Wolds	-1.13	52.79
+Sutton Bonington	-1.25	52.82
+Eckington	-2.12	52.07
+Brooke	1.37	52.54
+East Rainton	-1.48	54.83
+Porlock	-3.60	51.21
+St. Helens	-1.11	50.70
+Datchworth	-0.16	51.85
+Stillington	-1.42	54.61
+Perranwell	-5.12	50.21
+Reedham	1.57	52.56
+Fowlmere	0.07	52.09
+Polperro	-4.52	50.33
+Masham	-1.66	54.22
+Rock	-4.90	50.55
+Sherburn Hill	-1.48	54.77
+Tansley	-1.52	53.13
+Kilsby	-1.18	52.33
+Bunbury	-2.65	53.12
+Burham	0.48	51.33
+Hockwold cum Wilton	0.55	52.46
+Flore	-1.06	52.24
+Scarcroft	-1.45	53.87
+Bishop Sutton	-2.59	51.33
+Warnham	-0.35	51.09
+Stewartby	-0.51	52.07
+Sherborne St John	-1.11	51.30
+Lidlington	-0.56	52.04
+Burford	-1.64	51.81
+Methley	-1.40	53.73
+Darrington	-1.27	53.68
+Latchingdon and Snoreham	0.73	51.67
+Hoole	-2.88	53.20
+Horsted Keynes	-0.03	51.04
+Lifton	-4.28	50.64
+Lower Halstow	0.67	51.37
+Burringham	-0.74	53.57
+Baslow	-1.62	53.25
+Corse	-2.31	51.96
+Great Bedwyn	-1.60	51.38
+Middle Rasen	-0.36	53.39
+Whimple	-3.36	50.77
+Ashill	0.79	52.60
+Cawston	1.17	52.77
+Owston Ferry	-0.78	53.49
+Brenchley	0.40	51.15
+High Ongar	0.26	51.71
+Sutton on Trent	-0.81	53.18
+Shillingstone	-2.24	50.90
+Spofforth	-1.45	53.95
+Boosbeck	-0.98	54.54
+Birdham	-0.83	50.80
+Winford	-2.66	51.38
+Blyton	-0.72	53.44
+Niton	-1.28	50.59
+Westwood	-2.28	51.33
+Bradfield	-1.13	51.45
+Southery	0.39	52.53
+West Coker	-2.69	50.92
+East Markham	-0.89	53.25
+Banham	1.04	52.45
+Foulridge	-2.17	53.88
+High Halden	0.71	51.10
+Puddletown	-2.35	50.75
+Witheridge	-3.70	50.92
+Brighstone	-1.39	50.64
+Lynton	-3.84	51.23
+Bishop Middleham	-1.49	54.68
+Spratton	-0.95	52.32
+Chew Magna	-2.61	51.37
+Standlake	-1.42	51.73
+Eastrington	-0.79	53.76
+Lamberhurst	0.39	51.10
+Slinfold	-0.41	51.07
+High Legh	-2.45	53.35
+Longwick	-0.86	51.74
+Goudhurst	0.46	51.11
+Brill	-1.05	51.82
+Gosfield	0.59	51.94
+Wadworth	-1.14	53.47
+Eastchurch	0.86	51.41
+Gainford	-1.74	54.55
+Huntspill	-2.99	51.21
+Skidby	-0.46	53.79
+Herstmonceux	0.32	50.89
+Whiteparish	-1.65	51.01
+Stickney	0.01	53.09
+Felton	-1.71	55.30
+Chudleigh Knighton	-3.63	50.59
+Mayfield	-1.77	53.00
+Long Whatton	-1.29	52.81
+North Elmham	0.95	52.75
+Blindley Heath	-0.05	51.19
+Plumpton Green	-0.06	50.93
+Groombridge	0.18	51.12
+Sywell	-0.80	52.30
+Curdworth	-1.74	52.53
+Landrake	-4.29	50.42
+North Newbald	-0.62	53.82
+Barham	1.16	51.21
+Child Okeford	-2.24	50.91
+Rillington	-0.69	54.16
+Dove Holes	-1.89	53.30
+Milverton	-3.25	51.02
+Pimperne	-2.14	50.88
+Eastington	-2.33	51.75
+Stoke Gabriel	-3.62	50.40
+Acomb	-2.11	54.99
+Eight Ash Green	0.82	51.90
+Alston	-2.44	54.81
+Huntley	-2.40	51.87
+Yetminster	-2.58	50.90
+Blockley	-1.76	52.01
+Kimbolton	-0.39	52.30
+Chatburn	-2.35	53.89
+Brinklow	-1.36	52.41
+Weobley	-2.88	52.16
+Flimwell	0.45	51.06
+Hellaby	-1.24	53.42
+Cold Norton	0.67	51.67
+Beckingham	-0.83	53.40
+Churt	-0.78	51.14
+Great Amwell	-0.02	51.79
+Horning	1.46	52.70
+Dickleburgh	1.18	52.40
+Bow	-3.82	50.80
+Holmwood	-0.32	51.18
+Narborough	0.58	52.68
+Tingewick	-1.05	51.99
+Limpley Stoke	-2.31	51.34
+Longhope	-2.45	51.87
+Wilmcote	-1.77	52.22
+Wivelsfield Green	-0.07	50.96
+Great Hanwood	-2.82	52.68
+Holbrook	1.16	51.98
+Stradbroke	1.27	52.32
+South Wingfield	-1.44	53.10
+Shipham	-2.80	51.31
+South Harting	-0.88	50.97
+Fishtoft	0.03	52.96
+Adlington	-2.14	53.32
+Edgmond	-2.41	52.77
+Elswick	-2.88	53.84
+Beeford	-0.29	53.97
+Morchard Bishop	-3.75	50.85
+Thurlton	1.56	52.53
+Swarthmoor	-3.12	54.18
+Woodchurch	0.77	51.08
+Stallingborough	-0.18	53.59
+Canewdon	0.74	51.62
+Full Sutton	-0.87	53.99
+Gedney Hill	-0.02	52.68
+Bellingham	-2.25	55.14
+Overton	-2.86	54.02
+Glazebury	-2.50	53.47
+Hugh Town	-6.31	49.91
+North Thoresby	-0.06	53.47
+Sissinghurst	0.56	51.11
+Cottesmore	-0.66	52.71
+Long Clawson	-0.93	52.84
+Castle Hedingham	0.60	51.99
+Milborne St Andrew	-2.28	50.78
+Chelford	-2.28	53.27
+Draycott	-2.75	51.26
+Uny Lelant	-5.44	50.18
+Bildeston	0.91	52.11
+Hazlerigg	-1.64	55.04
+Dulverton	-3.55	51.04
+Hilton	-0.11	52.28
+Moulton Chapel	-0.08	52.75
+Great Horwood	-0.88	51.97
+Hyde Heath	-0.65	51.69
+Sutton Benger	-2.08	51.51
+Stanbridge	-0.60	51.91
+Welford	-1.06	52.42
+Bempton	-0.18	54.13
+Ruyton-XI-Towns	-2.90	52.80
+Eattington	-1.60	52.13
+Orwell	-0.01	52.14
+Finchampstead	-0.86	51.36
+Betley	-2.37	53.03
+Horton	-0.54	51.47
+Bulphan	0.36	51.55
+Althorne	0.76	51.66
+Avening	-2.17	51.68
+Overstrand	1.34	52.92
+Tolleshunt Knights	0.78	51.80
+Lydiard Millicent	-1.86	51.57
+Sharpness	-2.48	51.72
+Scole	1.16	52.37
+Tintagel	-4.75	50.66
+Waddington	-2.41	53.89
+Handcross	-0.20	51.05
+Husbands Bosworth	-1.06	52.45
+Lower Brailes	-1.54	52.05
+Charlton Marshall	-2.14	50.84
+Rode	-2.28	51.28
+Foulsham	1.01	52.78
+South Chailey	-0.02	50.94
+Chagford	-3.84	50.68
+Sheriff Hutton	-1.01	54.09
+Youlgreave	-1.69	53.17
+Burneside	-2.76	54.35
+Chulmleigh	-3.87	50.91
+Corby Glen	-0.52	52.81
+Leek Wootton	-1.58	52.32
+Easton on the Hill	-0.51	52.63
+Little Weighton	-0.51	53.79
+Olveston	-2.58	51.58
+Dedham	0.99	51.96
+Motcombe	-2.22	51.03
+Wilburton	0.18	52.35
+Scorton	-1.61	54.40
+Linton upon Ouse	-1.25	54.05
+Ewyas Harold	-2.89	51.95
+Great Paxton	-0.23	52.26
+Lesbury	-1.63	55.40
+Oakley	-1.07	51.80
+Kenton	-3.47	50.64
+Barkisland	-1.92	53.68
+Boxted	0.91	51.95
+Blagdon	-2.72	51.33
+Darlaston	-2.03	52.57
+Dovercourt	1.28	51.94
+Goring-by-Sea	-0.42	50.81
+Heathfield	0.26	50.97
+Hope Valley	-1.74	53.35
+Rowley Regis	-2.04	52.48
+Shaw	-2.08	53.57
+Totternhoe	-0.57	51.89
+Helpston	-0.35	52.63
+Kilham	-0.38	54.06
+Bubwith	-0.92	53.82
+Sherington	-0.70	52.11
+Blunham	-0.32	52.15
+Burton Pidsea	-0.11	53.76
+Haynes	-0.40	52.07
+Greatham	-1.24	54.64
+Prees	-2.66	52.90
+Elvington	-0.93	53.92
+Woburn	-0.62	51.99
+Yarmouth	-1.50	50.71
+Bleadon	-2.95	51.31
+Cawthorne	-1.57	53.57
+Longhorsley	-1.77	55.25
+Empingham	-0.60	52.67
+Minety	-1.95	51.62
+Weston	-2.40	53.07
+Roos	-0.04	53.75
+Cuddington	-2.62	53.24
+Pollington	-1.07	53.67
+Hockliffe	-0.59	51.93
+Edith Weston	-0.63	52.64
+Melbourne	-0.86	53.89
+Airmyn	-0.90	53.72
+Wetwang	-0.58	54.02
+Wigmore	-2.86	52.31
+Barnack	-0.41	52.63
+Willington	-0.37	52.13
+Edington	-2.11	51.28
+Carlton	-1.39	54.59
+Cople	-0.39	52.12
+Bucknell	-2.95	52.36
+Slaley	-2.04	54.91
+St. Day	-5.19	50.24
+Ford	-2.87	52.72
+Dinton	-1.98	51.08
+Skipsea	-0.22	53.98
+Easington	0.12	53.65
+Badsworth	-1.30	53.63
+North Luffenham	-0.62	52.62
+Tytherington	-2.48	51.59
+Westbury	-2.95	52.68
+Otterburn	-2.18	55.23
+East Harptree	-2.62	51.30
+Chapmanslade	-2.25	51.23
+Greetham	-0.63	52.72
+Luckington	-2.24	51.55
+Mollington	-2.92	53.23
+Worton	-2.04	51.32
+Exton	-0.63	52.69
+Shalfleet	-1.42	50.70
+Ottringham	-0.08	53.70
+Sutton upon Derwent	-0.92	53.91
+Tempsford	-0.30	52.17
+Market Overton	-0.69	52.74
+Stoke Goldington	-0.78	52.13
+Orleton	-2.75	52.30
+Pulloxhill	-0.45	51.99
+Bow Brickhill	-0.68	52.00
+Hindon	-2.13	51.09
+Streatley	-0.44	51.95
+Shalbourne	-1.55	51.36
+Stevington	-0.56	52.17
+Worlaby	-0.47	53.61
+Chalton	-0.50	51.93
+Clive	-2.72	52.81
+Wellow	-2.37	51.32
+Everton	-0.25	52.15
+Ince Blundell	-3.03	53.52
+Collingbourne Kingston	-1.66	51.30
+Compton Martin	-2.66	51.31
+Hawthorn	-1.35	54.80
+Biddestone	-2.20	51.46
+Corston	-2.44	51.38
+Bitton	-2.46	51.42
+Elwick	-1.30	54.68
+Notton	-1.47	53.61
+Mildenhall	-1.70	51.43
+Wootton	-0.35	53.63
+Kingsland	-2.82	52.25
+Wansford	-0.42	52.58
+Brockley	-2.77	51.40
+South Luffenham	-0.61	52.61
+Essendine	-0.45	52.70
+Podington	-0.62	52.25
+Eastoft	-0.78	53.64
+Stannington	-1.67	55.11
+Bishopstone	-1.65	51.55
+Murton	-1.01	53.97
+Eversholt	-0.56	51.99
+Mickleton	-2.05	54.61
+Embleton	-1.64	55.50
+Ridgmont	-0.58	52.02
+Beadnell	-1.63	55.56
+Dorstone	-3.00	52.07
+Redbourne	-0.54	53.49
+Moss	-1.10	53.62
+Ellerton	-0.93	53.85
+Kingston Seymour	-2.86	51.40
+Newchurch	-1.21	50.67
+Lockington	-0.49	53.91
+Lowick	-1.98	55.65
+Barmby on the Marsh	-0.96	53.75
+Woolley	-1.51	53.61
+Chilton Foliat	-1.54	51.43
+Stagsden	-0.57	52.13
+Manton	-0.70	52.63
+Horton	-2.35	51.56
+Wentworth	-1.42	53.48
+White Waltham	-0.77	51.49
+Roxton	-0.32	52.18
+Chorlton	-2.41	53.05
+Hollym	0.04	53.70
+Wold Newton	-0.40	54.14
+West Ilsley	-1.32	51.54
+Bicton	-2.82	52.73
+Mouldsworth	-2.73	53.23
+Morcott	-0.64	52.60
+Lacock	-2.12	51.42
+Emberton	-0.71	52.14
+Lund	-0.52	53.92
+Ellerker	-0.60	53.75
+Appleby	-0.57	53.62
+Upton Scudamore	-2.19	51.23
+Woodborough	-1.84	51.34
+Cardington	-0.41	52.12
+Bulkington	-2.08	51.32
+Whittingham	-1.89	55.40
+Bamburgh	-1.72	55.61
+Etton	-0.51	53.88
+Aldford	-2.87	53.13
+Dundry	-2.64	51.40
+Seend	-2.08	51.35
+Seaton	-0.67	52.57
+Ulrome	-0.23	53.99
+Burrington	-2.75	51.33
+Hotham	-0.64	53.80
+Priston	-2.44	51.34
+Hayton	-0.75	53.90
+Husborne Crawley	-0.61	52.02
+Germoe	-5.38	50.12
+Holtby	-0.97	53.98
+Ledsham	-1.31	53.76
+Marr	-1.22	53.54
+Millbrook	-0.52	52.04
+Farnborough	-1.37	51.53
+Saint Andrews Quay	-0.38	53.73
+Abbey Dore	-2.90	51.97
+Acklington	-1.63	55.30
+Ailsworth	-0.35	52.58
+Allington	-1.70	51.15
+Alnmouth	-1.60	55.40
+Ancroft	-2.00	55.70
+Ansty	-2.06	51.04
+Appleton	-2.57	53.35
+Ashley	-2.33	53.35
+Ashwell	-0.72	52.71
+Askham Richard	-1.18	53.92
+Aspley Guise	-0.63	52.01
+Astley	-2.70	52.77
+Astwick	-0.23	52.03
+Astwood	-0.60	52.10
+Atwick	-0.19	53.94
+Avebury	-1.87	51.42
+Bacton	-2.92	51.98
+Bainton	-0.53	53.95
+Bardon Mill	-2.34	54.98
+Barkham	-0.88	51.40
+Barmston	-0.23	54.01
+Barningham	-1.87	54.49
+Barston	-1.70	52.40
+Bathford	-2.30	51.40
+Battlesden	-0.60	51.95
+Beeston	-2.68	53.12
+Berkswell	-1.64	52.41
+Berrington	-2.70	52.65
+Bexleyheath	0.14	51.46
+Bickenhill	-1.73	52.44
+Bickley	-2.70	53.03
+Biddenham	-0.51	52.14
+Binfield	-0.79	51.43
+Birtley	-2.18	55.08
+Bisham	-0.78	51.56
+Bishopstone	-1.90	51.03
+Bishopstrow	-2.16	51.19
+Bishopton	-1.43	54.58
+Bodenham	-2.68	52.15
+Bottesford	-0.65	53.55
+Bower Chalke	-1.97	51.00
+Bowes	-2.02	54.52
+Box	-2.25	51.41
+Boynton	-0.26	54.10
+Boyton	-4.38	50.70
+Boyton	-2.07	51.16
+Bradfield	-1.60	53.42
+Bradley	-0.13	53.55
+Bradwell	-0.79	52.05
+Bramley	-1.27	53.42
+Brantingham	-0.58	53.75
+Bray	-0.69	51.50
+Bremhill	-2.03	51.46
+Bridge Sollers	-2.86	52.08
+Brignall	-1.89	54.51
+Brockhampton	-2.58	51.98
+Bromfield	-2.77	52.38
+Bromley	0.02	51.41
+Brooke	-0.75	52.64
+Broomfleet	-0.67	53.73
+Broughton	-0.69	52.05
+Bugthorpe	-0.82	54.01
+Burley	-0.70	52.69
+Burrington	-2.82	52.35
+Burton Constable	-0.20	53.82
+Butcombe	-2.70	51.35
+Callow	-2.73	52.02
+Calverton	-0.85	52.04
+Camberwell	-0.09	51.47
+Camerton	-2.46	51.32
+Cantley	-1.05	53.50
+Carden	-2.80	53.07
+Cardington	-2.73	52.55
+Carnaby	-0.26	54.06
+Carrington	-2.38	53.43
+Castlethorpe	-0.84	52.09
+Catford	-0.02	51.44
+Chaddleworth	-1.40	51.49
+Chale	-1.32	50.60
+Charlton	-2.06	51.60
+Cheswick Green	-1.81	52.38
+Chetwynd	-2.40	52.78
+Chicheley	-0.69	52.10
+Chicklade	-2.13	51.11
+Clayton	-1.82	53.77
+Clifford	-3.10	52.10
+Clifford	-1.35	53.90
+Clifton	-0.30	52.04
+Clipsham	-0.57	52.74
+Clubmoor	-2.93	53.43
+Coatham Mundeville	-1.56	54.58
+Coddington	-2.82	53.08
+Codford	-2.05	51.15
+Cold Ashton	-2.36	51.45
+Collington	-2.52	52.25
+Colmworth	-0.38	52.22
+Compton Dando	-2.51	51.38
+Cooling	0.52	51.45
+Corsenside	-2.17	55.18
+Corsley	-2.25	51.22
+Cottingham	-0.42	53.78
+Cresswell	-1.55	55.22
+Crigglestone	-1.53	53.64
+Croxton	-0.35	53.60
+Deighton	-1.05	53.90
+Denton	-1.67	54.57
+Dinmore	-2.75	52.15
+Doddington	-2.00	55.59
+Donnington	-2.42	52.00
+Downton	-2.83	52.37
+Drighlington	-1.66	53.76
+Duloe	-4.48	50.38
+Durnford	-1.82	51.13
+Durrington	-1.77	51.20
+Ealing	-0.30	51.51
+Earley	-0.92	51.44
+Easington Colliery	-1.33	54.79
+East Ham	0.05	51.53
+Eaton	-2.20	53.18
+Eccleston	-2.78	53.45
+Eccleston	-2.88	53.15
+Edworth	-0.22	52.06
+Eggleston	-2.00	54.61
+Ellingham	-1.74	55.53
+Elstow	-0.46	52.11
+Elton	-1.37	54.55
+Elton	-2.82	53.27
+Elton	-2.80	52.33
+Erlestoke	-2.05	51.28
+Evesbatch	-2.45	52.13
+Eyton	-2.75	52.25
+Eyton upon the Weald Moors	-2.52	52.73
+Falfield	-2.46	51.64
+Farndon	-2.87	53.08
+Felbridge	-0.04	51.14
+Fenwick	-1.10	53.64
+Fimber	-0.63	54.03
+Ford	-2.08	55.63
+Freshford	-2.30	51.34
+Fulford	-1.07	53.93
+Fyfield	-1.78	51.42
+Gayhurst	-0.76	52.11
+Gildersome	-1.63	53.76
+Gravenhurst	-0.37	52.01
+Great Coates	-0.14	53.57
+Great Ness	-2.89	52.76
+Greenham	-1.31	51.39
+Greenhead	-2.52	54.97
+Grindale	-0.27	54.12
+Grindon	-1.38	54.62
+Gurnard	-1.32	50.76
+Hackney	-0.05	51.55
+Haigh	-2.58	53.60
+Halsham	-0.07	53.73
+Hammersmith	-0.23	51.49
+Hamsterley	-1.82	54.68
+Hankerton	-2.04	51.61
+Hannington	-1.75	51.63
+Harley	-2.60	52.60
+Harrow	-0.33	51.58
+Hartburn	-1.85	55.17
+Hartford	-2.55	53.25
+Harthill	-2.75	53.08
+Hatfield	-1.00	53.58
+Healey	-1.97	54.92
+Hebron	-1.68	55.18
+Helland	-4.72	50.50
+Hendon	-0.22	51.60
+Heslington	-1.05	53.95
+Hessle	-0.44	53.72
+High Coniscliffe	-1.65	54.53
+Hill	-2.52	51.65
+Hinton Charterhouse	-2.33	51.32
+Holmpton	0.07	53.69
+Holwick	-2.14	54.64
+Hook	-0.85	53.72
+Hope under Dinmore	-2.72	52.18
+Horsley	-1.85	54.98
+Houghton Regis	-0.52	51.90
+Huish	-1.79	51.37
+Humber	-2.67	52.20
+Humbleton	-0.15	53.78
+Huntington	-1.05	54.00
+Hurley	-0.81	51.55
+Hurworth	-1.53	54.49
+Hutton	-2.93	51.32
+Hutton Magna	-1.81	54.51
+Ilford	0.07	51.56
+Ince	-2.83	53.28
+Jacobstow	-4.55	50.73
+Kenley	-2.63	52.60
+Kenn	-2.85	51.42
+Kensington	-0.19	51.50
+Kewstoke	-2.96	51.37
+Kilmington	-2.33	51.13
+Kilpin	-0.83	53.73
+Kimbolton	-2.70	52.25
+Kingstone	-2.83	52.02
+Kinnersley	-2.95	52.13
+Kinsham	-2.93	52.28
+Kirby Underdale	-0.77	54.02
+Kirk Ella	-0.45	53.75
+Kirknewton	-2.13	55.55
+Knowsley	-2.85	53.45
+Landewednack	-5.20	49.97
+Lartington	-1.97	54.55
+Lathbury	-0.72	52.10
+Laxton	-0.80	53.72
+Lea	-2.50	51.90
+Ledsham	-2.97	53.27
+Ledston	-1.34	53.75
+Leigh	-1.90	51.62
+Leigh-on-Sea	0.65	51.54
+Lingen	-2.93	52.30
+Linton	-2.50	51.93
+Little Barford	-0.27	52.20
+Little Houghton	-1.36	53.55
+Llancillo	-2.93	51.92
+Llanrothal	-2.77	51.87
+Llanveynoe	-3.00	51.97
+Londesborough	-0.68	53.88
+Longnor	-2.75	52.60
+Loughton	-0.79	52.03
+Lower Bullingham	-2.70	52.03
+Lydham	-2.98	52.51
+Lydiard Tregoze	-1.85	51.55
+Madeley	-2.43	52.63
+Mainstone	-3.08	52.48
+Manton	-0.59	53.51
+Mappleton	-0.14	53.88
+Marholm	-0.31	52.60
+Marston	-2.50	53.27
+Marston	-2.05	51.31
+Marstow	-2.65	51.87
+Meldon	-1.80	55.13
+Melling	-2.92	53.48
+Mere	-2.41	53.33
+Millbrook	-4.22	50.35
+Millington	-0.73	53.95
+Milston	-1.77	51.21
+Milton Bryan	-0.58	51.95
+Monkton Farleigh	-2.28	51.39
+Moreton Jeffries	-2.58	52.14
+Mottram St. Andrew	-2.18	53.31
+Moulsoe	-0.67	52.07
+Much Birch	-2.72	51.97
+Muggleswick	-1.93	54.83
+Nettleton	-2.26	51.50
+Newbiggin	-2.14	54.64
+Newborough	-0.22	52.64
+Norbury	-2.95	52.53
+Normanton	-1.42	53.70
+North Bradley	-2.20	51.30
+North Elmsall	-1.28	53.61
+North Hill	-4.43	50.55
+North Wraxall	-2.26	51.47
+Northwood	-1.31	50.74
+Norton	-2.17	51.56
+Nunthorpe	-1.18	54.53
+Oakmere	-2.64	53.22
+Ocle Pychard	-2.60	52.12
+Odell	-0.59	52.21
+Orgreave	-1.37	53.38
+Ovington	-1.80	54.53
+Paull	-0.23	53.72
+Peakirk	-0.27	52.65
+Pencoyd	-2.70	51.93
+Peover Superior	-2.35	53.25
+Perranarworthal	-5.12	50.21
+Pertenhall	-0.41	52.28
+Petton	-2.83	52.83
+Pickworth	-0.53	52.71
+Pillaton	-4.30	50.45
+Pittington	-1.48	54.80
+Poplar	-0.02	51.51
+Potsgrove	-0.62	51.96
+Pott Shrigley	-2.08	53.31
+Poundstock	-4.55	50.77
+Preston	-0.20	53.76
+Preston	-0.71	52.61
+Publow	-2.54	51.38
+Ravenstone	-0.76	52.15
+Remenham	-0.89	51.55
+Ridlington	-0.76	52.61
+Rimswell	-0.02	53.74
+Ringway	-2.28	53.35
+Rochester	-2.26	55.28
+Rokeby	-1.87	54.52
+Romaldkirk	-2.01	54.59
+Romsley	-2.32	52.45
+Rossington	-1.06	53.48
+Rothley	-1.92	55.18
+Rowlstone	-2.92	51.93
+Rushall	-1.82	51.28
+Sandhurst	-0.79	51.35
+Sellack	-2.63	51.95
+Sennen	-5.70	50.08
+Shafton	-1.41	53.59
+Shenley Church End	-0.79	52.03
+Shinfield	-0.95	51.41
+Shotton	-1.37	54.78
+Shotwick	-2.99	53.24
+Siddington	-2.23	53.23
+Simpson	-0.70	52.02
+Siston	-2.45	51.47
+Sonning	-0.91	51.47
+South Bank	-1.15	54.57
+South Hill	-4.35	50.53
+Southill	-0.32	52.06
+Southorpe	-0.41	52.61
+St. Buryan	-5.62	50.07
+St. Georges	-2.90	51.36
+Stainborough	-1.52	53.53
+Stainton	-1.17	53.43
+Stanton Drew	-2.59	51.37
+Stapleford	-1.90	51.12
+Startforth	-1.93	54.54
+Steppingley	-0.53	52.01
+Stockton	-2.03	51.15
+Stoke	-2.87	53.25
+Stoke upon Tern	-2.53	52.85
+Stondon	-0.32	52.00
+Stony Stratford	-0.85	52.06
+Stretton	-2.57	53.33
+Summerhouse	-1.69	54.57
+Sunk Island	-0.08	53.65
+Sunningdale	-0.63	51.40
+Sutton	-2.68	52.10
+Sutton	-0.21	52.11
+Swallowfield	-0.96	51.38
+Swineshead	-0.45	52.28
+Thornbury	-2.55	52.23
+Thornhaugh	-0.42	52.59
+Thornton	-0.85	53.90
+Thornton	-3.00	53.50
+Thruxton	-2.82	52.00
+Thwing	-0.39	54.12
+Tickencote	-0.54	52.68
+Tidbury Green	-1.86	52.38
+Tilehurst	-1.04	51.46
+Tinwell	-0.51	52.65
+Tiverton	-2.67	53.13
+Tong	-2.30	52.67
+Totland	-1.54	50.68
+Tregoney	-4.92	50.27
+Trewen	-4.47	50.62
+Turnastone	-2.95	52.02
+Twickenham	-0.34	51.44
+Tyberton	-2.90	52.05
+Ufford	-0.38	52.62
+Ulley	-1.30	53.38
+Upper Stoke	0.62	51.45
+Upton	-0.37	52.59
+Uxbridge	-0.48	51.55
+Wacton	-2.57	52.22
+Walford	-2.60	51.88
+Wall	-2.13	55.00
+Walthamstow	-0.02	51.59
+Walton	-1.33	53.93
+Walton	-1.47	53.65
+Walworth	-1.65	54.57
+Wandsworth	-0.21	51.46
+Warden	-2.13	54.98
+Warfield	-0.73	51.44
+Warrington	-0.69	52.18
+Wavendon	-0.67	52.03
+Waverton	-2.80	53.17
+Welford	-1.41	51.46
+Wellington	-2.74	52.13
+Welton	-0.55	53.73
+Wendron	-5.25	50.13
+Werrington	-4.37	50.67
+Weston Underwood	-0.74	52.15
+Whiston	-1.32	53.41
+Whiston	-2.79	53.42
+Whitchurch	-2.65	51.85
+Whitchurch	-2.56	51.41
+Whitton	-0.63	53.70
+Wigginton	-1.08	54.02
+Wilden	-0.40	52.18
+Willerby	-0.44	53.76
+Wilsford	-1.85	51.30
+Wing	-0.68	52.62
+Wingfield	-2.26	51.31
+Winnersh	-0.88	51.43
+Winston	-1.79	54.55
+Winterbourne	-2.50	51.52
+Winterbourne Stoke	-1.90	51.17
+Withington	-2.60	52.72
+Withington	-2.63	52.10
+Wold Newton	-0.13	53.45
+Wood Green	-0.12	51.60
+Woodford	-1.83	51.12
+Woodley	-0.88	51.45
+Woolwich	0.06	51.49
+Wortley	-1.53	53.48
+Yatton	-2.53	51.97
+Yazor	-2.87	52.12

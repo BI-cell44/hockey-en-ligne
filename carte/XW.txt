@@ -1,0 +1,370 @@
+Cardiff	-3.18	51.48
+Newport	-3.00	51.59
+Swansea	-3.94	51.62
+Wrexham	-2.99	53.05
+Buckley	-3.08	53.17
+Tonypandy	-3.46	51.62
+Rhondda	-3.45	51.66
+Bridgend	-3.58	51.51
+Barry	-3.28	51.40
+Llanelli	-4.16	51.68
+Cwmbran	-3.02	51.65
+Neath	-3.80	51.66
+Merthyr Tydfil	-3.38	51.75
+Coity	-3.56	51.52
+Pontypool	-3.04	51.70
+Briton Ferry	-3.82	51.63
+Colwyn Bay	-3.73	53.29
+Ebbw Vale	-3.21	51.78
+Deeside	-3.04	53.20
+Aberdare	-3.45	51.71
+Caerphilly	-3.22	51.57
+Pontypridd	-3.34	51.60
+Flint	-3.13	53.24
+Rhyl	-3.49	53.32
+Hawarden	-3.03	53.18
+Rhosllanerchrugog	-3.06	53.01
+Ammanford	-3.99	51.79
+Penarth	-3.17	51.44
+Maesteg	-3.66	51.61
+Gorseinon	-4.04	51.67
+Risca	-3.10	51.61
+Clydach	-3.90	51.68
+Aberystwyth	-4.08	52.42
+Prestatyn	-3.41	53.34
+Brymbo	-3.07	53.07
+Bangor	-4.13	53.23
+Abergele	-3.58	53.28
+Gelligaer	-3.26	51.66
+Chepstow	-2.68	51.64
+Carmarthen	-4.31	51.86
+Porthcawl	-3.70	51.48
+Blackwood	-3.21	51.67
+Llandudno	-3.83	53.32
+Brynmawr	-3.18	51.80
+Tredegar	-3.25	51.77
+Abergavenny	-3.02	51.82
+Haverfordwest	-4.97	51.80
+Llantrisant	-3.37	51.54
+Llantwit Major	-3.49	51.41
+Pyle	-3.70	51.52
+Milford Haven	-5.03	51.71
+Bargoed	-3.23	51.68
+Nelson	-3.28	51.65
+Treharris	-3.31	51.66
+Holyhead	-4.63	53.31
+Caldicot	-2.76	51.59
+Newtown	-3.30	52.52
+Mountain Ash	-3.38	51.68
+Abertillery	-3.13	51.73
+Ystalyfera	-3.78	51.77
+Abercarn	-3.13	51.65
+Monmouth	-2.71	51.81
+Aberkenfig	-3.60	51.54
+Mold	-3.14	53.17
+Pembroke Dock	-4.94	51.69
+Caernarfon	-4.27	53.14
+Deganwy	-3.83	53.30
+Tonyrefail	-3.43	51.58
+Pencoed	-3.50	51.52
+Pontarddulais	-4.04	51.71
+Caerleon	-2.95	51.61
+Rhymney	-3.29	51.76
+Denbigh	-3.42	53.18
+Burry Port	-4.25	51.68
+Brecon	-3.39	51.95
+Bedwas	-3.20	51.59
+Beddau	-3.36	51.55
+Treorchy	-3.51	51.66
+Dinas Powys	-3.21	51.43
+Pembroke	-4.91	51.67
+Ferndale	-3.45	51.66
+Hirwaun	-3.51	51.74
+Holywell	-3.23	53.27
+Victoria	-3.20	51.75
+Brynna	-3.46	51.54
+Newbridge	-3.13	51.67
+Abertridwr	-3.27	51.60
+Rhoose	-3.35	51.39
+Abercynon	-3.33	51.65
+Broughton	-2.99	53.16
+Welshpool	-3.15	52.66
+Crumlin	-3.14	51.68
+Magor	-2.83	51.58
+Undy	-2.81	51.58
+Pontyclun	-3.39	51.52
+Llanharan	-3.44	51.54
+Coedpoeth	-3.06	53.05
+Brynamman	-3.87	51.80
+Blaenavon	-3.09	51.77
+Ruthin	-3.32	53.11
+Pentre	-3.49	51.65
+Glyn-neath	-3.62	51.75
+Cwmafan	-3.76	51.62
+Llandrindod Wells	-3.38	52.24
+Cardigan	-4.66	52.08
+Abercanaid	-3.37	51.72
+Hengoed	-3.23	51.65
+Gresford	-2.97	53.09
+Menai Bridge	-4.17	53.23
+Llangefni	-4.31	53.26
+Bethesda	-4.06	53.18
+Radyr	-3.26	51.52
+Hope	-3.03	53.12
+Tenby	-4.70	51.67
+Caergwrle	-3.04	53.11
+Taibach	-3.77	51.58
+Cross Hands	-4.09	51.79
+Cwmbach	-3.41	51.71
+Pontycymer	-3.58	51.61
+New Tredegar	-3.24	51.72
+Glanamman	-3.93	51.80
+Pwllheli	-4.41	52.89
+Tumble	-4.11	51.78
+Chirk	-3.06	52.94
+Blaenau-Ffestiniog	-3.94	52.99
+Llantwit Fardre	-3.33	51.55
+Conwy	-3.83	53.28
+Cowbridge	-3.44	51.46
+Llanbradach	-3.23	51.61
+Rhuddlan	-3.47	53.29
+Neyland	-4.95	51.71
+Bishopston	-4.05	51.58
+Llanfairfechan	-3.97	53.26
+Penyffordd	-3.05	53.15
+Aberfan	-3.34	51.69
+Ynysybwl	-3.36	51.64
+Llangollen	-3.17	52.97
+Fishguard	-4.98	51.99
+Saundersfoot	-4.70	51.71
+Saint Asaph	-3.45	53.26
+Llanrwst	-3.80	53.14
+Amlwch	-4.35	53.41
+Llanfairpwllgwyngyll	-4.20	53.22
+Tywyn	-4.09	52.59
+Ruabon	-3.04	52.99
+Penparcau	-4.07	52.40
+Marshfield	-3.07	51.53
+Llanharry	-3.43	51.51
+Knighton	-3.05	52.34
+Steynton	-5.02	51.73
+Porthmadog	-4.13	52.93
+Lampeter	-4.08	52.11
+Llanidloes	-3.54	52.45
+Usk	-2.90	51.70
+Builth Wells	-3.40	52.15
+Llandybie	-4.01	51.82
+Kidwelly	-4.30	51.74
+Bagillt	-3.17	53.27
+Cwm	-3.18	51.74
+Dolgellau	-3.89	52.74
+Dyserth	-3.41	53.30
+Penmaenmawr	-3.93	53.27
+Gilfach Goch	-3.47	51.59
+Greenfield	-3.22	53.28
+Ogmore Vale	-3.54	51.60
+Machen	-3.14	51.60
+Valley	-4.57	53.28
+Price Town	-3.54	51.62
+Barmouth	-4.06	52.72
+Pentyrch	-3.29	51.53
+Y Felinheli	-4.20	53.19
+Leeswood	-3.09	53.13
+Rossett	-2.94	53.11
+Narberth	-4.74	51.80
+Gilwern	-3.09	51.82
+Betws	-3.59	51.57
+Llwynypia	-3.45	51.63
+Benllech	-4.23	53.32
+Machynlleth	-3.85	52.59
+Tycroes	-4.02	51.78
+Seven Sisters	-3.72	51.77
+Resolven	-3.70	51.71
+Llandovery	-3.80	51.99
+Crickhowell	-3.14	51.86
+Presteigne	-3.01	52.27
+Southgate	-4.09	51.57
+Bala	-3.60	52.91
+Kilgetty	-4.72	51.73
+Johnston	-5.00	51.76
+Pen-clawdd	-4.10	51.64
+Llanrug	-4.20	53.15
+Newcastle Emlyn	-4.47	52.04
+Llansantffraid Glan Conwy	-3.80	53.27
+Llanberis	-4.13	53.12
+Rhayader	-3.51	52.30
+Rogiet	-2.78	51.59
+Saint Davids	-5.27	51.88
+Llandeilo	-3.99	51.88
+Bodelwyddan	-3.50	53.27
+Penygroes	-4.29	53.06
+Harlech	-4.11	52.86
+Criccieth	-4.23	52.92
+Goodwick	-5.00	52.00
+Pontyberem	-4.17	51.78
+Dyffryn Ardudwy	-4.06	52.78
+Aberporth	-4.54	52.13
+Pontlliw	-4.01	51.69
+Mostyn	-3.27	53.31
+Saint Clears	-4.50	51.82
+Crynant	-3.75	51.73
+Croeserw	-3.64	51.64
+Glandwr	-4.63	51.93
+Trimsaran	-4.24	51.72
+Three Crosses	-4.06	51.63
+Bow Street	-4.03	52.44
+Gaerwen	-4.27	53.22
+Penrhyndeudraeth	-4.07	52.93
+Tal-y-bont	-4.09	52.77
+Whitland	-4.62	51.82
+Pont Rhyd-y-cyff	-3.64	51.59
+Llandysul	-4.31	52.04
+Pontyates	-4.22	51.75
+Govilon	-3.06	51.82
+Four Crosses	-3.08	52.76
+Aberaeron	-4.26	52.24
+Deiniolen	-4.13	53.15
+Nefyn	-4.52	52.94
+Beaumaris	-4.09	53.26
+Blaengwynfi	-3.60	51.66
+Treuddyn	-3.12	53.11
+Cefn Cribwr	-3.65	51.53
+Tregarth	-4.09	53.19
+Borth	-4.05	52.49
+Talgarth	-3.23	52.00
+Gronant	-3.36	53.34
+Fochriw	-3.30	51.74
+Letterston	-4.99	51.93
+Guilsfield	-3.16	52.70
+Tregaron	-3.93	52.22
+Caerwent	-2.77	51.61
+Betws-y-Coed	-3.81	53.09
+Cemaes Bay	-4.45	53.41
+Raglan	-2.85	51.77
+Wenvoe	-3.26	51.45
+Llanerchymedd	-4.38	53.33
+Grovesend	-4.04	51.68
+Bedlinog	-3.31	51.70
+Pencader	-4.27	52.00
+Llanfyllin	-3.27	52.77
+Glyncorrwg	-3.63	51.68
+Marchwiel	-2.96	53.02
+Talysarn	-4.26	53.05
+Llanilar	-4.03	52.36
+Llanfair Caereinion	-3.33	52.65
+Bodedern	-4.50	53.29
+Llangynidr	-3.23	51.87
+Crofty	-4.13	51.63
+Rhosneigr	-4.51	53.23
+Deri	-3.26	51.71
+Northop	-3.13	53.21
+Trefnant	-3.42	53.23
+Overton	-2.93	52.97
+Bryn	-3.71	51.62
+Llangwm	-4.91	51.75
+Henllan	-3.47	53.20
+Newport	-4.83	52.02
+Llangoed	-4.09	53.29
+Penally	-4.72	51.66
+Hook	-4.93	51.77
+Tintern	-2.68	51.70
+Moelfre	-4.24	53.35
+Crymych	-4.65	51.97
+Wick	-3.55	51.44
+New Quay	-4.36	52.22
+Trawsfynydd	-3.92	52.90
+Templeton	-4.74	51.77
+Llanarth	-4.31	52.19
+Spittal	-4.94	51.87
+Llangybi	-2.91	51.67
+Hundleton	-4.95	51.67
+Llansteffan	-4.39	51.77
+Llanrhaeadr-ym-Mochnant	-3.30	52.83
+Llanbedr	-4.10	52.82
+Aber	-4.02	53.23
+Abernant	-4.42	51.88
+Ambleston	-4.91	51.90
+Bishton	-2.88	51.58
+Bryneglwys	-3.28	53.02
+Burton	-4.92	51.72
+Camrose	-5.01	51.84
+Castlemartin	-5.02	51.65
+Clydach Vale	-3.48	51.63
+Corris	-3.84	52.65
+Cray	-3.62	51.90
+Crosskeys	-3.12	51.62
+Cwm	-3.40	53.28
+Dale	-5.17	51.71
+Derwen	-3.40	53.03
+Ffestiniog	-3.93	52.96
+Freystrop	-4.96	51.76
+Goldcliff	-2.92	51.54
+Grosmont	-2.87	51.92
+Halkyn	-3.19	53.23
+Hay	-3.13	52.07
+Herbrandston	-5.09	51.73
+Holt	-2.88	53.07
+Jeffreyston	-4.77	51.73
+Landore	-3.94	51.64
+Langstone	-2.91	51.61
+Llanarth	-2.90	51.78
+Llanbadoc	-2.90	51.70
+Llanboidy	-4.59	51.88
+Llanddarog	-4.17	51.83
+Llanddeusant	-3.78	51.90
+Llanddowror	-4.53	51.80
+Llandegla	-3.20	53.06
+Llandrillo	-3.44	52.92
+Llanfachraeth	-4.53	53.31
+Llanfaethlu	-4.53	53.35
+Llanfair	-4.12	52.84
+Llanfechain	-3.20	52.77
+Llanfynydd	-4.10	51.93
+Llangain	-4.35	51.82
+Llangan	-3.50	51.49
+Llangathen	-4.06	51.88
+Llangwm	-2.83	51.70
+Llangwm	-3.53	52.98
+Llangybi	-4.05	52.15
+Llangynog	-3.40	52.83
+Llangynog	-4.41	51.82
+Llanllwchaiarn	-4.37	52.18
+Llanrhian	-5.17	51.94
+Llansadwrn	-3.90	51.95
+Llansawel	-4.02	52.00
+Llanvaches	-2.82	51.62
+Llanwern	-2.91	51.59
+Llanwinio	-4.53	51.91
+Llanwnda	-4.28	53.10
+Lledrod	-3.98	52.30
+Llysfaen	-3.67	53.28
+Maentwrog	-3.99	52.95
+Maerdy	-3.49	51.68
+Maesycwmmer	-3.23	51.64
+Manorbier	-4.80	51.65
+Mathry	-5.09	51.95
+Merthyr Mawr	-3.61	51.49
+Mitchel Troy	-2.74	51.79
+Mochdre	-3.75	53.28
+Mochdre	-3.37	52.48
+Morriston	-3.93	51.67
+Nash	-2.95	51.55
+Nevern	-4.80	52.02
+New Inn	-3.01	51.69
+Pengam	-3.23	51.67
+Penllyn	-3.48	51.47
+Pennard	-4.09	51.58
+Penybont	-3.30	52.27
+Ponthir	-2.98	51.63
+Port Talbot	-3.78	51.59
+Porth	-3.40	51.61
+Queensferry	-3.03	53.20
+Redwick	-2.85	51.55
+Scleddau	-4.99	51.97
+Treherbert	-3.53	51.67
+Trelech	-4.50	51.94
+Whitford	-3.28	53.28
+Whitton	-3.07	52.30
+Wiston	-4.87	51.83
+Ystrad Mynach	-3.24	51.64
+Ystradgynlais	-3.77	51.77

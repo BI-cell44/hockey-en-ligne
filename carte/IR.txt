@@ -1,0 +1,438 @@
+Tehran	51.42	35.69	Téhéran
+Mashhad	59.57	36.32
+Isfahan	51.67	32.65	Ispahan
+Karaj	50.99	35.83
+Tabriz	46.29	38.08
+Shiraz	52.53	29.61
+Qom	50.88	34.64
+Ahvaz	48.68	31.32
+Pasragad Branch	48.47	34.78
+Kahrīz	47.06	34.38
+Kermanshah	47.06	34.31
+Rasht	49.59	37.28
+Kerman	57.08	30.28
+Orūmīyeh	45.08	37.55
+Zahedan	60.86	29.50
+Hamadān	48.51	34.80
+Āzādshahr	48.57	34.79
+Arāk	49.70	34.09
+Yazd	54.37	31.90
+Ardabīl	48.29	38.25
+Abadan	48.30	30.34
+Zanjān	48.50	36.68
+Bandar Abbas	56.28	27.19
+Sanandaj	47.00	35.31
+Qazvin	50.00	36.27
+Khorramshahr	48.18	30.44
+Khorramabad	48.36	33.49
+Khomeynī Shahr	51.54	32.69
+Sari	53.06	36.56
+Borūjerd	48.75	33.90
+Qarchak	51.58	35.43
+Gorgān	54.44	36.84
+Sabzevar	57.68	36.21
+Najafābād	51.37	32.63
+Neyshābūr	58.80	36.21
+Naz̧arābād	50.61	35.95
+Būkān	46.21	36.52
+Sirjan	55.68	29.45
+Bābol	52.68	36.55
+Āmol	52.35	36.47
+Bīrjand	59.22	32.87
+Bojnūrd	57.33	37.47
+Varāmīn	51.65	35.32
+Malāyer	48.82	34.30
+Sāveh	50.36	35.02
+Khowy	44.95	38.55
+Bushehr	50.84	28.97
+Mahābād	45.72	36.76
+Saqqez	46.27	36.25
+Marvdasht	52.80	29.87
+Rafsanjān	55.99	30.41
+Īlām	46.42	33.64
+Mīāndoāb	46.11	36.97
+Shahrud	54.98	36.42
+Gonbad-e Kāvūs	55.17	37.25
+Iranshahr	60.68	27.20
+Shahr-e Kord	50.86	32.33
+Torbat-e Ḩeydarīyeh	59.22	35.27
+Semnan	53.39	35.58
+Marand	45.77	38.43
+Zābol	61.49	31.03
+Qūchān	58.51	37.11
+Masjed Soleymān	49.30	31.94
+Bandar-e Anzalī	49.46	37.47
+Bāneh	45.89	36.00
+Pārsābād	47.92	39.65
+Kūhdasht	47.61	33.53
+Bam	58.36	29.11
+Akbarābād	52.78	29.25
+Fasā	53.65	28.94
+Yasuj	51.59	30.67
+Kāshmar	58.47	35.24
+Dogonbadan	50.80	30.36
+Kāzerūn	51.65	29.62
+Ahar	47.07	38.48
+Behshahr	53.55	36.69
+Marīvān	46.18	35.52
+Alīgūdarz	49.69	33.40
+Alvand	50.06	36.19
+Qorveh	47.81	35.17
+Borāzjān	51.22	29.27
+Shīrvān	57.93	37.40
+Salmās	44.77	38.20
+Bonāb	46.06	37.34
+Shahre Jadide Andisheh	51.02	35.68
+Behbahān	50.24	30.60
+Shūshtar	48.85	32.05
+Khomeyn	50.08	33.64
+Nahāvand	48.37	34.19
+Alvand	49.17	36.32
+Naqadeh	45.39	36.96
+Nūrābād	47.97	34.07
+Tākestān	49.70	36.07
+Mīnāb	57.09	27.13
+Abhar	49.22	36.15
+Dehdasht	50.56	30.79
+Chālūs	51.42	36.66
+Khāsh	61.22	28.22
+Langarūd	50.15	37.20
+Dāmghān	54.34	36.17
+Fīrūzābād	52.57	28.84
+Nūrābād	51.52	30.11
+Dārāb	54.54	28.75
+Robāţ Karīm	51.08	35.48
+Piranshahr	45.14	36.70
+Kāmyārān	46.94	34.80
+Esfarāyen	57.51	37.08
+Asadābād	48.12	34.78
+Zarand	56.56	30.81
+Torbat-e Jām	60.62	35.24
+Shahrīār	51.06	35.66
+Ardakān	54.02	32.31
+Harsīn	47.59	34.27
+Ābādeh	52.65	31.16
+Malārd	50.98	35.67
+Ābyek	50.55	36.07
+Bījār	47.61	35.87
+Pīshvā	51.73	35.31
+Kangāvar	47.97	34.50
+Bandar-e Genāveh	50.52	29.58
+Borūjen	51.29	31.97
+Shahr-e Bābak	55.12	30.12
+Shūsh	48.24	32.19
+Meybod	54.02	32.25
+Sarpol-e Z̄ahāb	45.86	34.46
+Takāb	47.11	36.40
+Khalkhāl	48.53	37.62
+Oshnavīyeh	45.10	37.04
+Khorramdarreh	49.20	36.21
+Tabas	56.92	33.60
+Falāvarjān	51.51	32.56
+Īstgāh-e Rāh Āhan-e Garmsār	52.31	35.23
+Rehnān	51.60	32.68
+Nekā	53.30	36.65
+Bābolsar	52.65	36.70
+Āzādshahr	55.17	37.09
+Rūdsar	50.29	37.14
+Aznā	48.93	33.61
+Chabahar	60.64	25.29
+Omīdīyeh	49.70	30.76
+Chenārān	59.12	36.65
+Sarakhs	61.16	36.54
+Dehlorān	47.27	32.69
+Neyrīz	54.33	29.20
+Hashtpar	48.91	37.80
+Golpāyegān	50.29	33.45
+Gonābād	58.68	34.35
+Sonqor	47.60	34.78
+Āstāneh-ye Ashrafīyeh	49.94	37.26
+Sūsangerd	48.19	31.56
+Shāhīn Dezh	46.57	36.68
+Rāvar	56.81	31.27
+Qā’en	59.18	33.73
+Nowshahr	51.50	36.65
+Āstārā	48.87	38.43
+Rāmhormoz	49.60	31.28
+Javānrūd	46.52	34.80
+Qaşr-e Qand	60.75	26.25
+Tāybād	60.78	34.74
+Tonekābon	50.87	36.82
+Dorcheh Pīāz	51.56	32.62
+Shādegān	48.66	30.65
+Bardsīr	56.57	29.92
+Eqbālīyeh	51.54	35.30
+Mohr	52.88	27.56
+Fereydūn Kenār	52.52	36.68
+Kalāleh	55.49	37.38
+Kelīshād va Sūdarjān	51.53	32.55
+Dowlatābād	51.70	32.80
+Delījān	50.68	33.99
+Farrokh Shahr	50.98	32.27
+Qarah Ẕīā’ od Dīn	45.03	38.89
+Bāfq	55.40	31.60
+Pāsārgād	53.18	30.20
+‘Ajab Shīr	45.89	37.48
+Qahderījān	51.45	32.58
+Damāvand	52.07	35.72
+Bahār	48.44	34.91
+Jūybār	52.91	36.64
+Bardaskan	57.97	35.26
+Fūman	49.31	37.22
+Aleshtar	48.26	33.86
+Semīrom	51.57	31.42
+Gerāsh	54.14	27.67
+Fārsān	50.56	32.26
+Qeshm	56.27	26.95
+Darreh Shahr	47.38	33.14
+Bandar-e Lengeh	54.88	26.56
+Aghajari	49.83	30.70
+Khvānsār	50.31	33.22
+Mahdishahr	53.35	35.71
+Kīsh	54.02	26.56
+Abrīsham	51.57	32.56
+Rāmshīr	49.41	30.89
+Taft	54.20	31.74
+Ābdānān	47.42	32.99
+Pāveh	46.36	35.04
+Pādegān-e Manjīl	49.42	36.74
+Nīkshahr	60.21	26.23
+Hashtrūd	47.05	37.48
+Ardestān	52.37	33.38
+Tafresh	50.02	34.69
+Bīleh Savār	48.35	39.38
+Fannūj	59.64	26.58
+Mehrān	46.16	33.12
+Fereydūnshahr	50.12	32.94
+Sharīfābād	51.79	35.43
+Khārk	50.33	29.26
+Shahrak-e Pābedānā	56.40	31.13
+Kujuvar	46.14	38.06
+Nashtārūd	51.02	36.75
+Shahrak-e Emām Ḩasan	51.35	35.49
+Āq Qāyeh	55.16	37.27
+Ţāleb ābād	51.53	35.50
+Ziabar (Gaskar)	49.25	37.43
+Jongīyeh	48.62	31.26
+Noşratābād	59.98	29.90
+Kūh Sefīd	56.80	29.28
+Qohūrd-e ‘Olyā	48.07	35.44
+Khavāş Kūh	53.67	32.31
+Qarnābād	54.59	36.82
+Shahrak-e Kūlūrī	48.47	32.35
+Anūch	48.57	34.11
+Vasīān	48.05	33.49
+Omīdcheh	48.14	38.29
+Soleh Bon	52.56	35.77
+sedeyen-e Yek	48.82	31.36
+Famast	48.46	34.04
+pamas	48.46	34.04
+Abarkūh	53.28	31.13
+Ahram	51.27	28.88
+Aliabad-e Katul	54.87	36.91
+Amlash	50.19	37.10
+Andīmeshk	48.35	32.46
+Anār	55.27	30.87
+Arakvāz-e Malekshāhī	46.60	33.38
+Ardal	50.66	32.00
+Arsanjān	53.31	29.91
+Arzū’īyeh	56.37	28.44
+Asadīyeh	59.72	32.94
+Aznā	49.46	33.46
+Bahābād	56.02	31.87
+Bajestān	58.18	34.52
+Bandar-e Deylam	50.16	30.05
+Bandar-e Emam Khomeyni	49.10	30.44
+Bandar-e Gaz	53.95	36.77
+Bandar-e Khamīr	55.59	26.95
+Bandar-e Māhshahr	49.19	30.56
+Bandar-e Torkaman	54.07	36.90
+Bandar-e ‘Asalūyeh	52.61	27.48
+Bastak	54.37	27.20
+Boshrūyeh	57.43	33.87
+Bostānābād	46.84	37.85
+Bozghān	58.59	36.29
+Bāft	56.60	29.23
+Bāgh-e Malek	49.89	31.52
+Bāsht	51.16	30.36
+Bū’īn Zahrā	50.06	35.77
+Chelgard	50.12	32.47
+Chādegān	50.63	32.77
+Dalgān	59.45	27.48
+Dargaz	59.11	37.44
+Dasht-e Lati	49.09	32.33
+Dehgolān	47.42	35.28
+Dehāqān	51.65	31.94
+Deyr	51.94	27.84
+Dezful	48.41	32.38
+Dorūd	49.06	33.49
+Dowlatābād	59.52	35.28
+Dārān	50.41	32.99
+Dīvāndarreh	47.02	35.91
+Dūst Moḩammad Khān	61.79	31.14
+Eqlīd	52.70	30.90
+Eshtehārd	50.37	35.73
+Eslāmshahr	51.24	35.55
+Eslāmābād	58.00	28.03
+Eslāmābād-e Gharb	46.53	34.11
+Estahbān	54.04	29.13
+Eyvān	46.31	33.83
+Fahraj	58.88	28.95
+Farmahīn	49.68	34.50
+Farāshband	52.09	28.87
+Farīmān	59.85	35.71
+Ferdows	58.17	34.02
+Feyẕābād	58.78	35.02
+Fāmenīn	48.97	35.12
+Fāryāb	57.23	28.10
+Fārūj	58.22	37.23
+Fīrūzkūh	52.77	35.76
+Galūgāh	53.81	36.73
+Garmeh	56.29	36.99
+Garmsār	52.34	35.22
+Germī	48.08	39.02
+Gomīshān	54.08	37.07
+Gālīkesh	55.43	37.27
+Gāvbandī	53.04	27.21
+Gīlān-e Gharb	45.92	34.14
+Gīvī	48.34	37.69
+Haftkel	49.53	31.45
+Hashtgerd	50.68	35.96
+Hendījān	49.71	30.24
+Herīs	47.12	38.25
+Hoveyzeh	48.07	31.46
+Jahrom	53.56	28.50
+Jam	52.33	27.83
+Jask	57.78	25.65
+Joghtāy	57.07	36.64
+Jājarm	56.38	36.95
+Jīroft	57.74	28.68
+Kabūdarāhang	48.72	35.21
+Kahnūj	57.70	27.95
+Kaleybar	47.04	38.87
+Kalāt-e Nāderī	59.76	37.00
+Kangān	52.06	27.83
+Kavār	52.69	29.20
+Kerend-e Gharb	46.24	34.28
+Khalīlābād	58.29	35.25
+Kherāmeh	53.31	29.50
+Khomārlū	47.03	39.15
+Khondāb	49.18	34.39
+Khonj	53.43	27.89
+Khowrmūj	51.38	28.65
+Khvāf	60.14	34.58
+Khūr	55.08	33.78
+Komījān	49.33	34.72
+Konārak	60.40	25.36
+Kord Kūy	54.11	36.79
+Kāshān	51.44	34.00
+Kūhbanān	56.28	31.41
+Lamerd	53.18	27.33
+Lordegān	50.83	31.51
+Lāhījān	50.01	37.20
+Līkak	50.09	30.89
+Maku	44.46	39.29
+Malekān	46.10	37.14
+Manūjān	57.50	27.41
+Marāgheh	46.24	37.39
+Marāveh Tappeh	55.96	37.90
+Maşīrī	51.52	30.25
+Maḩallāt	50.45	33.91
+Maḩmūdābād	52.26	36.63
+Meshgīn Shahr	47.68	38.40
+Mobārakeh	51.50	32.35
+Mollās̄ānī	48.89	31.58
+Moḩammadābād	59.07	28.67
+Māhneshān	47.67	36.74
+Māmūnīyeh	50.50	35.31
+Māsāl	49.13	37.36
+Mīnūdasht	55.37	37.23
+Mīāneh	47.72	37.42
+Namīn	48.48	38.43
+Narmāshīr	58.70	28.95
+Naţanz	51.92	33.51
+Nehbandān	60.04	31.54
+Neqāb	57.42	36.71
+Nā’īn	53.09	32.86
+Nīr	48.00	38.03
+Nūr	52.02	36.57
+Oskū	46.12	37.92
+Pol-e Sefīd	53.06	36.12
+Poldasht	45.07	39.35
+Poldokhtar	47.71	33.15
+Pākdasht	51.68	35.48
+Pā’īn-e Bāzār-e Rūdbār	49.43	36.82
+Qal‘eh Ganj	57.88	27.52
+Qal‘eh-ye Khvājeh	49.45	32.21
+Qarah Āghāj	47.22	37.22
+Qaşr-e Shīrīn	45.58	34.52
+Qā’em Shahr	52.89	36.48
+Qīr	53.03	28.48
+Ravānsar	46.65	34.72
+Razan	49.03	35.39
+Rey	51.44	35.59
+Reẕvānshahr	49.14	37.55
+Roshtkhvār	59.62	34.98
+Rābor	56.91	29.29
+Rāmsar	50.65	36.92
+Rāmīān	55.14	37.02
+Rāsak	61.40	26.24
+Rūdān	57.19	27.44
+Sarbīsheh	59.80	32.58
+Sardasht	45.48	36.16
+Sardasht	57.90	26.46
+Sarvestān	53.22	29.27
+Sarvābād	46.37	35.31
+Sarāb	47.54	37.94
+Sarāb-e Dūreh	48.02	33.56
+Sarābleh	46.57	33.77
+Sarāyān	58.52	33.86
+Sa‘ādat Shahr	53.13	30.08
+Sepīdān	51.98	30.26
+Seyah Cheshmeh	44.38	39.07
+Shabestar	45.70	38.18
+Shaft	49.40	37.17
+Shahr-e Herāt	54.37	30.05
+Shahr-e Qadīm-e Lār	54.34	27.68
+Shahr-e Qods	51.11	35.72
+Shahrak	50.77	36.17
+Shahrak-e Bākharz	60.32	34.99
+Shahreẕā	51.87	32.01
+Shalamzār	50.82	32.05
+Showţ	44.77	39.22
+Shāhīn Shahr	51.55	32.86
+Shāzand	49.41	33.93
+Solţānābād	58.04	36.40
+Sorkheh	53.21	35.46
+Sīsakht	51.46	30.86
+Sīāhkal	49.87	37.15
+Sūrak	53.21	36.59
+Sūrān	62.00	27.29
+Sūrīān	53.65	30.46
+Taft	54.22	31.76
+Tajrīsh	51.43	35.80
+Tāzehābād	46.15	34.74
+Tīrān	51.15	32.70
+Tūyserkān	48.44	34.55
+Varazqān	46.11	38.68
+Zarrīn Shahr	51.38	32.39
+Zarrīnābād	48.28	36.43
+Zehak	61.68	30.89
+Zābolī	61.67	27.13
+Ābbar	48.96	36.93
+Ābyek	50.53	36.04
+Āq Qalā	54.46	37.01
+Ārādān	52.49	35.25
+Ārān Bīdgol	51.48	34.06
+Āshkhāneh	56.92	37.56
+Āshtīān	50.01	34.52
+Āz̄arshahr	45.98	37.76
+Şafāshahr	53.20	30.61
+Şaḩneh	47.69	34.48
+Şowme‘eh Sarā	49.32	37.30
+Ţorqabeh	59.37	36.31
+Ḩājjīābād	54.42	28.36
+Ḩājjīābād	55.90	28.31
+Ḩājjīābād	59.99	33.60
+‘Abbāsābād	51.11	36.73
+‘Anbarābād	57.85	28.48

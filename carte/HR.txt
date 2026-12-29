@@ -1,0 +1,704 @@
+Zagreb	15.98	45.81
+Split	16.44	43.51
+Rijeka	14.44	45.33
+Osijek	18.69	45.55
+Zadar	15.23	44.12
+Slavonski Brod	18.02	45.16
+Pula	13.85	44.87
+Sesvete	16.12	45.83
+Karlovac	15.55	45.49
+Varaždin	16.34	46.30
+Stenjevec	15.88	45.81
+Šibenik	15.89	43.73
+Sisak	16.38	45.47
+Velika Gorica	16.08	45.71
+Vinkovci	18.80	45.29
+Vukovar	19.00	45.35
+Dubrovnik	18.11	42.64
+Bjelovar	16.85	45.90
+Koprivnica	16.83	46.16
+Požega	17.69	45.34
+Solin	16.49	43.54
+Zaprešić	15.81	45.86
+Đakovo	18.41	45.31
+Čakovec	16.43	46.38
+Virovitica	17.38	45.83
+Samobor	15.72	45.80
+Kutina	16.78	45.48
+Metković	17.65	43.05
+Petrinja	16.29	45.44
+Županja	18.70	45.08
+Rovinj	13.63	45.08
+Makarska	17.02	43.30
+Nova Gradiška	17.38	45.26
+Popovača	16.63	45.57
+Križevci	16.54	46.02
+Sinj	16.64	43.70
+Knin	16.20	44.04
+Slatina	17.70	45.70
+Trogir	16.25	43.51
+Brezovica	15.91	45.73
+Poreč	13.60	45.23
+Daruvar	17.23	45.59
+Čepin	18.56	45.52
+Podstrana	16.55	43.49
+Ogulin	15.23	45.27
+Beli Manastir	18.60	45.77
+Našice	18.09	45.49
+Labin	14.12	45.09
+Valpovo	18.42	45.66
+Opatija	14.31	45.34
+Umag	13.52	45.43
+Drenova	14.43	45.35
+Tenja	18.75	45.50
+Novska	16.98	45.34
+Belišće	18.41	45.68
+Crikvenica	14.69	45.18
+Kaštel Stari	16.35	43.55
+Ivankovo	18.68	45.29
+Višnjevac	18.61	45.57
+Omiš	16.69	43.44
+Kaštel Novi	16.33	43.55
+Đurđevac	17.07	46.04
+Mursko Središće	16.44	46.51
+Vodice	15.78	43.76
+Gospić	15.37	44.55
+Buzet	13.97	45.41
+Ilok	19.38	45.22
+Otok	18.88	45.15
+Pitomača	17.23	45.95
+Senj	14.91	44.99
+Ivanec	16.12	46.22
+Jastrebarsko	15.65	45.67
+Kaštel Lukšić	16.37	43.56
+Darda	18.70	45.63
+Biograd na Moru	15.45	43.94
+Novi Vinodolski	14.79	45.13
+Gunja	18.85	44.88
+Borovo	18.97	45.38
+Kaštel Kambelovac	16.38	43.55
+Pazin	13.94	45.24
+Jankomir	15.90	45.79
+Vrbovec	16.42	45.88
+Kaštel Gomilica	16.40	43.55
+Pakrac	17.19	45.44
+Krapina	15.88	46.16
+Bošnjaci	18.76	45.05
+Delnice	14.80	45.40
+Nedelišće	16.39	46.38
+Vela Luka	16.72	42.96
+Otočac	15.24	44.87
+Imotski	17.22	43.45
+Popovača	15.18	44.64
+Prelog	16.62	46.34
+Orahovica	17.88	45.54
+Garešnica	16.94	45.57
+Cerna	18.69	45.18
+Lepoglava	16.04	46.21
+Josipovac	18.58	45.58
+Bibinje	15.28	44.07
+Dalj	18.99	45.48
+Marinići	14.39	45.37
+Preko	15.19	44.08
+Privlaka	18.84	45.19
+Pleternica	17.81	45.29
+Sračinec	16.28	46.33
+Krk	14.58	45.03
+Virje	16.99	46.07
+Hvar	16.44	43.17
+Nuštar	18.84	45.33
+Blato	16.79	42.94
+Matulji	14.32	45.36
+Podvinje	18.03	45.19
+Bedekovčina	16.00	46.04
+Ludbreg	16.61	46.25
+Vodnjan	13.85	44.96
+Mali Lošinj	14.47	44.53
+Gradište	18.71	45.15
+Oroslavje	15.92	46.00
+Kotoriba	16.82	46.35
+Drniš	16.16	43.86
+Velika Mlaka	16.03	45.74
+Mirkovci	18.85	45.27
+Bilje	18.74	45.61
+Lovran	14.27	45.29
+Brnaze	16.65	43.68
+Žrnovnica	16.56	43.52
+Goričan	16.68	46.38
+Otok	16.73	43.69
+Korčula	17.14	42.96
+Glina	16.09	45.34
+Okrug Gornji	16.27	43.49
+Viškovo	14.38	45.38
+Fažana	13.80	44.93
+Kaštel Štafilić	16.33	43.55
+Supetar	16.55	43.38
+Strmec	15.92	45.71
+Buje	13.66	45.41
+Ston	17.70	42.84
+Stobreč	16.52	43.50
+Vrbanja	18.93	44.98
+Pribislavec	16.48	46.39
+Baška Voda	16.95	43.36
+Zlatar	16.07	46.09
+Čazma	16.61	45.75
+Grubišno Polje	17.17	45.70
+Suhopolje	17.50	45.80
+Zabok	15.91	46.03
+Kraljevica	14.57	45.27
+Lučko	15.87	45.76
+Kutjevo	17.88	45.43
+Lipovljani	16.89	45.40
+Strizivojna	18.42	45.23
+Hrvatska Kostajnica	16.54	45.23
+Opuzen	17.57	43.02
+Strahoninec	16.41	46.37
+Sibinj	17.91	45.19
+Pag	15.06	44.45
+Gračac	15.85	44.30
+Dugopolje	16.60	43.58
+Rešetari	17.42	45.26
+Novigrad	13.56	45.31
+Jarmina	18.73	45.32
+Benkovac	15.61	44.03
+Jakovlje	15.86	45.94
+Štitar	18.64	45.10
+Medulin	13.94	44.82
+Klis	16.52	43.56
+Brodarica	15.92	43.68
+Davor	17.52	45.12
+Belica	16.52	46.40
+Veliki Drvenik	16.15	43.45
+Petrijevci	18.54	45.61
+Bregana	15.69	45.84
+Bestovje	15.82	45.81
+Trilj	16.72	43.62
+Šenkovec	16.42	46.41
+Čačinci	17.87	45.60
+Tovarnik	19.15	45.16
+Brdovec	15.77	45.87
+Lipik	17.15	45.41
+Gundinci	18.49	45.16
+Rakitje	15.82	45.79
+Antunovac	18.68	45.49
+Cres	14.41	44.96
+Bizovac	18.46	45.59
+Velika	17.66	45.45
+Privlaka	15.13	44.27
+Hreljin	14.60	45.28
+Vrgorac	17.37	43.21
+Andrijaševci	18.74	45.22
+Donji Vinjani	17.24	43.45
+Marčelji	14.39	45.40
+Zmijavci	17.21	43.41
+Pakoštane	15.51	43.91
+Vođinci	18.61	45.28
+Vrpolje	18.41	45.21
+Dražice	14.47	45.39
+Ivanovec	16.48	46.37
+Jesenice	16.60	43.46
+Novalja	14.89	44.56
+Runović	17.24	43.38
+Murter	15.59	43.82
+Kastav	14.35	45.38
+Brodski Varoš	17.98	45.18
+Oriovac	17.76	45.17
+Rokovci	18.74	45.23
+Cavtat	18.22	42.58
+Jakšić	17.76	45.36
+Ferdinandovac	17.20	46.05
+Mala Subotica	16.53	46.38
+Sikirevci	18.46	45.11
+Bijelo Brdo	18.87	45.52
+Orebić	17.19	42.98
+Šodolovci	18.62	45.40
+Okučani	17.20	45.26
+Mokošica	18.09	42.68
+Križ	16.52	45.66
+Lički Osik	15.42	44.60
+Nijemci	19.04	45.14
+Banjol	14.78	44.75
+Piškorevci	18.40	45.26
+Stari Grad	15.06	44.43
+Vrbovsko	15.08	45.37
+Stari Grad	16.60	43.18
+Sarvaš	18.84	45.53
+Vrsar	13.61	45.15
+Domašinec	16.60	46.43
+Voloder	16.68	45.55
+Omišalj	14.55	45.21
+Bukovlje	18.07	45.19
+Lekenik	16.21	45.59
+Feričanci	17.98	45.53
+Gradići	16.05	45.70
+Cernik	17.38	45.29
+Trpinja	18.90	45.42
+Stubičke Toplice	15.93	45.98
+Repušnica	16.73	45.49
+Gornja Bistra	15.90	45.92
+Sali	15.16	43.94
+Jelsa	16.69	43.16
+Punat	14.63	45.01
+Slunj	15.58	45.12
+Vis	16.18	43.06
+Tučepi	17.05	43.27
+Kamen	16.51	43.51
+Bribir	14.76	45.16
+Kistanje	15.96	43.98
+Košute	16.70	43.63
+Kali	15.21	44.06
+Donja Lomnica	16.03	45.71
+Rubeši	14.35	45.37
+Brinje	15.13	45.00
+Koška	18.29	45.55
+Orehovica	16.51	46.33
+Budaševo	16.44	45.47
+Pregrada	15.75	46.16
+Raša	14.08	45.08
+Bol	16.66	43.26
+Komletinci	18.95	45.15
+Hrvace	16.61	43.76
+Gornji Kneginec	16.38	46.25
+Sveti Filip i Jakov	15.43	43.96
+Primošten	15.92	43.59
+Čibača	18.17	42.63
+Mravince	16.52	43.53
+Brela	16.93	43.37
+Valbandon	13.81	44.92
+Pirovac	15.67	43.82
+Vir	15.09	44.30
+Sirač	17.25	45.52
+Bistrinci	18.40	45.69
+Ladimirevci	18.45	45.63
+Markovac Našički	18.13	45.49
+Kuršanec	16.40	46.33
+Vidovci	17.71	45.33
+Kalinovac	17.12	46.03
+Plaški	15.37	45.08
+Kaptol	17.73	45.43
+Korenica	18.17	45.22
+Bakar	14.53	45.31
+Semeljci	18.54	45.36
+Duće	16.67	43.44
+Slobodnica	17.93	45.16
+Selce	14.72	45.16
+Podturen	16.54	46.46
+Molve	17.03	46.11
+Podgora	17.84	42.85
+Peteranec	16.89	46.19
+Tribunj	15.74	43.76
+Vratišinec	16.46	46.48
+Komiža	16.09	43.04
+Pučišća	16.73	43.35
+Buzdohanj	14.49	45.35
+Vrsi	15.23	44.26
+Reka	16.77	46.13
+Kašina	16.12	45.91
+Odra	15.99	45.73
+Bobota	18.85	45.42
+Karojba	13.82	45.30
+Nedeljanec	16.28	46.29
+Grabovci	17.20	43.49
+Rabac	14.16	45.08
+Horvati	15.82	45.70
+Remetinec	16.33	46.19
+Jagodnjak	18.58	45.70
+Negoslavci	19.00	45.28
+Petrijanec	16.23	46.35
+Pridraga	15.57	44.17
+Cerić	18.86	45.31
+Kuče	16.14	45.68
+Podhum	14.48	45.39
+Oštarije	15.27	45.22
+Novo Selo Rok	16.46	46.43
+Donja Bistra	15.85	45.91
+Kerestinec	15.81	45.77
+Postira	16.63	43.38
+Ždralovi	16.88	45.88
+Sunja	16.57	45.37
+Cernik	14.50	45.34
+Kućan Marof	16.37	46.29
+Tisno	15.64	43.80
+Mihovljan	16.45	46.41
+Jablanovec	15.85	45.88
+Donji Stupnik	15.86	45.74
+Žrnovo	17.11	42.95
+Novoselec	16.54	45.65
+Veliki Grđevac	17.05	45.75
+Galižana	13.87	44.93
+Krasica	14.56	45.31
+Rezovac	17.42	45.78
+Viljevo	18.06	45.75
+Prigorje Brdovečko	15.74	45.88
+Škrljevo	14.53	45.32
+Bršadin	18.91	45.36
+Sveta Nedjelja	15.78	45.80
+Mačkovec	16.43	46.42
+Dvor	16.37	45.07
+Gvozd	15.87	45.35
+Jalkovec	16.32	46.28
+Ljubešćica	16.38	46.17
+Gornje Vratno	16.15	46.36
+Radoboj	15.92	46.17
+Hlebine	16.96	46.16
+Posedarje	15.48	44.21
+Mičevec	16.07	45.75
+Osljak	15.21	44.08
+Hrašćica	16.29	46.32
+Rovišće	16.73	45.94
+Ugljan	15.10	44.13
+Vinica	16.15	46.34
+Hercegovac	17.01	45.66
+Velika Ostrna	16.28	45.79
+Jelisavac	18.16	45.53
+Retkovci	18.65	45.23
+Budrovci	18.45	45.27
+Novo Čiče	16.12	45.70
+Hodošan	16.64	46.40
+Predavac	16.78	45.94
+Čavle	14.48	45.35
+Brckovljani	16.30	45.83
+Soljani	18.97	44.95
+Vladislavci	18.57	45.46
+Komin	17.54	43.04
+Mihovljan	15.97	46.13
+Lumbarda	17.17	42.92
+Jadranovo	14.62	45.23
+Legrad	16.86	46.30
+Vinež	14.11	45.10
+Peklenica	16.48	46.50
+Pojatno	15.80	45.91
+Sigetec	16.94	46.19
+Viškovci	18.46	45.34
+Turanj	15.41	43.97
+Zdenci Brdovečki	15.75	45.87
+Srinjine	16.60	43.48
+Lopar	14.73	44.83
+Galovac	15.39	44.07
+Brijest	18.67	45.52
+Klana	14.38	45.45
+Ježdovec	15.85	45.78
+Gorjani	18.37	45.40
+Kampor	14.72	44.77
+Kruševica	18.48	45.08
+Lovas	19.17	45.23
+Ozalj	15.46	45.61
+Voćin	17.55	45.62
+Donje Ladanje	16.17	46.30
+Markušica	18.71	45.37
+Zadvorsko	15.91	45.72
+Vojnić	15.70	45.32
+Rogoznica	15.97	43.52
+Ernestinovo	18.66	45.45
+Drnje	16.92	46.21
+Poličnik	15.38	44.18
+Lukavec	15.99	45.70
+Starigrad	15.44	44.30
+Turjaci	16.67	43.65
+Ruščica	18.08	45.15
+Rakov Potok	15.80	45.74
+Nin	15.18	44.24
+Rude	15.67	45.77
+Velimirovac	18.11	45.52
+Gračec	16.32	45.83
+Gornji Karin	15.63	44.14
+Stari Perkovci	18.35	45.22
+Polača	15.52	44.02
+Marina	16.11	43.51
+Njivice	14.54	45.16
+Čeminac	18.67	45.69
+Kruševo	15.65	44.18
+Vranjic	16.47	43.53
+Marija Bistrica	16.11	46.01
+Slatine	16.33	43.50
+Supetarska Draga	14.72	44.80
+Gudovac	16.78	45.88
+Lupoglav	16.35	45.80
+Brezovac	16.84	45.87
+Laslovo	18.70	45.41
+Martin	18.07	45.49
+Mraclin	16.10	45.67
+Jalžabet	16.48	46.26
+Karanac	18.68	45.76
+Velika Pisanica	17.07	45.80
+Vuka	18.50	45.43
+Zdenci	17.95	45.59
+Obrovac	15.68	44.20
+Beretinec	16.30	46.25
+Dežanovac	17.09	45.57
+Lužani	17.71	45.17
+Klenovnik	16.07	46.27
+Mihotići	14.31	45.36
+Garčin	18.18	45.18
+Orešje	15.80	45.82
+Kuševac	18.43	45.35
+Seget Vranjica	16.19	43.51
+Gala	16.73	43.72
+Lonjica	16.33	45.85
+Marčana	13.95	44.96
+Karlobag	15.07	44.53
+Smokvica	16.90	42.93
+Tužno	16.23	46.26
+Greda	16.69	43.62
+Sveti Lovreč	13.74	45.18
+Grubine	17.16	43.43
+Široko Polje	18.47	45.41
+Donja Zdenčina	15.77	45.67
+Ražanac	15.35	44.28
+Batrina	17.67	45.19
+Gola	17.06	46.20
+Josipdol	15.29	45.19
+Ližnjan	13.96	44.83
+Končanica	17.17	45.64
+Gradina	17.51	45.85
+Zagvozd	17.06	43.40
+Erdut	19.06	45.53
+Rasinja	16.71	46.18
+Perušić	15.38	44.65
+Podgorač	18.22	45.46
+Oprisavci	18.23	45.15
+Selca	16.85	43.30
+Lopatinec	16.38	46.43
+Vrbnik	14.67	45.08
+Marjanci	18.29	45.67
+Mrkopalj	14.86	45.32
+Mikleuš	17.80	45.62
+Baška	14.75	44.97
+Breznica	16.27	46.07
+Bale	13.78	45.04
+Tar	13.63	45.30
+Luka	15.82	45.96
+Milna	16.45	43.33
+Lovreć	16.99	43.49
+Šandrovac	17.02	45.91
+Ivanska	16.81	45.78
+Vidovec	16.24	46.28
+Skrad	14.91	45.43
+Tordinci	18.80	45.37
+Dekanovec	16.58	46.45
+Funtana	13.61	45.17
+Brtonigla	13.63	45.38
+Fužine	14.72	45.31
+Bogdanovci	18.93	45.34
+Petlovac	18.53	45.76
+Grožnjan	13.72	45.38
+Žminj	13.91	45.14
+Prgomet	16.23	43.61
+Skradin	15.92	43.82
+Lasinja	15.86	45.53
+Klanjec	15.74	46.05
+Rab	14.76	44.76
+Kanfanar	13.84	45.12
+Motovun	13.83	45.34
+Cestica	16.13	46.37
+Gradec	16.48	45.91
+Lastovo	16.90	42.77
+Babina Greda	18.54	45.12
+Borovo Selo	18.98	45.41
+Donji Andrijevci	18.30	45.19
+Donji Miholjac	18.17	45.76
+Drenovci	18.91	44.92
+Kneževi Vinogradi	18.73	45.75
+Stari Jankovci	18.91	45.26
+Velika Kopanica	18.39	45.16
+Ðurđenovac	18.05	45.54
+Babino Polje	17.56	42.73
+Barban	14.01	45.06
+Barilović	15.55	45.38
+Bebrina	17.83	45.10
+Bedenica	16.24	46.03
+Bednja	15.98	46.23
+Berek	16.83	45.74
+Bilice	15.87	43.79
+Biskupija	16.24	44.01
+Bosiljevo	15.29	45.40
+Brestovac	17.60	45.33
+Breznički Hum	16.28	46.11
+Brod Moravice	14.97	45.47
+Brodski Stupnik	17.80	45.17
+Budinšćina	16.21	46.13
+Cerovlje	14.01	45.28
+Cetingrad	15.74	45.16
+Cista Provo	16.95	43.50
+Civljane	16.40	43.95
+Crnac	17.94	45.70
+Desinić	15.67	46.15
+Dobrinj	14.60	45.13
+Donja Dubrava	16.81	46.31
+Donja Motičina	18.02	45.49
+Donja Pušća	15.78	45.92
+Donja Stubica	15.97	45.98
+Donja Voća	16.11	46.30
+Donji Kraljevec	16.65	46.37
+Donji Kukuruzari	16.48	45.27
+Donji Lapac	15.96	44.55
+Donji Proložac	17.16	43.47
+Donji Seget	16.23	43.52
+Donji Vidovec	16.79	46.33
+Dragalić	17.29	45.24
+Draganići	15.60	45.60
+Draž	18.79	45.84
+Drenje	18.28	45.38
+Dubrava	16.54	45.84
+Dubravica	15.73	45.95
+Duga Resa	15.49	45.43
+Dugi Rat	16.64	43.45
+Dugo Selo	16.24	45.81
+Ervenik	15.95	44.10
+Farkaševac	16.64	45.88
+Generalski Stol	15.38	45.35
+Gornja Stubica	16.02	45.98
+Gornja Vrba	18.07	45.16
+Gornje Jesenje	15.91	46.21
+Gornji Bogičevci	17.24	45.26
+Gornji Mihaljevec	16.33	46.43
+Gradac	17.34	43.11
+Gračišće	14.01	45.22
+Hrašćina	16.23	46.11
+Hrvatska Dubica	16.80	45.19
+Hum na Sutli	15.69	46.21
+Ivanić-Grad	16.40	45.71
+Janjina	17.43	42.93
+Jasenovac	16.91	45.27
+Jelenje	14.45	45.39
+Jesenice	15.58	44.23
+Kalnik	16.46	46.13
+Kamanje	15.40	45.64
+Kapela	16.85	45.99
+Kaštel Sućurac	16.43	43.55
+Kaštelir	13.69	45.30
+Kijevo	16.36	43.98
+Klakar	18.13	45.10
+Klinča Sela	15.74	45.69
+Kloštar Ivanić	16.42	45.74
+Kloštar Podravski	17.16	45.98
+Kolan	14.96	44.49
+Konjšćina	16.17	46.05
+Koprivnički Bregi	16.91	46.14
+Koprivnički Ivanec	16.82	46.20
+Korenica	15.71	44.74
+Kostrena	14.51	45.30
+Kraljevec na Sutli	15.72	45.99
+Krapinske Toplice	15.84	46.09
+Kravarsko	16.05	45.58
+Krašić	15.52	45.66
+Krnjak	15.60	45.33
+Kršan	14.14	45.17
+Kukljica	15.25	44.03
+Kula Norinska	17.61	43.03
+Kumrovec	15.68	46.08
+Lanišće	14.12	45.41
+Levanjska Varoš	18.18	45.32
+Lećevica	16.35	43.64
+Lišane Ostrovičke	15.77	43.97
+Lobor	16.07	46.15
+Lokve	14.75	45.36
+Lokvičič	17.09	43.46
+Lovinac	15.69	44.39
+Lukač	17.42	45.87
+Majur	16.53	45.26
+Mali Bukovec	16.74	46.28
+Marija Gorica	15.73	45.91
+Martijanec	16.54	46.27
+Martinska Ves	16.38	45.58
+Maruševec	16.18	46.29
+Mače	16.04	46.09
+Mošćenička Draga	14.25	45.24
+Nedeščina	14.11	45.14
+Nerežišće	16.58	43.33
+Netretić	15.41	45.51
+Nova Bukovica	17.77	45.66
+Nova Kapela	17.64	45.20
+Nova Rača	16.95	45.80
+Novi Golubovec	15.98	46.17
+Novi Marof	16.33	46.16
+Novigrad	15.55	44.18
+Novigrad Podravski	16.95	46.08
+Novo Virje	17.15	46.09
+Oklaj	16.08	43.95
+Oprtalj	13.83	45.38
+Orle	16.23	45.68
+Otrić-Seoci	17.45	43.16
+Pašman	15.38	43.96
+Petrovsko	15.84	46.17
+Pisarovina	15.86	45.59
+Pićan	14.04	45.21
+Ploče	17.43	43.06
+Podbablje	17.18	43.39
+Podcrkavlje	18.01	45.22
+Podgora	17.08	43.24
+Podravske Sesvete	17.21	46.01
+Pokupsko	15.99	45.49
+Poljanica Bistranska	15.88	45.90
+Popovac	18.66	45.81
+Povljana	15.12	44.35
+Primorski Dolac	16.18	43.63
+Punitovci	18.42	45.43
+Rakovec	16.32	45.93
+Rakovica	15.65	44.99
+Ravna Gora	14.94	45.37
+Ribnik	15.35	45.58
+Rugvica	16.23	45.74
+Ružić	16.26	43.82
+Saborsko	15.48	44.98
+Satnica Ðakovačka	18.38	45.36
+Selnica	16.39	46.49
+Slano	17.89	42.79
+Slavonski Šamac	18.49	45.07
+Sokolovac	16.71	46.11
+Sopje	17.74	45.80
+Srebreno	18.20	42.62
+Stankovci	15.70	43.91
+Stara Gradiška	17.25	45.15
+Stari Mikanovci	18.54	45.28
+Staro Petrovo Selo	17.52	45.23
+Sukošan	15.32	44.05
+Sutivan	16.48	43.39
+Sućuraj	17.19	43.13
+Sveta Marija	16.74	46.34
+Sveti Ilija	16.33	46.25
+Sveti Ivan Zelina	16.25	45.96
+Sveti Ivan Žabno	16.61	45.95
+Sveti Križ Začretje	15.91	46.08
+Sveti Martin na Muri	16.38	46.53
+Sveti Petar Orehovec	16.45	46.08
+Sveti Petar u Šumi	13.87	45.18
+Sveti Ðurđ	16.60	46.28
+Svetvinčenat	13.88	45.09
+Tinjan	13.84	45.22
+Tompojevci	19.09	45.23
+Topusko	15.97	45.29
+Tounj	15.33	45.25
+Trnava	18.25	45.26
+Trnovec Bartolovečki	16.40	46.29
+Trpanj	17.27	43.01
+Tuhelj	15.75	46.08
+Udbina	15.77	44.53
+Unešić	16.19	43.74
+Varaždinske Toplice	16.42	46.21
+Velika Ludina	16.60	45.60
+Velika Trnovitica	16.95	45.68
+Veliki Bukovec	16.71	46.29
+Veliko Trgovišće	15.85	46.00
+Veliko Trojstvo	16.93	45.94
+Visignano	13.72	45.28
+Visoko	16.32	46.09
+Vižinada	13.76	45.33
+Vlaka	17.52	43.00
+Vrbje	17.42	45.19
+Vrhovine	15.42	44.85
+Zadvarje	16.89	43.43
+Zagorska Sela	15.63	46.10
+Zemunik Donji	15.38	44.11
+Ðelekovec	16.87	46.25
+Ðulovac	17.43	45.67
+Ðurmanec	15.84	46.20
+Čaglin	17.99	45.35
+Čađavica	17.85	45.74
+Šestanovac	16.91	43.45
+Škabrnje	15.45	44.09
+Špišić-Bukovica	17.30	45.86
+Štefanje	16.72	45.80
+Štrigova	16.29	46.50
+Žakanje	15.35	45.60
+Žumberak	15.43	45.75

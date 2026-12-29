@@ -1,0 +1,1266 @@
+Praha	14.42	50.09	Prague
+Brno	16.61	49.20
+Ostrava	18.28	49.83
+Plzeň	13.38	49.75	Pilsen
+Olomouc	17.25	49.60
+Liberec	15.06	50.77
+České Budějovice	14.47	48.97
+Hradec Králové	15.83	50.21
+Ústí nad Labem	14.03	50.66
+Pardubice	15.78	50.04
+Havířov	18.44	49.78
+Zlín	17.67	49.23
+Kladno	14.10	50.15
+Most	13.64	50.50
+Karviná	18.54	49.85
+Opava	17.90	49.94
+Frýdek-Místek	18.35	49.68
+Děčín	14.21	50.78
+Karlovy Vary	12.87	50.23
+Teplice	13.82	50.64
+Chomutov	13.42	50.46
+Jihlava	15.59	49.40
+Prostějov	17.11	49.47
+Přerov	17.45	49.46
+Jablonec nad Nisou	15.17	50.72
+Mladá Boleslav	14.90	50.41
+Česká Lípa	14.54	50.69
+Třebíč	15.88	49.21
+Třinec	18.67	49.68
+Tábor	14.66	49.41
+Znojmo	16.05	48.86
+Příbram	14.01	49.69
+Orlová	18.43	49.85
+Cheb	12.37	50.08
+Trutnov	15.91	50.56
+Písek	14.15	49.31
+Kolín	15.20	50.03
+Kroměříž	17.39	49.30
+Šumperk	16.97	49.97
+Vsetín	18.00	49.34
+Valašské Meziříčí	17.97	49.47
+Litvínov	13.62	50.60
+Nový Jičín	18.01	49.59
+Uherské Hradiště	17.46	49.07
+Hodonín	17.13	48.85
+Břeclav	16.88	48.76
+Český Těšín	18.63	49.75
+Krnov	17.70	50.09
+Sokolov	12.64	50.18
+Litoměřice	14.13	50.53
+Havlíčkův Brod	15.58	49.61
+Chrudim	15.80	49.95
+Strakonice	13.90	49.26
+Kopřivnice	18.14	49.60
+Klatovy	13.30	49.40
+Bohumín	18.36	49.90
+Jindřichův Hradec	15.00	49.14
+Vyškov	17.00	49.28
+Kutná Hora	15.27	49.95
+Náchod	16.16	50.42
+Jirkov	13.45	50.50
+Žďár nad Sázavou	15.94	49.56
+Blansko	16.64	49.36
+Žatec	13.55	50.33
+Hranice	17.73	49.55
+Mělník	14.47	50.35
+Louny	13.80	50.36
+Otrokovice	17.54	49.21
+Kadaň	13.27	50.38
+Bruntál	17.46	49.99
+Beroun	14.07	49.96
+Uherský Brod	17.65	49.03
+Svitavy	16.47	49.76
+Kralupy nad Vltavou	14.31	50.24
+Rožnov pod Radhoštěm	18.14	49.46
+Ostrov	12.94	50.31
+Česká Třebová	16.44	49.90
+Pelhřimov	15.22	49.43
+Rakovník	13.73	50.10
+Neratovice	14.52	50.26
+Jičín	15.35	50.44
+Benešov	14.69	49.78
+Dvůr Králové nad Labem	15.81	50.43
+Varnsdorf	14.62	50.91
+Bílina	13.78	50.55
+Brandýs nad Labem-Stará Boleslav	14.66	50.19
+Ústí nad Orlicí	16.39	49.97
+Slaný	14.09	50.23
+Klášterec nad Ohří	13.18	50.39
+Turnov	15.15	50.58
+Chodov	12.75	50.24
+Nymburk	15.04	50.19
+Zábřeh	16.87	49.88
+Mariánské Lázně	12.70	49.96
+Hlučín	18.19	49.90
+Český Krumlov	14.32	48.81
+Šternberk	17.30	49.73
+Rokycany	13.59	49.74
+Krupka	13.86	50.68
+Aš	12.19	50.22
+Poděbrady	15.12	50.14
+Roudnice nad Labem	14.26	50.43
+Vrchlabí	15.61	50.63
+Jaroměř	15.92	50.36
+Tachov	12.63	49.80
+Jeseník	17.20	50.23
+Uničov	17.12	49.77
+Holešov	17.58	49.33
+Vysoké Mýto	16.16	49.95
+Vlašim	14.90	49.71
+Kyjov	17.12	49.01
+Nový Bor	14.56	50.76
+Veselí nad Moravou	17.38	48.95
+Prachatice	14.00	49.01
+Velké Meziříčí	16.01	49.36
+Rychnov nad Kněžnou	16.27	50.16
+Sušice	13.52	49.23
+Moravská Třebová	16.66	49.76
+Frenštát pod Radhoštěm	18.21	49.55
+Říčany	14.65	49.99
+Boskovice	16.66	49.49
+Rumburk	14.56	50.95
+Domažlice	12.93	49.44
+Humpolec	15.36	49.54
+Hlinsko	15.91	49.76
+Studénka	18.08	49.72
+Litomyšl	16.31	49.87
+Nové Město nad Metují	16.15	50.34
+Čelákovice	14.75	50.16
+Nové Město na Moravě	16.07	49.56
+Litovel	17.08	49.70
+Čáslav	15.39	49.91
+Chotěboř	15.67	49.72
+Lanškroun	16.61	49.91
+Frýdlant nad Ostravicí	18.36	49.59
+Mohelnice	16.92	49.78
+Ivančice	16.38	49.10
+Milevsko	14.36	49.45
+Kuřim	16.53	49.30
+Nová Paka	15.52	50.49
+Lovosice	14.05	50.52
+Štětí	14.37	50.45
+Polička	16.27	49.71
+Rýmařov	17.27	49.93
+Semily	15.34	50.60
+Choceň	16.22	50.00
+Bystřice nad Pernštejnem	16.26	49.52
+Duchcov	13.75	50.60
+Hořice	15.63	50.37
+Třeboň	14.77	49.00
+Příbor	18.14	49.64
+Bystřice pod Hostýnem	17.67	49.40
+Přelouč	15.56	50.04
+Nejdek	12.73	50.32
+Červený Kostelec	16.09	50.48
+Lipník nad Bečvou	17.59	49.53
+Mnichovo Hradiště	14.97	50.53
+Týn nad Vltavou	14.42	49.22
+Broumov	16.33	50.59
+Tišnov	16.42	49.35
+Lysá nad Labem	14.83	50.20
+Vimperk	13.78	49.06
+Moravské Budějovice	15.81	49.05
+Dačice	15.44	49.08
+Dobříš	14.17	49.78
+Sedlčany	14.43	49.66
+Stříbro	13.00	49.76
+Napajedla	17.51	49.17
+Mikulov	16.64	48.81
+Dubí	13.79	50.69
+Hulín	17.46	49.32
+Bílovec	18.02	49.76
+Frýdlant	15.08	50.92
+Sezimovo Ústí	14.68	49.39
+Odry	17.83	49.66
+Hrádek nad Nisou	14.84	50.85
+Soběslav	14.72	49.26
+Kaplice	14.49	48.74
+Nový Bydžov	15.49	50.24
+Kraslice	12.52	50.32
+Šlapanice	16.73	49.17
+Dobruška	16.16	50.29
+Slavičín	17.87	49.09
+Světlá nad Sázavou	15.40	49.67
+Nýřany	13.21	49.71
+Tanvald	15.31	50.74
+Petřvald	18.39	49.83
+Benátky nad Jizerou	14.82	50.29
+Letovice	16.57	49.55
+Kravaře	18.00	49.93
+Rychvald	18.38	49.87
+Staré Město	17.43	49.08
+Blatná	13.88	49.42
+Mimoň	14.72	50.66
+Vodňany	14.18	49.15
+Dubňany	17.09	48.92
+Český Brod	14.86	50.07
+Veselí nad Lužnicí	14.70	49.18
+Hronov	16.18	50.48
+Železný Brod	15.25	50.64
+Hořovice	13.90	49.84
+Kojetín	17.30	49.35
+Bučovice	17.00	49.15
+Vratimov	18.31	49.77
+Přeštice	13.33	49.57
+Týniště nad Orlicí	16.08	50.15
+Holice	15.99	50.07
+Podbořany	13.41	50.23
+Vítkov	17.75	49.77
+Letohrad	16.50	50.04
+Kostelec nad Orlicí	16.21	50.12
+Fulnek	17.90	49.71
+Žamberk	16.47	50.09
+Vrbno pod Pradědem	17.38	50.12
+Chrastava	14.97	50.82
+Moravský Krumlov	16.31	49.05
+Ledeč nad Sázavou	15.28	49.70
+Třešť	15.48	49.29
+Úpice	16.02	50.51
+Lomnice nad Popelkou	15.37	50.53
+Roztoky	14.40	50.16
+Slavkov u Brna	16.88	49.15
+Hustopeče	16.74	48.94
+Strážnice	17.32	48.90
+Telč	15.45	49.18
+Horní Slavkov	12.81	50.14
+Králův Dvůr	14.03	49.95
+Jablunkov	18.76	49.58
+Dobřany	13.29	49.65
+Jilemnice	15.51	50.61
+Bechyně	14.47	49.30
+Horažďovice	13.70	49.32
+Šluknov	14.45	51.00
+Třebechovice pod Orebem	15.99	50.20
+Luhačovice	17.76	49.10
+Stochov	13.96	50.15
+Česká Kamenice	14.42	50.80
+Šenov	18.38	49.79
+Milovice	14.89	50.23
+Planá	12.74	49.87
+Skuteč	16.00	49.84
+Zubří	18.09	49.47
+Česká Skalice	16.04	50.39
+Františkovy Lázně	12.35	50.12
+Habartov	12.55	50.18
+Jílové	14.10	50.76
+Chlumec nad Cidlinou	15.46	50.15
+Rosice	16.39	49.18
+Hradec nad Moravicí	17.88	49.87
+Valašské Klobouky	18.01	49.14
+Náměšť nad Oslavou	16.16	49.21
+Chropyně	17.36	49.36
+Týnec nad Sázavou	14.59	49.83
+Kunovice	17.47	49.04
+Pacov	15.00	49.47
+Kynšperk nad Ohří	12.53	50.12
+Nové Strašecí	13.90	50.15
+Bystřice	18.72	49.64
+Nýrsko	13.14	49.29
+Doksy	14.66	50.56
+Protivín	14.22	49.20
+Rousínov	16.88	49.20
+Polná	15.72	49.49
+Kdyně	13.04	49.39
+Osek	13.69	50.62
+Zruč nad Sázavou	15.11	49.74
+Postoloprty	13.70	50.36
+Černošice	14.32	49.96
+Hostivice	14.26	50.08
+Horšovský Týn	12.94	49.53
+Meziboři	13.60	50.62
+Petrovice u Karviné	18.55	49.90
+Adamov	16.65	49.30
+Bělá pod Bezdězem	14.80	50.50
+Velká Bíteš	16.23	49.29
+Heřmanův Městec	15.66	49.95
+Úvaly	14.73	50.07
+Hostinné	15.72	50.54
+Vamberk	16.29	50.12
+Bojkovice	17.81	49.04
+Králíky	16.76	50.08
+Dolní Lutyně	18.43	49.90
+Trhové Sviny	14.64	48.84
+Hluboká nad Vltavou	14.43	49.05
+Holýšov	13.10	49.59
+Třemošná	13.39	49.82
+Ludgeřovice	18.24	49.89
+Oslavany	16.34	49.12
+Uherský Ostroh	17.39	48.99
+Vizovice	17.85	49.22
+Vracov	17.21	48.98
+Horní Suchá	18.48	49.80
+Horní Bříza	13.36	49.84
+Votice	14.64	49.64
+Odolena Voda	14.41	50.23
+Hlubočky	17.39	49.62
+Zlaté Hory	17.40	50.26
+Cvikov	14.63	50.78
+Hluk	17.53	48.99
+Bakov nad Jizerou	14.94	50.48
+Pohořelice	16.52	48.98
+Starý Plzenec	13.47	49.70
+Pečky	15.03	50.09
+Police nad Metují	16.23	50.54
+Bzenec	17.27	48.97
+Dolní Benešov	18.11	49.92
+Jemnice	15.57	49.02
+Rožmitál pod Třemšínem	13.86	49.60
+Bolatice	18.08	49.95
+Mníšek pod Brdy	14.26	49.87
+Jaroměřice nad Rokytnou	15.89	49.09
+Chlumec	13.94	50.70
+Velké Opatovice	16.68	49.61
+Kamenice nad Lipou	15.08	49.30
+Horní Těrlicko	18.48	49.75
+Stráž pod Ralskem	14.80	50.70
+Volary	13.89	48.91
+Nová Role	12.78	50.27
+Benešov nad Ploučnicí	14.31	50.74
+Bor	12.78	49.71
+Velešín	14.46	48.83
+Albrechtice	18.52	49.79
+Slatiňany	15.81	49.92
+Ratíškovice	17.17	48.92
+Bystřice	14.67	49.73
+Lišov	14.61	49.02
+Mosty u Jablunkova	18.75	49.53
+Kamenický Šenov	14.47	50.77
+Přibyslav	15.74	49.58
+Jiříkov	14.57	51.00
+Vendryně	18.71	49.67
+Nové Město pod Smrkem	15.23	50.92
+Blovice	13.54	49.58
+Zbýšov	16.35	49.16
+Větřní	14.29	48.77
+Modřice	16.60	49.12
+Kosmonosy	14.93	50.44
+Dětmarovice	18.46	49.89
+Zdice	13.98	49.91
+Návsí u Jablunkova	18.76	49.59
+Strání	17.71	48.90
+Sázava	14.90	49.87
+Klimkovice	18.13	49.79
+Paskov	18.29	49.73
+Brtnice	15.68	49.31
+Lázně Bělohrad	15.58	50.43
+Borovany	14.64	48.90
+Lom u Mostu	13.66	50.59
+Toužim	12.99	50.06
+Velké Bílovice	16.89	48.85
+Lanžhot	16.97	48.72
+Jablonné v Podještědí	14.76	50.77
+Břidličná	17.37	49.91
+Krásná Lípa	13.36	50.48
+Nepomuk	13.58	49.49
+Krásná Lípa	14.51	50.91
+Březnice	13.95	49.56
+Suchdol nad Lužnicí	14.88	48.89
+Valtice	16.75	48.74
+Zliv	14.37	49.07
+Mutěnice	17.03	48.90
+Město Albrechtice	17.57	50.16
+Libochovice	14.04	50.41
+Brušperk	18.22	49.70
+Rájec-Jestřebí	16.64	49.41
+Žacléř	15.91	50.66
+Hanušovice	16.94	50.08
+Fryšták	17.68	49.29
+Stod	13.16	49.64
+Kralovice	13.49	49.98
+Desná	15.30	50.76
+Unhošť	14.13	50.09
+České Velenice	14.96	48.77
+Jílové u Prahy	14.49	49.90
+Smržovka	15.25	50.74
+Rotava	12.57	50.30
+Štramberk	18.12	49.59
+Nová Bystřice	15.10	49.02
+Moravský Beroun	17.44	49.79
+Ostrožská Nová Ves	17.44	49.00
+Rudná	14.23	50.04
+Rohatec	17.18	48.88
+Háj ve Slezsku	18.10	49.90
+Postřelmov	16.91	49.91
+Štěpánov	17.22	49.68
+Štěpánov	16.92	50.16
+Rokytnice nad Jizerou	15.43	50.73
+Nivnice	17.65	48.97
+Lázně Bohdaneč	15.68	50.08
+Třemošnice	15.58	49.87
+Vejprty	13.03	50.49
+Kostelec nad Černými Lesy	14.86	49.99
+Kobeřice	18.05	49.99
+Libčice nad Vltavou	14.36	50.20
+Chvaletice	15.42	50.03
+Baška	18.37	49.65
+Jesenice	14.51	49.97
+Loket	12.75	50.19
+Hrušovany nad Jevišovkou	16.40	48.83
+Lutín	17.14	49.56
+Volyně	13.89	49.17
+Chrast	15.93	49.90
+Červená Voda	16.74	50.04
+Opočno	16.11	50.27
+Budišov nad Budišovkou	17.63	49.80
+Bludov	16.93	49.94
+Velká nad Veličkou	17.52	48.88
+Jablonné nad Orlicí	16.60	50.03
+Jáchymov	12.93	50.36
+Planá nad Lužnicí	14.70	49.35
+Smiřice	15.87	50.30
+Loštice	16.93	49.74
+Sezemice	15.85	50.07
+Štěpánkovice	18.04	49.96
+Sadská	14.99	50.14
+Žirovnice	15.19	49.25
+Velké Pavlovice	16.82	48.90
+Židlochovice	16.62	49.04
+Vnorovy	17.35	48.93
+Vrdy	15.47	49.92
+Uhlířské Janovice	15.06	49.88
+Kaznějov	13.38	49.89
+Kostelec nad Labem	14.59	50.23
+Vlčnov	17.95	49.58
+Vlčnov	17.58	49.01
+Klášter	12.88	49.97
+Dobrá	18.41	49.67
+Staňkov	13.07	49.55
+Rtyně v Podkrkonoší	16.07	50.51
+Miroslav	16.31	48.95
+Teplá	12.86	49.98
+Kamenice	14.58	49.90
+Rapotín	17.03	50.01
+Terezín	14.15	50.51
+Javorník	17.00	50.39
+Dolní Němčí	17.59	48.97
+Dobrovice	14.96	50.37
+Hrušovany u Brna	16.59	49.04
+Velvary	14.24	50.28
+Konice	16.89	49.59
+Karolinka	18.24	49.35
+Městec Králové	15.30	50.21
+Velká Bystřice	17.37	49.59
+Řevnice	14.24	49.91
+Slušovice	17.80	49.25
+Koryčany	17.16	49.11
+Hrádek	13.65	49.71
+Jevíčko	16.71	49.63
+Ivanovice na Hané	17.09	49.31
+Dobřichovice	14.27	49.93
+Podivín	16.85	48.83
+Trmice	13.99	50.64
+Velké Losiny	17.04	50.03
+Dolní Bojanovice	17.03	48.86
+Kozlovice	18.26	49.59
+Kostelec na Hané	17.06	49.51
+Veverská Bítýška	16.44	49.28
+Březová	12.65	50.15
+Raspenava	15.11	50.90
+Žlutice	13.16	50.09
+Zákupy	14.65	50.68
+Zašová	18.04	49.47
+Meziměstí	16.24	50.62
+Mladá Vožice	14.81	49.53
+Velké Hamry	15.32	50.71
+Hejnice	15.18	50.88
+Palkovice	18.32	49.63
+Lužice	17.07	48.84
+Mikulovice	17.32	50.30
+Netolice	14.20	49.05
+Ždánice	17.03	49.07
+Počátky	15.24	49.26
+Nový Hrozenkov	18.20	49.34
+Nový Malín	17.03	49.94
+Slavonice	15.35	49.00
+Košťany	13.76	50.66
+Český Dub	15.00	50.66
+Rajhrad	16.60	49.09
+Chotěšov	13.20	49.65
+Nové Sedlo	12.74	50.21
+Úštěk	14.34	50.58
+Hodkovice nad Mohelkou	15.09	50.67
+Velké Karlovice	18.28	49.36
+Golčův Jeníkov	15.48	49.82
+Kunštát	16.52	49.51
+Obrnice	13.70	50.50
+Vyšší Brod	14.31	48.62
+Vejprnice	13.28	49.73
+Zbiroh	13.77	49.86
+Kelč	17.82	49.48
+Mokrá Hora	16.59	49.26
+Čerčany	14.70	49.85
+Tovačov	17.29	49.43
+Bílovice nad Svitavou	16.67	49.25
+Luže	16.03	49.89
+Nové Hrady	14.78	48.79
+Luka nad Jihlavou	15.70	49.37
+Jedovnice	16.76	49.34
+Střelice	16.50	49.15
+Libušín	14.05	50.17
+Česká Ves	17.23	50.26
+Bohušovice nad Ohří	14.15	50.49
+Dolní Dobrouč	16.50	49.99
+Hať	18.24	49.95
+Spálené Poříčí	13.61	49.61
+Plasy	13.39	49.93
+Čejkovice	16.94	48.91
+Luby	12.41	50.25
+Moravská Nová Ves	17.01	48.80
+Křemže	14.31	48.90
+Štítná nad Vláří	17.98	49.07
+Ruda nad Moravou	16.88	49.98
+Buchlovice	17.34	49.09
+Tlučná	13.24	49.72
+Sobotín	17.09	50.01
+Tlumačov	17.50	49.25
+Studená	15.29	49.19
+Rokytnice v Orlických Horách	16.47	50.16
+Horní Benešov	17.60	49.97
+Stará Ves nad Ondřejnicí	18.19	49.73
+Nová Včelnice	15.07	49.24
+Strašice	13.76	49.74
+Kryry	13.43	50.17
+Komárov	13.86	49.81
+Horní Bečva	18.29	49.43
+Mořkov	18.06	49.54
+Vřesina	18.13	49.82
+Starý Jičín	17.96	49.58
+Zastávka	16.36	49.19
+Dolní Kounice	16.46	49.07
+Bohuňovice	17.29	49.66
+Batelov	15.39	49.31
+Plumlov	17.02	49.47
+Rudolfov	14.54	48.99
+Chlumčany	13.31	49.63
+Mikulášovice	14.36	50.97
+Ořechov	16.52	49.11
+Halenkov	18.15	49.32
+Dobšice	16.08	48.85
+Neveklov	14.53	49.75
+Lednice	16.80	48.80
+Fryčovice	18.22	49.67
+Hovězí	18.06	49.30
+Proboštov	13.84	50.67
+Chabařovice	13.94	50.67
+Ostravice	18.39	49.54
+Líně	13.26	49.69
+Buštěhrad	14.19	50.16
+Kvasice	17.47	49.24
+Horní Planá	14.03	48.77
+Dolní Bousov	15.13	50.44
+Velké Poříčí	16.19	50.46
+Sobotka	15.18	50.47
+Hranice	12.18	50.30
+Mnichovice	14.71	49.94
+Dolní Černilov	15.96	50.26
+Psáry	14.51	49.94
+Valašská Bystřice	18.11	49.42
+Boršice	17.35	49.06
+Mirošov	13.66	49.69
+Černilov	15.92	50.26
+Hovorany	16.99	48.95
+Mladé Buky	15.83	50.61
+Zlonice	14.09	50.29
+Kopidlno	15.27	50.33
+Klobouky	16.86	49.00
+Drnovice	16.95	49.28
+Povrly	14.16	50.67
+Opatovice nad Labem	15.79	50.15
+Svoboda nad Úpou	15.82	50.63
+Horoměřice	14.34	50.13
+Šardice	17.03	48.96
+Novosedlice	13.82	50.66
+Moravský Písek	17.33	48.99
+Šťáhlavy	13.50	49.68
+Ledenice	14.62	48.93
+Chlum u Třeboně	14.93	48.96
+Nechanice	15.63	50.24
+Staré Nechanice	15.62	50.24
+Velká Hleďsebe	12.67	49.96
+Dolany	17.32	49.65
+Rudník	15.73	50.60
+Vacenovice	17.17	48.95
+Borohrádek	16.09	50.10
+Čeladná	18.34	49.55
+Velký Osek	15.19	50.10
+Velký Týnec	17.33	49.55
+Prušánky	16.98	48.83
+Tuchlovice	13.99	50.14
+Jince	13.98	49.79
+Rakvice	16.81	48.86
+Chýnov	14.81	49.41
+Trojanovice	18.24	49.52
+Peruc	13.96	50.34
+Horka nad Moravou	17.21	49.64
+Solnice	16.24	50.20
+Proseč	16.12	49.81
+Píšť	18.19	49.98
+Železná Ruda	13.24	49.14
+Bánov	17.72	48.99
+Němčice nad Hanou	17.21	49.34
+Plesná	12.35	50.22
+Bečov	13.72	50.45
+Kardašova Řečice	14.85	49.18
+Vikýřovice	17.01	49.98
+Kobylí	16.89	48.93
+Břasy	13.58	49.84
+Zdounky	17.32	49.23
+Staré Město	16.95	50.16
+Milín	14.05	49.63
+Janovice nad Úhlavou	13.22	49.35
+Štíty	16.77	49.96
+Tvrdonice	16.99	48.76
+Blučina	16.64	49.05
+Hošťálková	17.87	49.35
+Stará Paka	15.49	50.51
+Velim	15.11	50.06
+Hrob	13.73	50.66
+Všetaty	14.59	50.28
+Okříšky	15.77	49.25
+Pozořice	16.79	49.21
+Jistebnice	14.53	49.49
+Průhonice	14.55	50.00
+Jablůnka	17.95	49.38
+Kamenný Újezd	14.45	48.90
+Kunčice pod Ondřejníkem	18.26	49.55
+Troubky	17.35	49.43
+Velký Šenov	14.37	50.99
+Bochov	13.05	50.15
+Brodek u Přerova	17.34	49.48
+Jablonec nad Jizerou	15.43	50.70
+Lešná	17.93	49.52
+Budyně nad Ohří	14.13	50.40
+Dolní Újezd	16.25	49.83
+Horní Jiřetín	13.55	50.57
+Šitbořice	16.78	49.01
+Velké Březno	14.14	50.66
+Loučovice	14.26	48.62
+Skalná	12.36	50.17
+Loučná nad Desnou	17.09	50.07
+Dolní Poustevna	14.29	50.98
+Milotice	17.14	48.96
+Polešovice	17.34	49.03
+Veřovice	18.11	49.54
+Nýdek	18.76	49.66
+Vranovice	16.61	48.97
+Doudleby nad Orlicí	16.26	50.11
+Velké Popovice	14.64	49.92
+Hukvaldy	18.22	49.62
+Vrané nad Vltavou	14.38	49.94
+Dobronín	15.65	49.48
+Měřín	15.88	49.39
+Oloví	12.56	50.25
+Žebrák	13.90	49.88
+Žandov	14.40	50.71
+Staříč	18.27	49.69
+Klecany	14.41	50.18
+Černá Hora	16.58	49.41
+Dolní Roveň	15.97	50.03
+Hrochův Týnec	15.91	49.96
+Jeseník nad Odrou	17.91	49.61
+Vroutek	13.38	50.18
+Zbůch	13.23	49.68
+Mikulčice	17.05	48.82
+Dalovice	12.90	50.25
+Stráž nad Nisou	15.03	50.79
+Lidečko	18.05	49.20
+Náměšť na Hané	17.07	49.60
+Týnec nad Labem	15.36	50.04
+Horní Cerekev	15.33	49.32
+Kostice	16.98	48.75
+Černovice	14.96	49.37
+Krmelín	18.24	49.73
+Bystřany	13.86	50.63
+Křižanov	16.11	49.39
+Lysice	16.54	49.45
+Senice na Hané	17.09	49.62
+Troubsko	16.51	49.17
+Bělá nad Radbuzou	12.72	49.59
+Horní Jelení	16.08	50.05
+Kunín	17.99	49.63
+Bukovany	12.57	50.17
+Kozmice	18.16	49.91
+Libiš	14.50	50.27
+Lužná	13.77	50.12
+Dolní Bečva	18.19	49.45
+Teplice nad Metují	16.17	50.59
+Troubelice	17.08	49.82
+Horní Branná	15.57	50.61
+Dašice	15.91	50.03
+Heřmanova Huť	13.10	49.71
+Chodová Planá	12.73	49.89
+Dolní Břežany	14.46	49.96
+Smečno	14.04	50.19
+Hrotovice	16.06	49.11
+Nový Knín	14.29	49.79
+Město Touškov	13.25	49.78
+Písek	18.80	49.56
+Kouřim	14.98	50.00
+Libouchec	14.04	50.76
+Lhenice	14.15	48.99
+Raškovice	18.47	49.62
+Stonava	18.53	49.82
+Strážná	17.13	49.83
+Pěnčín	15.24	50.69
+Markvartovice	18.24	49.91
+Šumice	17.72	49.03
+Zásmuky	15.03	49.95
+Sokolnice	16.72	49.11
+Kamenice	15.78	49.37
+Olešnice	16.42	49.56
+Babice	17.48	49.12
+Dubá	14.54	50.54
+Hrádek	18.74	49.62
+Radnice	13.61	49.86
+Hustopeče Nad Bečvou	17.87	49.53
+Doubrava	18.48	49.86
+Pchery	14.12	50.19
+Horní Sloupnice	16.34	49.92
+Vinařice	14.09	50.18
+Křenovice	16.83	49.14
+Petřvald	18.16	49.71
+Studenec	15.55	50.55
+Dolní Sloupnice	16.29	49.93
+Lukov	17.73	49.29
+Třebenice	13.99	50.48
+Hroznětín	12.87	50.31
+Ratiboř	17.91	49.37
+Dolní Dunajovice	16.59	48.85
+Jalubí	17.43	49.12
+Poběžovice	12.80	49.51
+Moravany	15.94	50.00
+Malšice	14.58	49.36
+Říčany	16.39	49.21
+Halenkovice	17.47	49.17
+Chrást	13.49	49.79
+Harrachov	15.43	50.77
+Svitávka	16.60	49.50
+Drahanovice	17.08	49.58
+Hodslavice	18.02	49.54
+Janovice	18.41	49.62
+Spytihněv	17.50	49.14
+Seč	15.66	49.85
+Slavkov	17.84	49.92
+Bystré	16.35	49.63
+Brandýsek	14.16	50.19
+Drnholec	16.49	48.86
+Velké Hoštice	17.97	49.94
+Vlachovo Březí	13.96	49.08
+Košťálov	15.40	50.57
+Prostřední Bečva	18.25	49.44
+Jesenice	13.47	50.10
+Lomnice nad Lužnicí	14.72	49.08
+Lány	13.95	50.12
+Mirovice	14.04	49.52
+Měnín	16.69	49.08
+Velké Němčice	16.67	48.99
+Horní Bludovice	18.44	49.75
+Plánice	13.47	49.39
+Hodonice	16.16	48.84
+Libáň	15.22	50.38
+Rožďalovice	15.17	50.30
+Lázně Kynžvart	12.62	50.01
+Ronov nad Doubravou	15.53	49.89
+Chvalčov	17.71	49.39
+Předměřice nad Labem	15.82	50.26
+Lučany nad Nisou	15.22	50.74
+Bílovice	17.55	49.10
+Ostrožská Lhota	17.47	48.98
+Veltrusy	14.33	50.27
+Čebín	16.48	49.31
+Bělotín	17.81	49.59
+Křížová	15.85	49.69
+Stěžery	15.75	50.22
+Zborovice	17.28	49.25
+Červené Pečky	15.21	49.98
+Zdíkov	13.70	49.08
+Francova Lhota	18.11	49.20
+Zeleneč	14.66	50.13
+Vidče	18.09	49.44
+Častolovice	16.18	50.13
+Velké Heraltice	17.73	49.97
+Kamenné Žehrovice	14.02	50.13
+České Meziříčí	16.04	50.29
+Velká Polom	18.09	49.86
+Bartošovice	18.05	49.67
+Malé Svatoňovice	16.05	50.53
+Tichá	18.22	49.57
+Hradec nad Svitavou	16.48	49.71
+Hazlov	12.27	50.16
+Švihov	13.28	49.48
+Horní Moštěnice	17.46	49.41
+Řepiště	18.32	49.73
+Pustiměř	17.03	49.32
+Chotoviny	14.68	49.48
+Svatava	12.63	50.19
+Smržice	17.11	49.51
+Želetava	15.67	49.14
+Dřevohostice	17.59	49.43
+Zlechov	17.38	49.07
+Loděnice	14.16	49.99
+Kašperské Hory	13.56	49.14
+Vrbátky	17.20	49.51
+Starý Kolín	15.29	50.01
+Bohuslavice	18.13	49.94
+Horní Stropnice	14.74	48.76
+Hrdějovice	14.48	49.02
+Lipov	17.46	48.90
+Medlov	17.06	49.79
+Březolupy	17.58	49.12
+Tršice	17.42	49.54
+Chyňava	14.07	50.03
+Nižbor	14.00	50.00
+Topolná	17.54	49.12
+Bohutín	13.94	49.66
+Václavovice	18.37	49.76
+Lubenec	13.31	50.13
+Štoky	15.59	49.50
+Březí	16.57	48.82
+Stařeč	15.83	49.20
+Svratka	16.03	49.71
+Všestary	15.76	50.26
+Metylovice	18.34	49.61
+Šilheřovice	18.27	49.93
+Vlachovice	17.94	49.12
+Nasavrky	15.80	49.84
+Smidary	15.48	50.29
+Prachovice	15.63	49.89
+Březová nad Svitavou	16.52	49.64
+Dvorce	17.55	49.83
+Nedakonice	17.38	49.03
+Strančice	14.68	49.95
+Jindřichov	17.52	50.25
+Včelná	14.45	48.92
+Městečko Trnávka	16.73	49.71
+Hnojník	18.54	49.68
+Žabčice	16.60	49.01
+Cerhenice	15.07	50.07
+Hostomice	14.05	49.83
+Bouzov	16.89	49.70
+Hostěradice	16.26	48.95
+Dub nad Moravou	17.28	49.48
+Holoubkov	13.69	49.78
+Kunžak	15.19	49.12
+Litvínovice	14.45	48.96
+Lelekovice	16.58	49.29
+Valdice	15.38	50.46
+Dolní Bukovsko	14.58	49.17
+Hošťka	14.34	50.49
+Oskava	17.13	49.90
+Kněžmost	15.04	50.49
+Plaňany	15.03	50.05
+Čkyně	13.83	49.12
+Šestajovice	14.68	50.11
+Brumovice	17.75	50.02
+Vrbice	18.32	49.88
+Jistebník	18.13	49.75
+Tišice	14.55	50.27
+Valdice	15.41	50.58
+Slatinice	17.10	49.56
+Kněžice	15.67	49.27
+Chřibská	14.48	50.86
+Luštěnice	14.94	50.32
+Předklášteří	16.40	49.35
+Všenory	14.30	49.93
+Božice	16.29	48.84
+Brandýs nad Orlicí	16.29	50.00
+Kovářov	14.28	49.52
+Zaječí	16.77	48.87
+Nedašov	18.07	49.11
+Dolní Bohdíkov	16.90	50.01
+Kralice na Hané	17.18	49.46
+Velemín	13.98	50.54
+Náklo	17.13	49.65
+Vidnava	17.19	50.37
+Dýšina	13.49	49.78
+Mohelno	16.19	49.11
+Černčice	13.85	50.36
+Rokytnice	17.39	49.47
+Kladruby	12.98	49.71
+Letonice	16.96	49.18
+Žihle	13.38	50.04
+Mšeno	14.63	50.44
+Otnice	16.81	49.09
+Čechtice	15.05	49.62
+Hrušky	16.97	48.79
+Žitenice	14.16	50.56
+Brněnec	16.52	49.63
+Liptál	17.92	49.29
+Řevničov	13.81	50.18
+Bavorov	14.08	49.12
+Liběšice	14.29	50.57
+Štěnovice	13.40	49.67
+Strmilov	15.20	49.16
+Moravský Žižkov	16.93	48.83
+Pustá Polom	18.00	49.85
+Dřiteň	14.35	49.14
+Ropice	18.61	49.71
+Kolinec	13.44	49.30
+Grygov	17.31	49.54
+Mýto	13.73	49.79
+Horní Lideč	18.06	49.18
+Rybitví	15.70	50.06
+Zbraslavice	15.18	49.81
+Štěchovice	14.41	49.85
+Kožlany	13.54	49.99
+Vacov	13.73	49.14
+Dolní Čermná	16.56	49.98
+Křešice	14.21	50.52
+Šakvice	16.71	48.90
+Ostroměř	15.55	50.37
+Divišov	14.88	49.79
+Ostopovice	16.55	49.16
+Hevlín	16.38	48.75
+Holasovice	17.81	50.00
+Jirny	14.70	50.12
+Opařany	14.48	49.40
+Bukovec	18.83	49.55
+Hřebeč	14.16	50.14
+Přimda	12.67	49.67
+Řečany nad Labem	15.48	50.04
+Vysoké nad Jizerou	15.40	50.69
+Petrovice	14.34	49.55
+Červenka	17.08	49.72
+Mostek	15.70	50.49
+Brniště	14.70	50.73
+Oldřišov	17.96	49.99
+Petrov	17.28	48.88
+Nezvěstice	13.52	49.64
+Krouna	16.03	49.77
+Sviadnov	18.33	49.69
+Křinec	15.14	50.26
+Zadní Mostek	15.70	50.50
+Kvasiny	16.26	50.21
+Lužec nad Vltavou	14.40	50.32
+Bílá Třemešná	15.74	50.44
+Sepekov	14.42	49.43
+Zaječov	13.84	49.77
+Újezd	17.18	49.76
+Husinec	13.99	49.05
+Dolní Rychnov	12.65	50.16
+Lichnov (o. Nový Jičín)	18.17	49.56
+Vřesina	18.19	49.95
+Žulová	17.10	50.31
+Nedvědice	16.33	49.46
+Stěbořice	17.81	49.94
+Dobroměřice	13.79	50.37
+Valašská Polanka	18.00	49.26
+Sedlnice	18.09	49.66
+Strážov	13.25	49.30
+Frymburk	14.17	48.66
+Rosice	15.95	49.92
+Velehrad	17.39	49.11
+Čížkovice	14.03	50.48
+Žiželice	15.39	50.13
+Hrádek	13.50	49.26
+Hradištko	14.41	49.87
+Kasejovice	13.74	49.46
+Kovářská	13.05	50.44
+Višňova	15.02	50.97
+Abertamy	12.82	50.37
+Chuchelná	18.12	49.99
+Hlohovec	16.76	48.77
+Zdiby	14.45	50.17
+Mostkovice	17.05	49.47
+Nelahozeves	14.30	50.26
+Libice nad Cidlinou	15.18	50.13
+Dolní Lhota	18.09	49.84
+Březová	17.87	49.79
+Věrovany	17.29	49.46
+Habry	15.48	49.76
+Určice	17.07	49.43
+Špindlerův Mlýn	15.61	50.73
+Veltruby	15.18	50.07
+Lomnice	16.41	49.40
+Hostouň	12.77	49.56
+Dolní Beřkovice	14.45	50.39
+Lenešice	13.77	50.38
+Bořetice	16.85	48.91
+Mukařov	14.74	49.99
+Hýskov	14.05	49.99
+Telnice	16.72	49.10
+Ševětín	14.57	49.10
+Otice	17.87	49.92
+Milíkov	18.72	49.59
+Kájov	14.26	48.81
+Líbeznice	14.49	50.19
+Přáslavice	17.38	49.59
+Moravany	16.58	49.15
+Želešice	16.58	49.12
+Katovice	13.83	49.27
+Dolní Studénky	16.97	49.94
+Nezamyslice	17.17	49.33
+Příšovice	15.08	50.58
+Otaslavice	17.07	49.39
+Tečovice	17.59	49.22
+Vápenná	17.10	50.28
+Klenčí pod Čerchovem	12.81	49.43
+Herálec	15.99	49.69
+Velký Beranov	15.67	49.41
+Přemyslovice	16.96	49.56
+Rovensko pod Troskami	15.26	50.54
+Žleby	15.49	49.89
+Velká Dobrá	14.07	50.11
+Sedliště	18.37	49.72
+Bernartice	14.38	49.37
+Trhový Štěpánov	15.01	49.71
+Benešov nad Černou	14.63	48.73
+Dambořice	16.92	49.04
+Křepice	16.72	49.00
+Pecka	15.61	50.48
+Hroznová Lhota	17.42	48.91
+Černožice	15.87	50.32
+Šanov	16.38	48.80
+Dlouhá Třebová	16.42	49.94
+Jaroslavice	16.23	48.76
+Pyšely	14.68	49.88
+Poniklá	15.46	50.66
+Leština	16.93	49.87
+Staré Křečany	14.50	50.95
+Jaroměřice	16.75	49.63
+Hostomice	13.81	50.59
+Manětín	13.23	49.99
+Nové Veselí	15.91	49.52
+Blížkovice	15.83	49.00
+Dolní Dvořiště	14.45	48.66
+Doloplazy	17.41	49.57
+Bořitov	16.59	49.43
+Čejč	16.97	48.95
+Nosislav	16.65	49.01
+Strunkovice nad Blanicí	14.06	49.08
+Provodov-Šonov	16.11	50.39
+Vladislav	15.99	49.21
+Příkazy	17.14	49.64
+Doubravice nad Svitavou	16.63	49.44
+Ráječko	16.64	49.39
+Stachy	13.67	49.10
+Tasovice	16.16	48.84
+Březno	13.42	50.40
+Sedlice	14.39	48.77
+Čelechovice na Hané	17.09	49.52
+Sedlice	13.94	49.38
+Staré Hradiště	15.78	50.07
+Brantice	17.63	50.06
+Potštát	17.65	49.64
+Město Libavá	17.52	49.72
+Těšetice	17.13	49.59
+Zbraslav	16.29	49.22
+Darkovice	18.22	49.94
+Okrouhlice	15.49	49.63
+Chroustovice	15.99	49.96
+Jimramov	16.23	49.64
+Prusinovice	17.59	49.38
+Hudlice	13.97	49.96
+Sudoměřice	17.26	48.87
+Miřetice	15.88	49.84
+Staré Město	18.36	49.67
+Dolní Žandov	12.55	50.02
+Rajhradice	16.63	49.09
+Újezd	17.91	49.17
+Hněvotín	17.18	49.57
+Šatov	16.01	48.79
+Dolní Podluží	14.60	50.88
+Hovorčovice	14.52	50.18
+Poříčany	14.92	50.11
+Kunčina	16.63	49.79
+Radonice	13.28	50.30
+Hartmanice	13.45	49.17
+Pozlovice	17.77	49.13
+Kosova Hora	14.47	49.65
+Janov nad Nisou	15.17	50.77
+Úsov	17.01	49.80
+Sudkov	16.95	49.92
+Hrabyně	18.05	49.88
+Moravičany	16.96	49.76
+Lučina	18.45	49.72
+Žďár	15.08	50.54
+Polepy	14.26	50.51
+Davle	14.40	49.89
+Obecnice	13.95	49.72
+Dolní Cerekev	15.46	49.34
+Štítina	18.01	49.91
+Braňany	13.70	50.54
+Byšice	14.61	50.31
+Kačice	13.99	50.16
+Mistřice	17.54	49.09
+Zátor	17.59	50.03
+Budišov	16.00	49.27
+Podolí	16.72	49.19
+Jevišovice	15.99	48.99
+Novosedly	16.49	48.84
+Paseka	17.22	49.80
+Chvalšiny	14.21	48.85
+Osek	13.59	49.78
+Tvarožná	16.77	49.19
+Stará Huť	14.20	49.78
+Borek	14.50	49.02
+Doksy	14.05	50.12
+Těšany	16.77	49.04
+Nesovice	17.08	49.15
+Želiv	15.22	49.53
+Bechlín	14.34	50.42
+Radomyšl	13.93	49.32
+Mrákov	12.95	49.40
+Dolní Životice	17.78	49.90
+Vestec	14.50	49.98
+Benecko	15.55	50.67
+Dubné	14.36	48.98
+Horní Počaply	14.39	50.42
+Kout na Šumavě	13.00	49.40
+Moutnice	16.74	49.05
+Traplice	17.44	49.13
+Dolní Újezd	17.54	49.55
+Drásov	16.48	49.33
+Lomnice	12.63	50.21
+Višňové	16.15	48.98
+Samotíšky	17.33	49.63
+Březnice	17.66	49.19
+Církvice	15.34	49.95
+Osoblaha	17.72	50.28
+Lipůvka	16.55	49.34
+Malonty	14.58	48.69
+Mníšek	15.06	50.83
+Vintířov	12.72	50.23
+Drnovice	16.54	49.47
+Postřekov	12.81	49.46
+Řehlovice	13.95	50.61
+Karlovice	17.45	50.11
+Velké Svatoňovice	16.03	50.53
+Kamenný Přívoz	14.50	49.86
+Opatov	16.50	49.83
+Vrbice	16.90	48.92
+Lukavec	14.99	49.57
+Postupice	14.78	49.73
+Komorní Lhotka	18.53	49.66
+Měčín	13.40	49.48
+Trnava	17.84	49.30
+Merklín	12.86	50.33
+Radiměř	16.44	49.70
+Tupesy	17.37	49.08
+Býšť	15.91	50.13
+Mirotice	14.04	49.43
+Zvole	14.42	49.93
+Krumvíř	16.91	48.99
+Dolní Loućky	16.36	49.36
+Dobřív	13.69	49.72
+Pilníkov	15.82	50.53
+Radslavice	17.52	49.48
+Březová	17.74	48.93
+Machov	16.28	50.50
+Olšany	16.86	49.97
+Zabrušany	13.79	50.60
+Srubec	14.54	48.95
+Velké Přílepy	14.31	50.16
+Vrbovec	16.10	48.80
+Kokory	17.38	49.49
+Sedlec	15.29	49.96
+Nová Cerekev	15.12	49.42
+Osek nad Bečvou	17.53	49.51
+Černošín	12.88	49.82
+Železnice	15.38	50.47
+Ptení	16.96	49.51
+Rouchovany	16.11	49.07
+Únanov	16.06	48.90
+Bílá Lhota	16.98	49.71
+Popovice	17.53	49.05
+Radvanice	16.06	50.57
+Kněžpole	17.52	49.10
+Lichnov	17.63	50.01
+Majetín	17.33	49.50
+Ondřejov	14.78	49.90
+Lochovice	13.98	49.85
+Mokré Lazce	18.03	49.90
+Bystřec	16.62	50.01
+Kněždub	17.40	48.89
+Měšice	14.52	50.20
+Verneřice	14.30	50.66
+Dubicko	16.96	49.83
+Loučeň	15.02	50.29
+Skrbeň	17.18	49.64
+Chyšky	14.43	49.52
+Herálec	15.46	49.53
+Ostrov u Macochy	16.76	49.38
+Suchá Loz	17.71	48.97
+Plavy	15.32	50.70
+Protivanov	16.84	49.48
+Blažovice	16.79	49.17
+Hvozdná	17.75	49.25
+Bohdalov	15.88	49.48
+Bošovice	16.84	49.05
+Chlebičov	17.97	49.96
+Velký Újezd	17.48	49.58
+Jarošov nad Nežárkou	15.07	49.19
+Malá Skála	15.20	50.65
+Přerov nad Labem	14.83	50.16
+Lukavice	16.48	50.06
+Suchdol	15.17	49.95
+Viničné Šumice	16.83	49.21
+Albrechtice nad Orlicí	16.06	50.14
+Písečná	17.25	50.27
+Meclov	12.88	49.51
+Třebotov	14.29	49.97
+Všemina	17.88	49.28
+Netvořice	14.52	49.82
+Skuhrov nad Bělou	16.29	50.23
+Záhorovice	17.78	49.02
+Stráž	12.78	49.67
+Ohrazenice	15.13	50.60
+Jakartovice	17.68	49.92
+Jeneč	14.21	50.09
+Vlkoš	17.16	48.99
+Osík	16.28	49.84
+Chotěbuz	18.57	49.77
+Olbramovice	16.40	48.98
+Dobratice	18.49	49.66
+Rybí	18.08	49.60
+Lipovec	16.81	49.38
+Louka	17.49	48.92
+Nehvizdy	14.73	50.13
+Poříčí nad Sázavou	14.67	49.84
+Čimelice	14.07	49.47
+Načeradec	14.91	49.61
+Žeravice	17.24	49.02
+Brloh	14.22	48.93
+Údlice	13.46	50.44
+Merklín	13.20	49.56
+Tuchoměřice	14.28	50.14
+Vojkovice	16.61	49.05
+Pomezí	16.32	49.71
+Rataje	17.34	49.27
+Blížejov	12.99	49.50
+Vilémov	15.54	49.82
+Cítov	14.40	50.37
+Hněvošice	18.01	50.00
+Měcholupy	13.54	50.27
+Josefův Důl	15.23	50.78
+Řež	14.36	50.18
+Týnec	17.01	48.78
+Domanín	17.28	49.00
+Lípa	15.54	49.55
+Hromnice	13.44	49.85
+Morávka	18.52	49.60
+Perštejn	13.11	50.38
+Všeruby	13.23	49.84
+Horní Čermná	16.61	49.97
+Sadov	12.90	50.27
+Kořenov	15.37	50.76
+Vilémov	15.38	49.54
+Pavlíkov	13.74	50.06
+Jedlová	16.31	49.66
+Suchohrdly	16.09	48.87
+Horní Město	17.21	49.91
+Kunvald	16.50	50.13
+Vilémov	14.34	50.99
+Nové Syrovice	15.77	49.02
+Pražmo	18.49	49.61
+Roztoky	13.87	50.03
+Bezdružice	12.97	49.91
+Osečná	14.92	50.69
+Český Rudolec	15.32	49.07
+Bedihošť	17.17	49.45
+Horní Štěpánov	16.79	49.55
+Krásná Hora nad Vltavou	14.28	49.60
+Klobuky	13.99	50.29
+Žlutava	17.49	49.20
+Borová Lada	13.66	48.99

@@ -1,0 +1,504 @@
+Glasgow	-4.26	55.87
+Edinburgh	-3.20	55.95	Édimbourg
+Aberdeen	-2.10	57.14
+Dundee	-2.97	56.47
+Paisley	-4.43	55.83
+East Kilbride	-4.18	55.76
+Livingston	-3.52	55.90
+Hamilton	-4.03	55.77
+Cumbernauld	-3.99	55.95
+Dunfermline	-3.46	56.07
+Kirkcaldy	-3.16	56.12
+Ayr	-4.63	55.46
+Perth	-3.43	56.40
+Inverness	-4.22	57.48
+Kilmarnock	-4.50	55.61
+Coatbridge	-4.02	55.86
+Greenock	-4.76	55.95
+Glenrothes	-3.17	56.20
+Airdrie	-3.98	55.87
+Stirling	-3.94	56.12
+Falkirk	-3.79	56.00
+Irvine	-4.66	55.62
+Dumfries	-3.61	55.07
+Motherwell	-3.99	55.79
+Rutherglen	-4.21	55.83
+Wishaw	-3.92	55.77
+Cambuslang	-4.16	55.81
+Bearsden	-4.33	55.92
+Clydebank	-4.41	55.90
+Newton Mearns	-4.33	55.77
+Vale of Leven	-4.58	55.97
+Arbroath	-2.59	56.56
+Musselburgh	-3.05	55.94
+Bishopbriggs	-4.22	55.91
+Elgin	-3.32	57.65
+Renfrew	-4.39	55.87
+Bathgate	-3.64	55.90
+Bellshill	-4.02	55.82
+Alloa	-3.79	56.12
+Orkney	-2.96	58.98
+Dumbarton	-4.57	55.94
+Kirkintilloch	-4.15	55.94
+Isle of Lewis	-6.39	58.22
+Peterhead	-1.78	57.51
+Dalserf	-3.92	55.73
+Barrhead	-4.39	55.80
+Grangemouth	-3.72	56.01
+Blantyre	-4.09	55.80
+Saint Andrews	-2.80	56.34
+High Blantyre	-4.10	55.78
+Kilwinning	-4.71	55.65
+Johnstone	-4.52	55.83
+Bonnyrigg	-3.11	55.87
+Penicuik	-3.23	55.83
+Viewpark	-4.06	55.83
+Erskine	-4.45	55.90
+Broxburn	-3.47	55.93
+Port Glasgow	-4.69	55.93
+Larkhall	-3.97	55.73
+Bo’ness	-3.62	56.02
+Prestwick	-4.62	55.48
+Troon	-4.66	55.54
+Hawick	-2.79	55.42
+Forfar	-2.89	56.64
+Helensburgh	-4.73	56.01
+Rosyth	-3.44	56.04
+Carluke	-3.83	55.74
+Linlithgow	-3.60	55.98
+Fraserburgh	-2.02	57.69
+Mayfield	-3.04	55.87
+Milngavie	-4.32	55.94
+Saltcoats	-4.79	55.64
+Inverurie	-2.38	57.28
+Dalkeith	-3.07	55.89
+Galashiels	-2.81	55.61
+Giffnock	-4.29	55.80
+Montrose	-2.47	56.72
+Tranent	-2.95	55.94
+Armadale	-3.70	55.88
+Westhill	-2.28	57.15
+Cowdenbeath	-3.34	56.11
+Carnoustie	-2.71	56.50
+Stonehaven	-2.21	56.96
+Largs	-4.86	55.80
+Methil	-3.02	56.19
+Ardrossan	-4.81	55.65
+Gourock	-4.82	55.96
+Stranraer	-5.03	54.90
+Whitburn	-3.68	55.87
+Ellon	-2.07	57.36
+Stenhousemuir	-3.81	56.03
+Forres	-3.62	57.61
+Kilsyth	-4.06	55.98
+Nairn	-3.88	57.58
+Dalgety Bay	-3.35	56.03
+Larbert	-3.83	56.02
+Prestonpans	-2.98	55.96
+Clarkston	-4.28	55.79
+Stevenston	-4.75	55.64
+Cupar	-3.01	56.32
+Bonhill	-4.56	55.98
+Haddington	-2.78	55.96
+Leven	-3.00	56.20
+Queensferry	-3.40	55.99
+Annan	-3.26	54.99
+Cumnock	-4.27	55.45
+Blairgowrie	-3.34	56.59
+Lanark	-3.78	55.67
+Dunblane	-3.96	56.19
+Tullibody	-3.84	56.13
+Linwood	-4.49	55.85
+Lenzie	-4.15	55.93
+Oban	-5.47	56.42
+Dunbar	-2.51	56.00
+Buckie	-2.96	57.68
+Peebles	-3.19	55.65
+Shotts	-3.80	55.82
+Monifieth	-2.82	56.48
+Portlethen	-2.13	57.07
+Dunoon	-4.93	55.95
+Denny	-3.91	56.02
+Thurso	-3.53	58.59
+Colinton	-3.26	55.91
+Lossiemouth	-3.28	57.72
+Banchory	-2.49	57.05
+Brechin	-2.66	56.73
+Kilbirnie	-4.69	55.75
+Stornoway	-6.39	58.21
+Strathaven	-4.07	55.68
+Crieff	-3.84	56.37
+Isle of Bute	-5.06	55.84
+Kirkwall	-2.96	58.98
+Stewarton	-4.51	55.68
+Wick	-3.09	58.44
+Cove	-2.08	57.10
+Bannockburn	-3.91	56.09
+Lerwick	-1.14	60.15
+Duntocher	-4.42	55.92
+Alexandria	-4.59	55.99
+Moodiesburn	-4.08	55.92
+Stepps	-4.15	55.89
+Girvan	-4.86	55.24
+North Berwick	-2.72	56.06
+Kelty	-3.39	56.13
+Lochgelly	-3.31	56.13
+Chapelhall	-3.95	55.84
+Currie	-3.31	55.90
+Newarthill	-3.94	55.82
+Houston	-4.55	55.87
+Bothwell	-4.07	55.80
+Burntisland	-3.24	56.06
+Loanhead	-3.16	55.88
+Gorebridge	-3.05	55.85
+Beith	-4.64	55.75
+Kirriemuir	-3.00	56.67
+Balerno	-3.34	55.88
+Locharbriggs	-3.58	55.10
+Fort William	-5.11	56.82
+Ballingry	-3.33	56.16
+Dyce	-2.18	57.21
+Selkirk	-2.84	55.55
+Newmains	-3.87	55.79
+Alness	-4.26	57.70
+Elderslie	-4.49	55.83
+Cockenzie	-2.97	55.97
+Uddingston	-4.08	55.82
+Kelso	-2.43	55.60
+Dalry	-4.72	55.71
+Dingwall	-4.43	57.60
+Stonehouse	-3.99	55.69
+Blackburn	-3.63	55.87
+New Stevenston	-3.97	55.82
+Polmont	-3.71	55.99
+Neilston	-4.43	55.79
+Bonnybridge	-3.89	56.00
+Westhill	-4.15	57.47
+Inverkeithing	-3.40	56.03
+Tillicoultry	-3.74	56.15
+Holytown	-3.97	55.82
+Turriff	-2.46	57.54
+Isle of Arran	-5.21	55.58
+Faifley	-4.39	55.93
+Bridge of Allan	-3.95	56.15
+Cardenden	-3.26	56.14
+Kinross	-3.42	56.20
+Bridge of Weir	-4.58	55.86
+Old Kilpatrick	-4.46	55.92
+Fauldhouse	-3.71	55.83
+Scone	-3.41	56.42
+Campbeltown	-5.61	55.43
+West Kilbride	-4.86	55.69
+Kingswells	-2.22	57.16
+Maybole	-4.68	55.36
+Keith	-2.95	57.54
+Alva	-3.81	56.15
+Huntly	-2.79	57.45
+East Calder	-3.46	55.89
+Brightons	-3.72	55.98
+Galston	-4.38	55.60
+Kintore	-2.35	57.24
+Bishopton	-4.51	55.91
+Auchterarder	-3.71	56.30
+Kennoway	-3.05	56.21
+Peterculter	-2.27	57.10
+Rothesay	-5.06	55.84
+Lesmahagow	-3.89	55.64
+Buckhaven	-3.03	56.17
+Lockerbie	-3.36	55.12
+Dalbeattie	-3.82	54.93
+Culloden	-4.14	57.49
+Newport-on-Tay	-2.94	56.44
+Thornliebank	-4.32	55.80
+Invergordon	-4.17	57.69
+Mauchline	-4.38	55.52
+Castle Douglas	-3.93	54.94
+Lennoxtown	-4.20	55.97
+Macduff	-2.50	57.67
+Banff	-2.53	57.66
+Newton Stewart	-4.48	54.96
+Jedburgh	-2.55	55.48
+Kilmacolm	-4.63	55.89
+Milton of Campsie	-4.17	55.96
+Tayport	-2.88	56.45
+Darvel	-4.28	55.61
+Kemnay	-2.44	57.24
+Auchinleck	-4.29	55.47
+Cairnryan	-5.02	54.97
+Harthill	-3.75	55.86
+Tain	-4.06	57.81
+Dreghorn	-4.62	55.61
+Kirkliston	-3.40	55.95
+Kilbarchan	-4.55	55.84
+Cults	-2.17	57.12
+Mid Calder	-3.48	55.89
+Isle of Islay	-6.24	55.79
+Clackmannan	-3.75	56.11
+Eyemouth	-2.09	55.87
+Anstruther	-2.70	56.22
+Kirkcudbright	-4.05	54.84
+Law	-3.88	55.75
+Oldmeldrum	-2.32	57.33
+Busby	-4.28	55.78
+Caol	-5.10	56.84
+Hallglen	-3.79	55.99
+Maddiston	-3.70	55.97
+Drongan	-4.46	55.43
+Aviemore	-3.83	57.20
+Eaglesham	-4.27	55.74
+Callander	-4.22	56.24
+West Calder	-3.57	55.85
+Inverkip	-4.87	55.91
+Leslie	-3.22	56.20
+Carronshore	-3.78	56.03
+Gretna	-3.07	54.99
+Innerleithen	-3.06	55.62
+Newtonhill	-2.15	57.03
+Cleland	-3.91	55.80
+Blackburn	-2.29	57.20
+Newmilns	-4.32	55.61
+Laurencekirk	-2.47	56.83
+Chryston	-4.11	55.90
+Lochwinnoch	-4.63	55.80
+Kinghorn	-3.18	56.07
+Pitlochry	-3.73	56.71
+Crosshouse	-4.55	55.61
+Fallin	-3.88	56.10
+New Cumnock	-4.18	55.40
+Kincardine	-3.72	56.07
+Kilmaurs	-4.53	55.64
+Bridge of Earn	-3.41	56.35
+Glenboig	-4.05	55.89
+Danderhall	-3.11	55.91
+Menstrie	-3.85	56.15
+Dollar	-3.67	56.16
+Plains	-3.92	55.88
+Mintlaw	-2.00	57.52
+Duns	-2.35	55.78
+Bargeddie	-4.08	55.85
+Dundonald	-4.59	55.58
+Laurieston	-3.75	56.00
+Isle Of Mull	-5.77	56.45
+Milltimber	-2.24	57.10
+Aboyne	-2.78	57.08
+Cowie	-3.87	56.08
+Muir of Ord	-4.46	57.52
+Dunipace	-3.91	56.03
+Wemyss Bay	-4.89	55.88
+Gullane	-2.83	56.04
+Moffat	-3.44	55.34
+Redding	-3.73	55.99
+Carron	-3.79	56.03
+Crossgates	-3.38	56.08
+Balmedie	-2.06	57.25
+Carfin	-3.96	55.81
+Newmacher	-2.18	57.27
+Winchburgh	-3.46	55.96
+Renton	-4.58	55.97
+Cairneyhill	-3.54	56.06
+Shieldhill	-3.77	55.97
+Caldercruix	-3.89	55.89
+Grantown on Spey	-3.61	57.33
+Longniddry	-2.90	55.98
+Markinch	-3.14	56.20
+Alyth	-3.23	56.62
+Portree	-6.19	57.41
+Lochgilphead	-5.43	56.04
+Banknock	-3.96	55.99
+Torrance	-4.21	55.94
+Coupar Angus	-3.27	56.55
+Crossford	-3.50	56.06
+Polbeth	-3.55	55.86
+Melrose	-2.73	55.60
+Biggar	-3.52	55.62
+Insch	-2.61	57.34
+Inverbervie	-2.28	56.84
+Alford	-2.70	57.23
+Glenmavis	-3.99	55.89
+High Valleyfield	-3.60	56.06
+Oakley	-3.56	56.08
+Langholm	-3.00	55.15
+Forth	-3.69	55.77
+Catrine	-4.33	55.50
+Leuchars	-2.88	56.38
+Patna	-4.51	55.36
+Coylton	-4.52	55.45
+Cardross	-4.65	55.96
+Gartcosh	-4.08	55.89
+Lundin Links	-2.95	56.21
+Auchtermuchty	-3.23	56.29
+Garelochhead	-4.83	56.08
+Overtown	-3.92	55.76
+Thornton	-3.15	56.17
+Lochmaben	-3.44	55.13
+Tweedbank	-2.77	55.60
+Mossblown	-4.53	55.49
+Smithton	-4.15	57.48
+Kirkconnel	-4.00	55.39
+Newburgh	-3.24	56.35
+Ormiston	-2.94	55.91
+Skelmorlie	-4.88	55.87
+Sanquhar	-3.92	55.37
+East Wemyss	-3.06	56.16
+Lhanbryde	-3.22	57.64
+Stoneyburn	-3.64	55.84
+Aberfeldy	-3.87	56.62
+Strathblane	-4.31	55.99
+Blackridge	-3.77	55.89
+Kirknewton	-3.42	55.89
+Burghead	-3.49	57.70
+Plean	-3.88	56.07
+Inchinnan	-4.44	55.89
+Milnathort	-3.42	56.23
+Blackwood	-3.92	55.67
+Comrie	-3.98	56.37
+Tarbolton	-4.49	55.51
+Windygates	-3.05	56.20
+Coldstream	-2.25	55.65
+Rhu	-4.77	56.02
+Balfron	-4.34	56.07
+Eastriggs	-3.18	54.99
+Kinglassie	-3.24	56.17
+Isle of South Uist	-7.33	57.25
+Earlston	-2.67	55.64
+Invergowrie	-3.06	56.46
+Airth	-3.77	56.07
+Doune	-4.05	56.19
+Balloch	-4.58	56.00
+Milton of Leys	-4.18	57.45
+Portsoy	-2.69	57.68
+Ratho	-3.38	55.92
+Stromness	-3.30	58.96
+Conon Bridge	-4.44	57.57
+Head of Muir	-3.91	56.01
+Hopeman	-3.43	57.71
+East Linton	-2.66	55.99
+Fochabers	-3.10	57.61
+Luncarty	-3.47	56.45
+Crail	-2.63	56.26
+Cruden Bay	-1.85	57.42
+Killearn	-4.37	56.04
+Dufftown	-3.13	57.45
+Aberdour	-3.30	56.05
+Letham	-2.77	56.63
+Roslin	-3.17	55.86
+Port Erroll	-1.85	57.41
+Calderbank	-3.97	55.84
+Lauder	-2.75	55.72
+Thornhill	-3.77	55.23
+Howwood	-4.56	55.81
+Reddingmuirhead	-3.75	55.98
+Douglas	-3.85	55.55
+Ballater	-3.04	57.05
+Muirhead	-3.07	56.50
+Muirkirk	-4.07	55.52
+Rosewell	-3.14	55.85
+Salsburgh	-3.87	55.84
+Dennyloanhead	-3.91	56.00
+Ladybank	-3.12	56.27
+West Linton	-3.36	55.75
+Dalrymple	-4.59	55.40
+Ullapool	-5.16	57.90
+Pittenweem	-2.73	56.21
+Pencaitland	-2.89	55.91
+Abernethy	-3.31	56.33
+Addiebrownhill	-3.62	55.84
+Newburgh	-2.00	57.32
+Ashgill	-3.93	55.73
+Cullen	-2.82	57.69
+Kingussie	-4.05	57.08
+Stanley	-3.45	56.49
+Balloch	-4.12	57.49
+Fairlie	-4.86	55.76
+Isle of Cumbrae	-4.92	55.77
+Balmullo	-2.93	56.38
+Carnwath	-3.63	55.70
+Almondbank	-3.52	56.42
+Pitmedden	-2.18	57.34
+Errol	-3.21	56.39
+Golspie	-3.98	57.97
+Torphins	-2.62	57.11
+Chirnside	-2.21	55.80
+Fortrose	-4.13	57.58
+Limekilns	-3.48	56.03
+Saint Boswells	-2.64	55.57
+Croy	-4.04	55.96
+Dalmellington	-4.40	55.32
+Muirhead	-4.11	55.90
+Evanton	-4.34	57.66
+Sandbank	-4.95	55.98
+Beauly	-4.46	57.48
+Slamannan	-3.83	55.94
+Bellsbank	-4.40	55.31
+Macmerry	-2.91	55.94
+Newtown St Boswells	-2.67	55.58
+Seafield	-3.59	55.88
+Ardrishaig	-5.45	56.02
+Rosehearty	-2.11	57.70
+Boddam	-1.78	57.47
+Brora	-3.85	58.01
+Kilcreggan	-4.82	55.98
+Millport	-4.93	55.75
+Isle of North Uist	-7.34	57.61
+Bankfoot	-3.52	56.50
+Dornoch	-4.03	57.88
+Portknockie	-2.86	57.70
+Allanton	-2.22	55.78
+Rosneath	-4.80	56.01
+Springside	-4.59	55.62
+Waterfoot	-4.28	55.77
+Aberchirder	-2.63	57.56
+Carmunnock	-4.24	55.79
+Kinloss	-3.57	57.63
+East Whitburn	-3.66	55.87
+Freuchie	-3.16	56.25
+Rothes	-3.21	57.53
+Saint Monans	-2.77	56.21
+Inchture	-3.17	56.45
+Logan	-4.24	55.45
+Townhill	-3.44	56.09
+Benbecula	-7.34	57.45
+Sandwick	-1.25	60.00
+Bilston	-3.18	55.87
+Longforgan	-3.11	56.46
+Coalburn	-3.89	55.59
+Methven	-3.58	56.42
+Port Bannatyne	-5.07	55.86
+Whitecraig	-3.04	55.92
+Ratho Station	-3.39	55.94
+Aberlady	-2.86	56.01
+Allanton	-3.83	55.80
+Findochty	-2.90	57.70
+Maryburgh	-4.44	57.57
+Hillside	-2.47	56.74
+Dunlop	-4.54	55.71
+Twechar	-4.08	55.95
+New Pitsligo	-2.20	57.59
+Westquarter	-3.74	55.99
+Whitehills	-2.58	57.68
+Drumnadrochit	-4.48	57.33
+Tarbert	-5.42	55.86
+Charlestown of Aberlour	-3.23	57.47
+Ardersier	-4.04	57.57
+Falkland	-3.20	56.25
+Kippen	-4.17	56.13
+Newtonmore	-4.12	57.07
+Saline	-3.57	56.11
+Scalloway	-1.28	60.14
+Balintore	-3.91	57.76
+Ochiltree	-4.37	55.46
+Barra	-7.46	56.98
+Fenwick	-4.44	55.66
+North Queensferry	-3.39	56.01
+Strathpeffer	-4.54	57.59
+Rothienorman	-2.46	57.41
+Saint Cyrus	-2.42	56.78
+Symington	-4.56	55.55
+Lamlash	-5.13	55.53
+Halkirk	-3.49	58.51
+Newbridge	-3.40	55.93
+Friockheim	-2.67	56.64
+Kingskettle	-3.12	56.26
+Tobermory	-6.07	56.62
+Highland	-4.23	57.49
+Sauchen	-2.50	57.19

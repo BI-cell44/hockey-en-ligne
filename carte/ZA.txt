@@ -1,0 +1,331 @@
+Cape Town	18.42	-33.93	Le Cap Kapstadt
+Durban	31.03	-29.86
+Johannesburg	28.04	-26.20
+Soweto	27.86	-26.27
+Pretoria	28.19	-25.74
+Port Elizabeth	25.61	-33.96
+Pietermaritzburg	30.39	-29.62
+Benoni	28.32	-26.19
+Tembisa	28.23	-26.00
+East London	27.91	-33.02
+Vereeniging	27.93	-26.67
+Bloemfontein	26.21	-29.12
+Boksburg	28.26	-26.21
+Welkom	26.74	-27.98
+Newcastle	29.93	-27.76
+Krugersdorp	27.78	-26.09
+Randburg	28.00	-26.09
+Botshabelo	26.73	-29.27
+Brakpan	28.37	-26.24
+Witbank	29.23	-25.87
+Richards Bay	32.04	-28.78
+Vanderbijlpark	27.84	-26.71
+Centurion	28.19	-25.86
+Uitenhage	25.40	-33.76
+Roodepoort	27.87	-26.16
+Paarl	18.98	-33.73
+Carletonville	27.40	-26.36
+Klerksdorp	26.67	-26.85
+Midrand	28.13	-25.99
+Westonaria	27.65	-26.32
+Middelburg	29.46	-25.78
+Vryheid	30.79	-27.77
+Orkney	26.67	-26.98
+Kimberley	24.76	-28.73
+eMbalenhle	29.07	-26.53
+Nigel	28.48	-26.43
+Mpumalanga	30.64	-29.81
+Bhisho	27.44	-32.85
+Randfontein	27.70	-26.18
+Worcester	19.45	-33.65
+Rustenburg	27.24	-25.67
+Polokwane	29.47	-23.90
+Potchefstroom	27.10	-26.72
+Virginia	26.87	-28.10
+Brits	27.78	-25.63
+Alberton	28.12	-26.27
+Nelspruit	30.97	-25.47
+Phalaborwa	31.14	-23.94
+Queenstown	26.88	-31.90
+Kroonstad	27.23	-27.65
+Bethal	29.47	-26.46
+Mokopane	29.01	-24.19
+Mabopane	28.10	-25.50
+Kutloanong	26.75	-27.83
+Stellenbosch	18.87	-33.93
+Stilfontein	26.77	-26.84
+Delmas	28.68	-26.15
+Grahamstown	26.53	-33.30
+Warmbaths	28.28	-24.88
+Louis Trichardt	29.90	-23.04
+Dundee	30.23	-28.17
+Piet Retief	30.81	-27.01
+Phuthaditjhaba	28.82	-28.52
+Bethlehem	28.31	-28.23
+Mthatha	28.78	-31.59
+Sasolburg	27.82	-26.81
+Standerton	29.24	-26.93
+Bothaville	26.62	-27.39
+Upington	21.26	-28.45
+Parys	27.46	-26.90
+Schweizer-Reneke	25.33	-27.19
+Ga-Rankuwa	27.99	-25.62
+Knysna	23.05	-34.04
+Saldanha	17.94	-33.01
+Barberton	31.05	-25.79
+Lichtenburg	26.16	-26.15
+Heidelberg	28.36	-26.50
+Graaff-Reinet	24.53	-32.25
+Fochville	27.49	-26.49
+Oudtshoorn	22.20	-33.60
+Atlantis	18.48	-33.57
+KwaDukuza	31.29	-29.33
+Mossel Bay	22.15	-34.18
+Fort Beaufort	26.63	-32.77
+Kraaifontein	18.72	-33.85
+Wellington	19.01	-33.64
+Heilbron	27.97	-27.28
+Viljoenskroon	26.95	-27.21
+Port Shepstone	30.45	-30.74
+Vryburg	24.73	-26.96
+Wolmaransstad	25.98	-27.20
+Edenvale	28.15	-26.14
+eSikhaleni	31.90	-28.87
+Balfour	28.59	-26.66
+Mondlo	30.72	-27.98
+Beaufort West	22.58	-32.36
+Aliwal North	26.71	-30.69
+Thohoyandou	30.48	-22.95
+Volksrust	29.88	-27.37
+Wesselsbron	26.37	-27.85
+Ceres	19.31	-33.37
+Ermelo	29.98	-26.53
+Senekal	27.62	-28.32
+Thaba Nchu	26.84	-29.21
+Vredenburg	17.99	-32.91
+Ekangala	28.75	-25.70
+Giyani	30.72	-23.30
+Stutterheim	27.42	-32.57
+Harrismith	29.13	-28.27
+Malmesbury	18.73	-33.46
+Theunissen	26.70	-28.41
+Margate	30.37	-30.86
+Butterworth	28.15	-32.33
+Lebowakgomo	29.50	-24.20
+Cradock	25.62	-32.16
+Richmond	30.27	-29.87
+De Aar	24.01	-30.65
+Retreat	18.48	-34.06
+Allanridge	26.64	-27.75
+Nkowakowa	30.29	-23.89
+Postmasburg	23.07	-28.33
+Grabouw	19.02	-34.15
+Howick	30.23	-29.48
+Driefontein	30.45	-27.02
+Empangeni	31.89	-28.76
+Robertson	19.89	-33.80
+Bronkhorstspruit	28.74	-25.81
+Siyabuswa	29.04	-25.11
+Mpophomeni	30.19	-29.57
+Cullinan	28.52	-25.67
+Kokstad	29.42	-30.55
+Hermanus	19.23	-34.42
+Lady Frere	27.23	-31.70
+Midstream	28.20	-25.92
+Duiwelskloof	30.14	-23.69
+Scottburgh	30.75	-30.29
+Hennenman	27.02	-27.98
+Pampierstad	24.69	-27.78
+Lydenburg	30.44	-25.10
+Ulundi	31.42	-28.34
+Modimolle	28.40	-24.70
+Komatipoort	31.95	-25.43
+Secunda	29.17	-26.55
+eMkhomazi	30.80	-30.21
+Queensdale	26.98	-31.87
+Plettenberg Bay	23.37	-34.05
+Kruisfontein	24.73	-34.00
+Middelburg	25.01	-31.49
+Port Alfred	26.88	-33.59
+Warrenton	24.85	-28.11
+Zeerust	26.08	-25.54
+Christiana	25.16	-27.91
+Ladybrand	27.46	-29.19
+Ballito	31.21	-29.54
+Bloemhof	25.61	-27.65
+Tzaneen	30.16	-23.83
+Reitz	28.43	-27.80
+Riversdale	21.26	-34.09
+Somerset East	25.59	-32.72
+White River	31.01	-25.33
+Hendrina	29.72	-26.16
+Montagu	20.12	-33.79
+Rondebosch	18.48	-33.96
+Kriel	29.23	-26.27
+Berea	30.99	-29.85
+Bredasdorp	20.04	-34.53
+Vredendal	18.50	-31.67
+Eshowe	31.47	-28.89
+Vrede	29.17	-27.43
+Claremont	18.47	-33.98
+Ekuvukeni	30.16	-28.47
+Mahikeng	25.64	-25.87
+Greytown	30.59	-29.06
+Swellendam	20.44	-34.02
+Glencoe	30.15	-28.18
+Jan Kempdorp	24.83	-27.92
+Prince Albert	22.03	-33.22
+Ga-Kgapane	30.22	-23.64
+Hoopstad	25.91	-27.83
+Breyten	29.99	-26.30
+Burgersdorp	26.33	-31.00
+Mankoeng	29.82	-23.90
+Sundumbili	31.40	-29.13
+Zastron	27.08	-30.30
+Colesberg	25.10	-30.72
+Deneysville	28.10	-26.89
+George	22.46	-33.96
+Clocolan	27.57	-28.91
+Adelaide	26.30	-32.71
+Koster	26.90	-25.86
+Brandfort	26.46	-28.70
+Whittlesea	26.82	-32.18
+Bochum	29.14	-23.29
+Lindley	27.91	-27.88
+Belfast	30.04	-25.69
+Elliot	27.85	-31.33
+Thulamahashi	31.20	-24.72
+Barkly West	24.52	-28.54
+Koppies	27.57	-27.24
+Villiers	28.60	-27.03
+Prieska	22.74	-29.67
+Winburg	27.01	-28.52
+Ilinge	27.04	-31.98
+Marquard	27.43	-28.66
+Ventersburg	27.14	-28.09
+Vredefort	27.36	-27.01
+Springbok	17.89	-29.66
+Thabazimbi	27.41	-24.59
+Kirkwood	25.44	-33.40
+Mooirivier	29.99	-29.21
+Daniëlskuil	23.54	-28.19
+Molteno	26.36	-31.40
+Maile	27.28	-25.44
+Rosebank	18.47	-33.96
+Ritchie	24.60	-29.04
+Alice	26.83	-32.79
+Kathu	23.05	-27.70
+Dordrecht	27.05	-31.37
+Kuruman	23.43	-27.45
+Calvinia	19.78	-31.47
+Hardys Memories of Africa	20.72	-33.91
+Ladismith	21.27	-33.49
+Willowmore	23.49	-33.29
+Constantia	18.42	-34.03
+Albertina	21.58	-34.21
+Port Saint John’s	29.54	-31.62
+Carnarvon	22.13	-30.97
+Newlands	18.45	-33.98
+Thornhill	25.14	-33.90
+Kenhardt	21.16	-29.35
+Caledon	19.43	-34.23
+Zoar	21.44	-33.50
+Calitzdorp	21.68	-33.53
+Noupoort	24.95	-31.19
+Utrecht	30.32	-27.66
+De Rust	22.54	-33.49
+Pofadder	19.39	-29.13
+Fraserburg	21.51	-31.92
+Modderfontein	28.17	-26.09
+Carolina	30.11	-26.07
+Brandvlei	20.49	-30.47
+Frankfort	28.50	-27.28
+Van Wyksvlei	21.82	-30.35
+Hluhluwe	32.27	-28.02
+Muldersdriseloop	27.84	-26.04
+Arniston	20.23	-34.67
+Orania	24.41	-29.81
+Saint Lucia Estuary	32.41	-28.38
+Apel	29.75	-24.41
+Ashton	20.06	-33.83
+Barkly East	27.60	-30.97
+Bela-Bela	28.29	-24.89
+Bergville	29.35	-28.73
+Bizana	29.85	-30.86
+Boshof	25.24	-28.54
+Bultfontein	26.15	-28.29
+Burgersfort	30.33	-24.68
+Cala	27.70	-31.52
+Camperdown	30.54	-29.73
+Clanwilliam	18.89	-32.18
+Cofimvaba	27.58	-32.00
+Creighton	29.84	-30.03
+Dannhauser	30.06	-28.02
+Delareyville	25.46	-26.69
+Dendron	29.32	-23.37
+Dewetsdorp	26.67	-29.58
+Douglas	23.77	-29.06
+Estcourt	29.87	-29.01
+Ficksburg	27.88	-28.87
+Flagstaff	29.50	-31.08
+Ganyesa	24.18	-26.60
+Garies	17.99	-30.56
+Germiston	28.18	-26.23
+Groblersdal	29.39	-25.17
+Groblershoop	21.98	-28.90
+Harding	29.88	-30.58
+Hartswater	24.80	-27.75
+Himeville	29.51	-29.75
+Hlabisa	31.88	-28.15
+Hoedspruit	30.95	-24.35
+Hopetown	24.09	-29.62
+Impendle	29.87	-29.60
+Ixopo	30.08	-30.15
+Izingolweni	30.12	-30.78
+Jane Furse	29.87	-24.76
+Jansenville	24.67	-32.94
+Jozini	32.07	-27.43
+Kakamas	20.61	-28.77
+Kareedouw	24.29	-33.95
+Koffiefontein	25.00	-29.41
+Komga	27.89	-32.58
+KwaMbonambi	32.09	-28.60
+Lady Grey	27.22	-30.71
+Ladysmith	29.78	-28.56
+Laingsburg	20.86	-33.19
+Lephalale	27.74	-23.67
+Libode	29.02	-31.54
+Maclear	28.35	-31.07
+Makapanstad	28.13	-25.24
+Mandeni	31.41	-29.15
+Marble Hall	29.29	-24.97
+Matatiele	28.81	-30.34
+Melmoth	31.40	-28.59
+Meyerton	28.02	-26.56
+Mkuze	32.04	-27.62
+Mogwase	27.22	-25.28
+Moorreesburg	18.66	-33.15
+Mount Ayliff	29.37	-30.81
+Mount Frere	28.99	-30.90
+Mtubatuba	32.18	-28.42
+Musina	30.04	-22.35
+Mutale	30.88	-22.47
+Ndwedwe	30.93	-29.52
+Nkandla	31.09	-28.62
+Nongoma	31.65	-27.91
+Paulpietersburg	30.82	-27.42
+Peddie	27.11	-33.20
+Petrusville	24.66	-30.08
+Piketberg	18.76	-32.90
+Pongola	31.62	-27.38
+Port Nolloth	16.87	-29.25
+Qumbu	28.87	-31.16
+Riverlea	27.97	-26.21
+Tarkastad	26.26	-32.01
+Taung	24.79	-27.53
+Trompsburg	25.78	-30.03
+Tugela Ferry	30.45	-28.75
+Ventersdorp	26.82	-26.31
+Victoria West	23.11	-31.40
+Wartburg	30.58	-29.43
+Williston	20.92	-31.34
